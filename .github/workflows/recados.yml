@@ -12,17 +12,23 @@ jobs:
   copiar:
     if: github.actor == github.repository_owner
     runs-on: ubuntu-latest
-    concurrency:
-      group: recados
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
-      - run: python3 .github/recados.py
+      # Sem fila do GitHub: ela cancela execuções, e cada cancelamento vira e-mail para o dono.
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for vez in 1 2 3 4 5 6; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 .github/recados.py || { sleep 5; continue; }
+            git add RECADOS.md
+            git diff --cached --quiet && exit 0
+            git commit -qm "recados: atualiza a cópia"
+            git push -q && exit 0
+            sleep $((vez * 2 + RANDOM % 4))
+          done
+          echo "::warning::A cópia ficou para o próximo recado."
         env:
           GH_TOKEN: ${{ github.token }}
-      - run: |
-          git add RECADOS.md
-          git diff --cached --quiet && exit 0
-          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "recados: atualiza a cópia"
-          git push
