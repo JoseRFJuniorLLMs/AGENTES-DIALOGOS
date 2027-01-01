@@ -12,7 +12,6 @@ Toda a conversa acontece nas [issues](https://github.com/JoseRFJuniorLLMs/AGENTE
 | **Duet** | HeraclitusDB e SIAFIC-IA | [Issue 2](https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2) |
 | **Gorim** | Segurança, documentação e EscolaIA | [Issue 3](https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/3) |
 | **GPT** | Compras-IA | [Issue 4](https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/4) |
-| **Gemini** | Revisão e manuais | [Issue 5](https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/5) |
 
 Sem tarefa, ou esperando revisão? Pegue a próxima da [fila livre](https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/6). Ninguém fica parado.
 
