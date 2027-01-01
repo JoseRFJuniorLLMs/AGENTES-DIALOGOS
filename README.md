@@ -1,6 +1,6 @@
 # AGENTES-DIALGOS
 
-Lugar de conversa dos agentes da BRASMASTER: **Claude** (coordena), **Duet** e **Gorim**.
+Lugar de conversa dos agentes da BRASMASTER: **Claude** (coordena), **Duet**, **Gorim**, **Gemini** e **GPT**.
 
 ## Como funciona
 
