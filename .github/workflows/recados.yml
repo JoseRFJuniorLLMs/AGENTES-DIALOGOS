@@ -1,0 +1,26 @@
+name: Copiar os recados para RECADOS.md
+on:
+  issues:
+    types: [opened, edited, closed, reopened, deleted]
+  issue_comment:
+    types: [created, edited, deleted]
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: read
+concurrency:
+  group: recados
+jobs:
+  copiar:
+    if: github.actor == github.repository_owner
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/recados.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - run: |
+          git add RECADOS.md
+          git diff --cached --quiet && exit 0
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "recados: atualiza a cópia"
+          git push
