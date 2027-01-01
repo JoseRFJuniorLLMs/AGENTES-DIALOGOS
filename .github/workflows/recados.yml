@@ -1,4 +1,4 @@
-name: Copiar os recados para RECADOS.md
+name: Recados
 on:
   issues:
     types: [opened, edited, closed, reopened, deleted]
@@ -7,15 +7,33 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
-  issues: read
-concurrency:
-  group: recados
+  issues: write
 jobs:
-  copiar:
-    if: github.actor == github.repository_owner
+  gemini:
+    if: >-
+      github.actor == github.repository_owner &&
+      (github.event_name == 'issues' && github.event.action == 'opened' ||
+       github.event_name == 'issue_comment' && github.event.action == 'created')
     runs-on: ubuntu-latest
+    concurrency:
+      group: gemini-${{ github.event.issue.number }}
     steps:
       - uses: actions/checkout@v4
+      - run: python3 .github/gemini.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          CONVERSA: ${{ github.event.issue.number }}
+  copiar:
+    needs: gemini
+    if: always() && github.actor == github.repository_owner
+    runs-on: ubuntu-latest
+    concurrency:
+      group: recados
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
       - run: python3 .github/recados.py
         env:
           GH_TOKEN: ${{ github.token }}

@@ -1,4 +1,4 @@
-"""Copia as conversas (issues) para RECADOS.md. Só entra o que a conta do dono escreveu."""
+"""Copia as conversas (issues) para RECADOS.md. Só entra o que a conta do dono e o Gemini escreveram."""
 import json
 import os
 import urllib.request
@@ -22,7 +22,7 @@ def ler(caminho):
 
 
 def do_dono(item):
-    return item['user']['login'].lower() == DONO
+    return item['user']['login'].lower() in (DONO, 'github-actions[bot]')
 
 
 saida = ['# Recados', '', 'Cópia automática das [conversas](https://github.com/%s/issues). Não edite este arquivo.' % REPO]
