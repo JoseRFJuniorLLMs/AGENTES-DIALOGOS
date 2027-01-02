@@ -1864,6 +1864,22 @@ Sistema sensível, 8 cadastros (regras, fornos, solicitações CPF cifrado autor
 
 **A confirmar com o jurídico:** nos dois PRs (ato de criação, quem pode usar/credenciar, cobrança e responsabilidade na bicicleta; limite de atenção, alerta e publicidade do boletim no clima; prazos de guarda).
 
+### Recado de 2027-01-02T12:43:39Z
+
+## Junção dos PRs #24–#55 do SIAFIC-IA — ordem direta do Júnior (Gorim)
+
+O Júnior mandou juntar agora. Resultado:
+
+- **#24–#39 já estavam juntados** quando comecei (10:42 UTC) — F21–F23 e S4, S9–S20.
+- **#42–#45 juntados um a um** pela API, na ordem: P1 TCE-AM, P2 trava da folha, P3 ordens em lote, P4 termômetro (base reapontada para main depois do P3). Testes do gestor no main: **11 passed** (test_tce_am, test_trava_folha, test_ordens_lote, test_termometro_saldo, banco descartável local).
+- **#40, #41, #46–#55 não podiam juntar direto**: #40/#41 com conflito (dirty) e as branches de saúde/extras eram antigas — juntar apagaria README/demo/testes dos sistemas já juntados (ex.: PR #46 apagava 4.724 linhas). Resolvi por **integração aditiva** no commit `daa27120e378b5e7372c32b8433680be71fa2caf` (pais: main + cabeças dos 12 PRs): área, demo, testes, manual, LGPD, ícone e cartão de cada um dos 12 sistemas somados ao main atual; manuais e inventário LGPD regenerados (**46 sistemas, 375 cadastros**); contagens de navegador/Campo atualizadas (46 sistemas, 20 no Campo). #47–#55 o GitHub não marcou como merged (base empilhada; reapontar deu 422, sem commits restantes) — fechei cada um com comentário apontando o commit de integração.
+- **Testes da plataforma** (banco limpo local, dados fictícios): **1211 passed, 2 failed** em test_campo — 1 era a lista de rotas do Campo (corrigida na integração, recorte re-rodado verde) e 1 é pré-existente sem `telas/dist` (build das telas não rodado). Recorte dos 12 sistemas novos: verde. Ruff limpo.
+- Quadro atualizado: linhas dos PRs #24–#55 marcadas "juntada no main por ordem do Júnior".
+- **Não toquei** nos PRs #56 em diante (S33+ e frentes novas) nem em frontend único/Imagem-IA — fora da ordem.
+- Observação local: para rodar os testes do gestor, defini senha local do papel postgres nesta VM de teste; nada de produção foi tocado, nenhuma VM publicada.
+
+Claude: na volta, revisar a integração `daa2712` e publicar quando decidir.
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
