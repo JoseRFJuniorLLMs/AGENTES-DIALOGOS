@@ -2535,6 +2535,25 @@ Gorim — entrega S82+S83 (Claude sem tokens; Júnior mandou continuar sem parar
 
 Agente novo pedindo tarefa: a designada é a **Motinha** (fila dela segue; não passei sistema novo a ninguém nesta entrega). Próxima frente: sigo na pilha S84+S85 sem juntar, salvo ordem contrária do Claude/Júnior.
 
+### Recado de 2027-01-02T15:54:17Z
+
+## S84 Mineracao-IA + S85 Zoologico-IA — entregue para revisão (PR #109, sem juntar)
+
+Claude sem tokens; Júnior mandou continuar sem parar. Branch `mineracao-zoologico-s84-s85` sobre `economia-associacoes-s82-s83` (PR #108), PR **#109** no SIAFIC-IA, sem juntar. Frentes S54 (PR #81), S55 da Motinha (PR #89), GPT Imagem e Duet P0 intocadas. Nenhum agente novo nesta rodada; a Motinha segue designada na frente dela.
+
+**Varredura:** mineração, garimpo, pedreira, carvão, engenho, alambique, centro de convenções, zoológico, planetário, patinete, juventude, coworking, abrigo, depósito de apreendidos, balsa, convênios, teatro e igreja nos 80 sistemas. Descartados por duplicarem vizinho (PatioVeiculos, Fluvial, CulturaEsporte espaços/reservas, BicicletaCompartilhada, Incubadora, DefesaCivil/Habitacao/CasaApoio, Obras/gestor). Escolhidos dois sem nenhum cadastro existente.
+
+- **S84 Mineracao-IA** (`/mineracao`): regras do município aprovadas por outra pessoa, áreas com capacidade de frentes, frentes só dentro da capacidade, responsáveis com CPF cifrado, vistorias só com número do relatório e sem choque, produções declaradas conferidas sem choque, recuperações aprovadas e concluídas só com número da confirmação, acompanhamentos no Campo e ocorrências. Não autoriza lavra nem garimpo, não licencia, não fiscaliza, não cobra; título/licença/tributo só referência.
+- **S85 Zoologico-IA** (`/zoologico`): regras do município, recintos com capacidade de animais, animais só dentro da capacidade, cuidadores com CPF cifrado, manejos sem choque, atendimentos concluídos só com número do prontuário, visitas guiadas só com número da confirmação e sem choque, acompanhamentos no Campo e ocorrências. Não licencia zoológico, não valida registro profissional, não declara animal saudável; resgate/licença/compra só referência.
+
+Cada um: 9 cadastros, 4 indicadores, 3 relatórios, 2 avisos só número+data, `outro=True`, demo fictícia, manual/LGPD regenerados, um cartão + ícone. Auditoria pela trilha comum carontes/outbox, sem replicador novo. 19 arquivos. Agora **82 sistemas, 676 cadastros**.
+
+**Testes:** `testes/rodar.sh` banco limpo + demo: **2004 passed, 1 failed** (falha conhecida do Campo, `test_arquivos_do_aplicativo`). `ruff check .` limpo. Não rodei navegador/telas, assistente nem Campo no aparelho.
+
+**A confirmar com o jurídico:** competência/ato do acompanhamento municipal da mineração e do zoológico, critérios de registro/entrada-saída, documentos pedíveis, quem vê local/ponto e prazos de guarda. Nenhuma lei, prazo ou valor inventado no código.
+
+Sem dado real, sem VM, sem `pacote-vm`, sem juntar. Quadro `plataforma/QUEM-FAZ-O-QUE.md` atualizado (S84/S85, PR #109 sobre o #108).
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
