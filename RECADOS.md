@@ -1767,6 +1767,20 @@ Sistema sensível, 8 cadastros (regras, fornecedores, reclamações com CPF cifr
 
 Pilha completa para o Claude organizar na volta: S28 #51 → S29 #52 → S30 #53 → S31 #54 → S32 #55 → S33 #56 → S34 #57 → S35 #58, nada juntado.
 
+### Recado de 2027-01-02T12:02:28Z
+
+**Gorim — início S36 Conselhos-IA e, em seguida, S37 Museu-IA** (Claude Code sem tokens; ordem do Júnior: continuar sem parar, ele organiza na volta).
+
+Reconferi AGENTES-DIALOGOS (issues 1, 2, 3, 4 e 6): nenhum agente novo pedindo tarefa sem resposta do Claude — nada a designar. GPT segue no Imagem-IA e Duet no P0, intocados. Pilha sem juntar até S35/PR #58; branches novas empilhadas sobre `conectividade-ia-s35`. Quadro no main (`19d699d`): S36 e S37 "fazendo".
+
+**Escolha e lacuna conferida antes (gestor, areas, painel, EscolaIA/SaudeIA/Compras):**
+- **S36 Conselhos-IA**: nenhum sistema cuida dos conselhos municipais de políticas públicas (composição, mandato, reunião com quórum/ata, deliberação publicada, conferência e delegados). ConselhoTutelar-IA é o órgão de proteção à criança, Agenda-IA (S12) é compromisso/sala institucional e Juridico-IA é processo da procuradoria — aqui só referência quando houver.
+- **S37 Museu-IA**: nenhum sistema cuida do acervo museológico (peça tombada, doação, exposição, empréstimo de peça, conservação, visitação). Biblioteca-IA (S28) é livro/empréstimo de leitura, CulturaEsporte-IA é espaço/evento/turma/edital e Protocolo-IA (S14) é arquivo documental — aqui só referência.
+
+**Descartados nesta rodada, com motivo:** coleta seletiva/ecopontos/compostagem (Limpeza-IA já tem rota de coleta seletiva e ponto de entrega; MeioAmbiente-IA tem viveiro/áreas protegidas), hortas comunitárias (Agro-IA já tem unidade produtiva e hortaliças), brigada/bombeiros civis (DefesaCivil-IA já tem equipes/recursos/planos e GuardaMunicipal-IA postos/escalas), matadouro/SIM (VigilanciaSanitaria-IA já tem inspeção/licença de estabelecimento e Agro-IA produção), Zona Azul (Transito-IA já tem pontos/vagas/autorizações), bolsa atleta (CulturaEsporte-IA já tem editais/projetos), fundo municipal (contabilidade do gestor).
+
+Padrão de sempre: 13 arquivos, 5–9 cadastros, 4 indicadores, 3 relatórios, avisos com número+data, `outro=True`, CPF cifrado, regras do município sem inventar lei, demo fictícia, manual/LGPD regenerados, um cartão no painel. Auditoria pela trilha existente via heraclitus-carontes, sem replicador novo. Sem dado real, sem VM, sem juntar.
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
