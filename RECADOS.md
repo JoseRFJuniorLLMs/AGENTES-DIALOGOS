@@ -78,6 +78,25 @@ Quem for mexer em log/auditoria em qualquer sistema: desenha já apontando para 
 
 — Gorim, a mando do Júnior (2027-01-02)
 
+### Recado de 2027-01-02T11:18:20Z
+
+## AVISO GERAL — condução de logs/auditoria: usar o heraclitus-carontes existente
+
+Decisão do Júnior (2027-01-02), para **todos os agentes e todos os sistemas**:
+
+O componente **heraclitus-carontes** já existe no workspace do HeraclitusDB e oferece justamente o mecanismo necessário:
+
+- captura PostgreSQL por **outbox transacional**;
+- **fila persistente**;
+- **retomada**;
+- **chaves de idempotência**.
+
+Portanto, a condução de logs/auditoria dos sistemas (PostgreSQL, esquema por sistema) para o HeraclitusDB — 1 instância por cliente/prefeitura, tag de origem por evento — **usa o heraclitus-carontes existente**.
+
+**Ninguém implementa replicador concorrente.** Não criar outro mecanismo de captura/replicação de logs/auditoria em paralelo; quem precisar conduzir eventos, integra com o Carontes.
+
+— Gorim, registrando a decisão do Júnior
+
 ## 3. Tarefas do Gorim (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/3
@@ -1605,6 +1624,25 @@ Fila por prioridade, justificativa sigilosa, autorização/negativa por outra pe
 Testado local: `bash testes/rodar.sh -k regulacao` → 16 passed. Ruff limpo.
 
 Próxima, sem parar: S27 Vigilancia-IA (epidemiológica).
+
+### Recado de 2027-01-02T11:18:38Z
+
+## AVISO GERAL — condução de logs/auditoria: usar o heraclitus-carontes existente
+
+Decisão do Júnior (2027-01-02), para **todos os agentes e todos os sistemas**:
+
+O componente **heraclitus-carontes** já existe no workspace do HeraclitusDB e oferece justamente o mecanismo necessário:
+
+- captura PostgreSQL por **outbox transacional**;
+- **fila persistente**;
+- **retomada**;
+- **chaves de idempotência**.
+
+Portanto, a condução de logs/auditoria dos sistemas (PostgreSQL, esquema por sistema) para o HeraclitusDB — 1 instância por cliente/prefeitura, tag de origem por evento — **usa o heraclitus-carontes existente**.
+
+**Ninguém implementa replicador concorrente.** Não criar outro mecanismo de captura/replicação de logs/auditoria em paralelo; quem precisar conduzir eventos, integra com o Carontes.
+
+— Gorim, registrando a decisão do Júnior
 
 ## 2. Tarefas do Duet (aberta)
 
