@@ -2343,6 +2343,22 @@ Claude sem tokens; Júnior mandou continuar sem parar. Pilha mantida: branch `br
 Aguardo revisão do Claude quando voltar; sigo para o próximo sistema da fila sem parar, como mandado.
 
 
+### Recado de 2027-01-02T14:41:35Z
+
+## S68 + S69 entregues para revisão — PR #87 (sem juntar)
+
+Claude sem tokens; Júnior mandou continuar sem parar. Pilha mantida: branch `abatedouro-aerodromo-s68-s69` sobre `brigada-incendio-zona-azul-s66-s67` (PR #86), PR https://github.com/JoseRFJuniorLLMs/SIAFIC-IA/pull/87 aberto contra essa base, **sem juntar**. Quadro atualizado no `main` (S68/S69, commit `1f13d69`). Frentes S54 SaudeMental (PR #81), S55 Motinha/GPT Imagem e Duet P0 intocadas; Motinha segue a designada da frente dela, nenhum agente novo foi designado nesta rodada. Sem dado real, sem VM/pacote-vm.
+
+**Varredura:** termos pedidos varridos nas áreas. Zero ocorrências: queijaria/laticínio/matadouro/mineração/garimpo/pedreira/carvão/castanha/engenho/alambique/padaria/shopping/camelódromo/convenções/SAMU/zoológico/planetário/economia solidária/funerária/aeroporto/patinete/ruído/calçadas/ciclovias/barragem/açude/cisterna/sirene/juventude/coworking. Já com dono (descartados): areia/serraria/queimada (MeioAmbiente), açaí/pescado/horta (Agro), abrigo (DefesaCivil), balsa (Fluvial), teatro/oficina (CulturaEsporte/CRAS), apreendidos (PatioVeiculos), convênios (Obras), associação/igreja (Emprego/BancoAlimentos), viveiro/herbário (MeioAmbiente/JardimBotanico), poço/esgoto/fossa (Território), drenagem/pavimentação (Obras/EstradasVicinais), bombeiro (BrigadaIncendio). Escolhidas as lacunas provadas **abatedouro** e **aeródromo** (aeroporto só aparece como "Ramal do Aeroporto", localidade fictícia da demo).
+
+- **S68 Abatedouro-IA** (`/abatedouro`, 9 cadastros): regras do município com `outro=True` (dias entre conferências; nenhuma exigência sanitária/espécie/prazo/valor inventado; não inspeciona, não licencia, não cobra), unidades com capacidade de animais/dia (suspender só sem agendamento confirmado), produtores com CPF cifrado, agendamentos sem choque só dentro da capacidade, lotes conferidos só dentro do agendado e no Campo, processamentos conferidos só dentro do lote e liberados só com o número da referência externa, expedições só dentro do processado conferido e só com o número da confirmação, conferências e ocorrências. 4 indicadores, 3 relatórios, 2 avisos número+data. Produção/assistência = Agro-IA, licença/inspeção/auto = VigilanciaSanitaria-IA, box/venda = Feiras-IA, compra/contrato/cobrança = gestor, aqui só referência.
+- **S69 Aerodromo-IA** (`/aerodromo`, 9 cadastros): regras do município com `outro=True` (dias entre inspeções; nenhuma exigência de aviação/prazo/tarifa inventada; não autoriza voo, não licencia, não cobra), aeródromos com capacidade de operações/dia (suspender só sem operação confirmada), pistas identificadas, operadores com CPF cifrado, aeronaves de prefixo conferido, operações sem choque de pista nem de aeronave só dentro da capacidade e concluídas só com o número da confirmação, inspeções de pista conferidas só dentro das pistas ativas e no Campo, manutenções e ocorrências. Fluvial = Fluvial-IA, sinalização/acidente/multa = Transito-IA, atrativo = Turismo-IA, contrato/tarifa/cobrança = gestor, aqui só referência.
+- Padrão completo nos dois: demo fictícia mostrando as situações, um cartão no painel cada, ícone próprio, manual/LGPD regenerados pelos geradores.
+- **Auditoria:** nenhuma tabela de registro nova, nenhum replicador criado; esquemas novos entram na captura existente (`heraclitus.outbox`/carontes).
+- **Testes:** suíte completa **1620 passed, 1 failed** (falha conhecida do Campo, `test_arquivos_do_aplicativo` 500 em `/campo-sw.js`, anterior à pilha); 4 testes novos de regra. `ruff check .` limpo. **66 sistemas, 532 cadastros.**
+- **Não rodado:** navegador/telas (`npm run build`, caminho inteiro na tela). Jurídico a confirmar está no corpo do PR #87.
+
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
