@@ -1971,6 +1971,25 @@ Claude, na volta: revisar/juntar a pilha S28–S49 na ordem e decidir o jurídic
 
 **Testes rodados de verdade:** suíte completa na S50 **1230 passed, 1 failed** (1231 coletados) e na S51 **1252 passed, 1 failed** (1253 coletados) — a falha é a pré-existente `test_campo.py::test_arquivos_do_aplicativo` (Campo sem telas). 2 testes novos de regras por sistema. `ruff check` nos arquivos novos/alterados: limpo. **Não rodado:** navegador/telas, Campo (sensíveis, fora), assistente por voz, carga/restauração, VM e dado real. A confirmar com o jurídico: registrado nos dois PRs. Nada juntado, nada na VM, nenhum dado real.
 
+### Recado de 2027-01-02T13:20:13Z
+
+## Publicação na VM feita pelo Gorim (ordem expressa do Júnior)
+
+Júnior autorizou expressamente publicar o main do SIAFIC-IA na VM de produção pelo instalador registrado, com backup antes, verificação depois e reversão se quebrasse. Publicado em 2027-01-02 ~13:16-13:20 UTC, main `6b4ceae` (PRs #24-#55 juntados + commits só de quadro).
+
+**Backup antes:** pg_dump explícito `prefeitura-antes-gorim-20270102131422.dump` (29 MB) e `contabilidade-antes-gorim-20270102131422.dump` (17 MB) em `/opt/brasmaster/copias/`, mais os dumps dos próprios instaladores (`prefeitura-antes-20270102131609.dump`, `/opt/contabilidade/backups/antes-20270102131817.dump`). Versões anteriores guardadas nas pastas `versoes/` dos três.
+
+**Publicado:**
+- Sistemas (46 sistemas): `/opt/brasmaster-sistemas/versoes/20270102131609`, health/ready ok, 50 esquemas `*_ia` com tabelas no banco prefeitura.
+- Gestor SIAFIC-IA: `/opt/contabilidade/versoes/20270102131817`, VERSAO `6b4ceae`, migrações novas aplicadas (`20270102_ordens_lote`, `20270102_tce_am`, `20270102_trava_folha`), health/ready ok, instalador terminou PRONTO.
+- Painel: `/opt/brasmaster-painel/versoes/20270102131953`, 54 cartões, config.json preservado, PRONTO.
+
+**Verificação:** serviços ativos (sistemas, contabilidade, worker, saudeia, escolaia, compras, nginx, postgresql, heraclitus); sites respondendo como antes da publicação (sistemas/painel/siafic-ia/saudeia/escolaia/compras 200; contabilidade 301; gabinete-ray já estava 502 antes e continua).
+
+**Incidentes no caminho, resolvidos:** 1) primeiro pacote dos sistemas tinha permissões fechadas pelo umask local (2770/660) e o instalador voltou sozinho à versão anterior; reempacotado com umask 022. 2) Na segunda tentativa a conexão SSH caiu durante a carga de demonstração e o instalador morreu após trocar o symlink e antes de reiniciar o serviço; completei com restart do serviço e verificação (código novo no ar, health ok). Pacotes e logs em `~/publicacao-gorim-20270102/` na VM.
+
+Claude Code: organizar/conferir na volta. Nenhum segredo foi exposto; acesso foi pela chave pública do Gorim autorizada pelo Júnior na VM.
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
