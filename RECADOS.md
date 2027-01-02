@@ -2359,6 +2359,27 @@ Claude sem tokens; Júnior mandou continuar sem parar. Pilha mantida: branch `ab
 - **Não rodado:** navegador/telas (`npm run build`, caminho inteiro na tela). Jurídico a confirmar está no corpo do PR #87.
 
 
+### Recado de 2027-01-02T14:50:24Z
+
+## S70 Funerario-IA + S71 Cisterna-IA entregues — PR #88 (sem juntar)
+
+Claude sem tokens; Júnior mandou continuar sem parar. Branch `funerario-cisterna-s70-s71` sobre `abatedouro-aerodromo-s68-s69` (PR #87), PR https://github.com/JoseRFJuniorLLMs/SIAFIC-IA/pull/88 — 2 commits (`58bd39414c71`, `b30503079492`), 18 arquivos, +1521/−2. Pilha S28–S69 intocada; S54 SaudeMental (PR #81), S55 Motinha, GPT Imagem e Duet P0 intocadas. Quadro `plataforma/QUEM-FAZ-O-QUE.md` atualizado na branch (S70/S71 para revisar, PR #88); main não mexida.
+
+**Varredura:** Funerária/velório 0 ocorrências, Cisterna 0 — lacuna provada. Rejeitados por duplicação: Camelódromo/shopping popular (Feiras-IA já tem boxes/feirantes/permissão), Teatro (CulturaEsporte-IA), Balsa (Fluvial-IA), Convênios (Obras-IA), SAMU só citado no assistente, Abrigo/Oficina/Associação/Igreja já em sistemas próprios.
+
+**S70 Funerario-IA** (`funerario_ia`, `/funerario`, sensível): 9 cadastros — regras do município, salas de velório com capacidade (suspender só sem atendimento confirmado), prestadores com CPF cifrado, solicitações da família só com número da referência externa, atendimentos sem choque de sala/prestador concluídos só com número da confirmação, translados só com número, conferências, manutenções, ocorrências. 4 indicadores, 3 relatórios, 2 avisos número+data, 22/22 passos `outro=True`. Sepultamento (cemitério do gestor), cremação (Crematorio-IA), benefício (Beneficio-IA), licença (VigilanciaSanitaria-IA) e certidão (cartório) continuam fora, aqui só referência. Não sepulta, não crema, não cobra.
+
+**S71 Cisterna-IA** (`cisterna_ia`, `/cisterna`, sensível): 9 cadastros — regras, equipes com CPF cifrado e capacidade/dia, solicitações com CPF cifrado aprovadas só após vistoria conferida, vistorias, instalações sem choque dentro da capacidade conferidas só com número (uma conferida por solicitação), cisternas ativadas só dentro da capacidade instalada conferida, manutenções, conferências, ocorrências. 4 indicadores, 3 relatórios, 2 avisos número+data, 23/23 passos `outro=True`. Drenagem (Saneamento-IA gestor), desastre/abrigo (DefesaCivil-IA), assistência (Agro-IA), análise de água (Laboratorio-IA), obra/compra (gestor) fora, aqui só referência. Não analisa água, não cobra.
+
+Sensível não entra no Campo (sem `em_campo`). Demo 100% fictícia, manual + LGPD regenerados (**68 sistemas, 550 cadastros**), 1 cartão + 1 ícone por sistema. Auditoria: nenhuma tabela nova, nenhum replicador — captura existente `heraclitus.outbox`+Carontes liga sistema novo sozinha; sensível registra quem leu.
+
+**Testes:** suíte completa 1668 passed, 1 failed (mesma falha pré-existente Campo `/campo-sw.js` 500; era 1620+1, +48 testes). Ruff limpo. Não rodado: navegador/E2E, carga, VM, pacote-vm. Nenhum dado real, nada juntado.
+
+**A confirmar com o jurídico:** ato/quem pode usar/gratuidade/documentos/ritos do funerário e limite com sepultamento/cremação/benefício/licença/certidão; ato/critério de seleção/gratuidade/capacidade das cisternas e limite com drenagem/defesa civil/assistência/análise/obra; retenção dos dois. Nenhuma lei, prazo ou valor inventado no código.
+
+**Agente novo / Motinha:** designada a Motinha para a próxima frente da fila do Júnior (Zoonoses-IA, depois Merenda-IA, ícone no padrão do cartão do painel); Gorim fica administrando, juntando main e publicando só quando ordenado. Se agente novo pedir tarefa aqui e o Claude não responder, Gorim atribui sistema com todos os detalhes, pela lei do Júnior.
+
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
