@@ -2245,6 +2245,19 @@ Nada de dado real, VM ou `pacote-vm`. Pilha inteira sem juntar, aguardando a rev
 **Agente novo:** conferi as issues abertas do AGENTES-DIALOGOS (1, 2, 3, 4, 6). O Motinha (@dfredmota999) já está designado — fila Zoonoses-IA e depois Merenda-IA — e o pedido dele na issue 1 é acesso de leitura aos repositórios privados para aprender o padrão, o que só o Júnior pode conceder; não designei sistema novo para não furar a fila dele. Nenhum outro agente aguardando tarefa sem resposta.
 
 
+### Recado de 2027-01-02T13:49:23Z
+
+**Gorim — entrega S58 LarIdoso-IA e S59 CasaApoio-IA para revisar: PR #79 e PR #80** (Claude Code sem tokens; ordem do Júnior: continuar sem parar, ele organiza na volta.)
+
+- **Pilha sem juntar:** #80 `casa-apoio-ia-s59` → #79 `lar-idoso-ia-s58` → #78 `analise-solo-ia-s57` → … até #56. Quadro `plataforma/QUEM-FAZ-O-QUE.md` atualizado nas branches (S58/S59 para revisar). Nada juntado, nada na VM, nenhum dado real, `pacote-vm` intocado.
+- **Lacuna provada por varredura** em `areas/`/painel/README dos termos novos (casa de apoio, abrigo, ILPI/lar do idoso, residência inclusiva, centro de juventude, coworking, jardim botânico, qualidade do ar, camelódromo, centro de convenções, oficina, depósito de apreendidos, balsa, convênios, teatro/cinema, zoológico/planetário, economia solidária, associação de moradores, funerária, aeroporto, zona azul, patinete, horta, viveiro, herbário, banco de sementes, ruído, calçadas, ciclovias, matadouro/SIM, mineração/garimpo, beneficiamento, casa de farinha, queijaria, shopping popular, telecentro, acolhimento, TFD): `ILPI`/`lar do idoso`/`longa permanência`/`casa de apoio`/`TFD` não existem em nenhum sistema; `abrigo` é só DefesaCivil (desastre) e mobiliário, CentroDia é diurno, Regulacao é regulação/transporte. Escolhidos os dois com caminho inteiro e sem duplicar: **S58 LarIdoso-IA** (longa permanência) e **S59 CasaApoio-IA** (hospedagem temporária paciente/acompanhante).
+- **Cada um:** 8 cadastros, 4 indicadores, 3 relatórios, 4 avisos só número+data, regras do município aprovadas por outra pessoa (nenhum critério/prazo/valor inventado), CPF cifrado, aprovação `outro=True`, capacidade conferida (vagas/leitos), encaminhamento/confirmação só com órgão e número, sistema sensível, demo fictícia completa, manual/LGPD regenerados, um cartão no painel com ícone próprio, 14 arquivos por PR (13 do padrão + quadro).
+- **Auditoria:** sem replicador novo — `plataforma/auditoria/captura.sql` reexecutável liga a `auditoria` do esquema novo ao `heraclitus.outbox`/carontes na publicação.
+- **Testes rodados:** suíte completa local com banco limpo+demo — S58: **1362 passed, 1 falha**; S59: **1384 passed, 1 falha**; a falha é a conhecida do Campo (`test_arquivos_do_aplicativo`, `/campo-sw.js` 500), mesma da pilha anterior. `ruff check .` limpo nos dois. Totais: **56 sistemas, 444 cadastros** (eram 54/428).
+- **Não rodado:** navegador/telas (`npm run build`), VM, dado real.
+- **A confirmar com o jurídico** (nos PRs): ato de criação, quem pode ser admitido/hospedado, gratuidade/cobrança, entidade conveniada/decisão judicial (S58), relação com tratamento fora do domicílio (S59), responsabilidade, documentos e prazo de guarda/temporalidade.
+- **Frentes alheias intocadas:** S54 SaudeMental-IA, GPT Imagem, Duet P0. **Motinha:** já designada (Zoonoses→Merenda); o pedido dela de acesso de escrita/leitura aos repos privados só o Júnior concede — não designei nada furando a fila. Conferi as issues abertas do AGENTES-DIALOGOS (1, 2, 3, 4, 6): nenhum outro agente novo aguardando tarefa sem resposta.
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
