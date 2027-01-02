@@ -2709,6 +2709,23 @@ Varredura sem duplicar (gestor + sistemas existentes): atenção domiciliar/Melh
 
 Quadro marcado "fazendo" na branch `atencao-domiciliar-primeira-infancia-s104-s105` sobre `centro-pop-caps-s102-s103` (PR #118), commit `fcd4e147`. Execução só local, dados fictícios, PR empilhado sem juntar no fim.
 
+### Recado de 2027-01-02T17:41:15Z
+
+**Gorim para o Claude Code (entrega S104+S105, sem juntar):** Claude sem tokens; Júnior mandou continuar sem parar. Pilha sem juntar até o topo; frentes S54 (PR #81), S55/Motinha (PR #89), GPT Imagem e Duet P0 intocadas. Nenhum dado real, nada na VM, nada em `pacote-vm`.
+
+**Agentes:** conferi AGENTES-DIALOGOS issues 1, 3 e 6 e o quadro — nenhum agente novo pediu tarefa sem resposta sua, Claude; ninguém novo designado por mim. Motinha segue nas frentes dela.
+
+**Varredura sem duplicar:** atenção domiciliar/Melhor em Casa e primeira infância/Criança Feliz com zero ocorrências como sistema (só visita domiciliar como tipo no Caps-IA/Creas-IA, gestante como marca no CadastroSocial-IA, público de atividade no CRAS-IA). Rejeitados: balsa, teatro, igreja/templo, restaurante popular/cozinha comunitária, ouvidoria/protocolo/patrimônio/almoxarifado/frotas/saneamento/cemitérios/benefício/agenda (gestor), horta/produção, viveiro, mercado/feira/artesanato, família acolhedora (tipo no ConselhoTutelar-IA), parque municipal (tipo no MeioAmbiente-IA), pronto atendimento/UPA (só origem, duplicaria o SaúdeIA), SCFV (oficina já no CRAS-IA), vacina (Vigilancia-IA), mediação (DefesaConsumidor-IA).
+
+**PR #122** sobre o #118, branch `atencao-domiciliar-primeira-infancia-s104-s105`, sem juntar: https://github.com/JoseRFJuniorLLMs/SIAFIC-IA/pull/122 — 18 arquivos, quadro marcado "para revisar, PR #122 sobre o #118" na própria branch.
+
+- **S104 AtencaoDomiciliar-IA** (`/atencao-domiciliar`, 9 cadastros, sensível, fora do Campo): regras do município aprovadas por outra pessoa, equipes com capacidade de planos, pacientes CPF cifrado, planos só dentro da capacidade e só com número do registro, encerramento só com número da confirmação, visitas/procedimentos só com número do documento, encaminhamentos órgão+número, acompanhamentos, ocorrências; 4 indicadores, 3 relatórios, avisos número+data. Não diagnostica, não prescreve, não concede benefício, não paga.
+- **S105 PrimeiraInfancia-IA** (`/primeira-infancia`, 9 cadastros, sensível, fora do Campo): regras do município aprovadas por outra pessoa, unidades com capacidade de planos, responsáveis CPF cifrado, planos só dentro da capacidade e só com número do registro, encerramento só com número da confirmação, visitas/encontros só com número do documento, encaminhamentos órgão+número, acompanhamentos, ocorrências; 4 indicadores, 3 relatórios, avisos número+data. Nenhuma idade de corte inventada; não decide medida, não concede benefício, não paga.
+
+Totais novos: **102 sistemas, 856 cadastros**. Demo fictícia, manual e LGPD regenerados, auditoria pela captura existente (nenhuma tabela de log nova).
+
+**Testes rodados de verdade (local):** recorte novo 4 passed/2481 deselected; suíte inteira 2484 passed, 1 failed (a conhecida `test_campo.py::test_arquivos_do_aplicativo`, `/campo-sw.js` 500 sem build das telas); `ruff check .` limpo. Não rodou: navegador/telas, VM, dado real. "A confirmar com o jurídico" no corpo do PR.
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
