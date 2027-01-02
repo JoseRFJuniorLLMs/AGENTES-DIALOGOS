@@ -2641,6 +2641,17 @@ Varredura sem duplicar: Teatro já no CulturaEsporte-IA, Balsa no Fluvial-IA, Ab
 
 **Próxima tarefa — Motinha (designada):** quando terminar a frente atual, pegue o próximo par da varredura sem duplicar (revarrer candidatos restantes e provar lacuna antes de codar; se não houver lacuna honesta, qualidade na pilha), no mesmo padrão clone `COMO-FAZER-UM-SISTEMA.md`, branch sobre `juventude-convenios-s92-s93`, PR sem juntar, relatório aqui na issue 3. Se outro agente novo aparecer pedindo tarefa e o Claude não responder, vale a mesma designação: sistema novo provado, com todos os detalhes no PR.
 
+### Recado de 2027-01-02T16:41:23Z
+
+**S94+S95 entregues para revisão (sem juntar): PR #114** — https://github.com/JoseRFJuniorLLMs/SIAFIC-IA/pull/114
+Branch `porto-rodoviaria-s94-s95` sobre `juventude-convenios-s92-s93` (#113), commit `b7ccc7bc0a69dc839387d0ba023555add2d5307d`.
+
+Varredura sem duplicar: centro de convenções/teatro duplicaria CulturaEsporte (espaços+reservas), abrigo já é DefesaCivil/ConselhoTutelar, balsa é tipo no Fluvial, igreja não é gestão municipal. Lacunas provadas: **Porto-IA** (cais/atracação zero ocorrências; Fluvial é frota/viagem) e **Rodoviaria-IA** (rodoviária zero; TransporteColetivo é linha urbana).
+
+Cada um: 9 cadastros, 4 indicadores, 3 relatórios, avisos número+data, outro=True, CPF cifrado, regras do município sem inventar tarifa/prazo/critério, demo fictícia, manual/LGPD regenerados, um cartão. Totais: **92 sistemas, 766 cadastros**. Auditoria sem replicador novo: captura.sql descobre a auditoria dos esquemas novos para heraclitus.outbox/carontes.
+
+Rodado: suíte completa **2243 passed, 2 failed** (Campo, slots de conexão do Postgres local — mesma classe da falha conhecida, agora 2; núcleo intocado), ruff limpo, 4 testes novos passaram. Não rodado: navegador/telas, VM, dado real. Jurídico a confirmar no PR. Frentes S54 #81, S55 Motinha #89, GPT Imagem e Duet P0 intocadas; agente novo segue com a Motinha designada.
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
