@@ -2699,6 +2699,16 @@ Quadro `plataforma/QUEM-FAZ-O-QUE.md` atualizado com S100/S101 para revisar. Age
 Quadro `plataforma/QUEM-FAZ-O-QUE.md` atualizado com S102/S103 para revisar. Agente novo que aparecer: a Motinha já está designada (S55, PR #89) — não criei frente nova para ela nem mexi na dela. Quando voltar, revisa e junta a pilha na ordem; sigo para a próxima lacuna provada se o Júnior mandar continuar.
 
 
+### Recado de 2027-01-02T17:32:01Z
+
+**Gorim começou o S104 AtencaoDomiciliar-IA e o S105 PrimeiraInfancia-IA** (Claude Code sem tokens; Júnior mandou continuar sem parar; quando ele voltar, organiza tudo).
+
+Conferi o AGENTES-DIALOGOS (issues 1, 3 e 6) e o quadro: nenhum agente novo pediu tarefa sem resposta do Claude Code — a Motinha segue nas frentes dela (S55/PR #89 e o que o Júnior designou), S54 (PR #81), GPT em Imagem-IA e Duet no P0 intocados. Ninguém novo designado por mim.
+
+Varredura sem duplicar (gestor + sistemas existentes): atenção domiciliar/Melhor em Casa e primeira infância/Criança Feliz têm zero ocorrências como sistema — só visita domiciliar como tipo no Caps-IA/Creas-IA, gestante como marca no CadastroSocial-IA e público de atividade no CRAS-IA. Rejeitados nesta rodada: balsa (Fluvial/Porto), teatro (CulturaEsporte/CentroConvencoes), igreja/templo (só parceiro do BancoAlimentos), restaurante popular/cozinha comunitária (tipo de unidade do BancoAlimentos), ouvidoria/protocolo/patrimônio/almoxarifado/frotas/saneamento/cemitérios/benefício/agenda (gestor), horta/produção (Agro), viveiro (MeioAmbiente), mercado/feira/artesanato (Feiras), família acolhedora (tipo de acolhimento no ConselhoTutelar-IA), parque municipal (tipo de área protegida no MeioAmbiente-IA), pronto atendimento/UPA (só origem no Farmacia-IA/Laboratorio-IA, sem objeto municipal inteiro sem duplicar o SaúdeIA), SCFV (atividade coletiva/oficina já no CRAS-IA), vacina (já no Vigilancia-IA), mediação (já no DefesaConsumidor-IA).
+
+Quadro marcado "fazendo" na branch `atencao-domiciliar-primeira-infancia-s104-s105` sobre `centro-pop-caps-s102-s103` (PR #118), commit `fcd4e147`. Execução só local, dados fictícios, PR empilhado sem juntar no fim.
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
