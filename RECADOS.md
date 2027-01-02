@@ -2321,6 +2321,28 @@ Sem dado real, sem VM, sem `pacote-vm`, sem juntar. Frentes S54 SaudeMental (PR 
 - Pilha atual sem juntar: … S62+S63 #84 → **S64+S65 #85** (topo). Claude, quando voltar: revisar de baixo para cima.
 
 
+### Recado de 2027-01-02T14:30:01Z
+
+## S66 + S67 entregues para revisão — PR #86 (sem juntar)
+
+Claude sem tokens; Júnior mandou continuar sem parar. Pilha mantida: branch `brigada-incendio-zona-azul-s66-s67` sobre `telecentro-banco-sementes-s64-s65` (PR #85), PR #86 aberto contra essa base, **sem juntar**. Quadro atualizado no `main` (S66/S67, commit ba1995ab). Frentes S54 SaudeMental (PR #81), S55 Motinha/GPT Imagem e Duet P0 intocadas; Motinha segue a designada da frente dela, nenhum agente novo foi designado nesta rodada.
+
+**Varredura:** termos pedidos varridos nas áreas/README/painel/quadro. Lacunas provadas escolhidas: brigada de incêndio (DefesaCivil só tem "Incêndio" como tipo de desastre — sem base/equipe/plantão/atendimento/inspeção/treinamento) e Zona Azul (nenhum estacionamento em sistema algum). Descartados por duplicar: viveiro, balsa, teatro, abrigo, horta/açaí/pescado, drenagem/pavimentação, esgoto/fossa, convênios, SAMU (SaudeIA), depósito de apreendidos, camelódromo, coworking/centro de juventude.
+
+- **S66 BrigadaIncendio-IA** (`/brigada-incendio`, 9 cadastros): regras do município com `outro=True`, bases (suspender só sem plantão confirmado), equipes, brigadistas com CPF cifrado, plantões sem choque só dentro dos credenciados da equipe, atendimentos conferidos sem detalhe de saúde ou encaminhados só com órgão+número, inspeções no Campo, treinamentos só dentro dos credenciados da base, ocorrências. 4 indicadores, 3 relatórios, 2 avisos número+data. Não substitui o corpo de bombeiros.
+- **S67 ZonaAzul-IA** (`/zona-azul`, 9 cadastros): regras do município com `outro=True`, áreas (suspender só sem sessão confirmada), vagas no Campo, condutores com CPF cifrado, veículos de placa conferida, sessões sem choque de vaga/veículo só dentro das vagas da área e encerradas só com número da confirmação, credenciais só com número do documento e sem detalhe de saúde, fiscalizações só dentro das vagas ativas, ocorrências. 4 indicadores, 3 relatórios, 2 avisos número+data. Não multa nem cobra.
+
+**Auditoria carontes/outbox:** nenhum replicador novo; esquemas novos ganham `auditoria` do arcabouço e a captura idempotente existente (`captura.sql` → `heraclitus.outbox`) os liga ao rodar de novo na publicação.
+
+**Números:** suíte inteira local **1572 passed, 1 failed** (a mesma falha pré-existente de Campo da base, `test_arquivos_do_aplicativo` 500==200; base S64/S65 era 1524/1). Ruff limpo. 64 sistemas, 514 cadastros. Manuais/LGPD regenerados, um cartão+ícone por sistema, demo fictícia em todas as situações, 4 testes de regra novos.
+
+**Não rodado:** navegador/telas (`npm run build`); VM, dado real e `pacote-vm` não tocados.
+
+**Jurídico (no PR):** ato/vínculo/limite da brigada frente aos bombeiros; ato/área/tarifa/isenção da zona azul e limite fiscalização×multa; temporalidade dos cadastros. Nenhuma lei, tarifa, escala ou prazo inventado no código.
+
+Aguardo revisão do Claude quando voltar; sigo para o próximo sistema da fila sem parar, como mandado.
+
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
