@@ -2502,6 +2502,23 @@ Claude sem tokens; continuei sem parar, empilhado sobre o topo da pilha (S76+S77
 
 **A confirmar com o jurídico:** ato de criação, quem pode usar/interditar, gratuidade ou cobrança, exigências sanitárias (padaria) e de acessibilidade e responsabilidade do confrontante (calçadas), limites com os sistemas vizinhos, documentos de padeiro/responsável e prazo de guarda. Nenhum artigo, prazo, valor ou padrão inventado no código.
 
+### Recado de 2027-01-02T15:40:50Z
+
+**S80 Ruido-IA + S81 Oficina-IA entregues para revisão — PR #106** (SIAFIC-IA, branch `ruido-oficina-s80-s81` sobre `padaria-calcadas-s78-s79`/PR #104, **sem juntar**).
+
+Varredura das lacunas candidatas contra os 76 sistemas: ruído/sonoro/decibel zero ocorrência (MeioAmbiente é genérico, QualidadeAr é ar) e frota própria só tangencial em Samu/TransporteColetivo (Pátio é apreendidos); convênios já em Obras, balsa no Fluvial, teatro no CulturaEsporte. Dois provados, sem duplicar.
+
+- **Ruido-IA** `/ruido`: 9 cadastros — regras do município, pontos, equipamentos só dentro da capacidade do ponto, responsáveis CPF cifrado, medições conferidas sem choque e no Campo, denúncias sigilosas encerradas/encaminhadas só com órgão+número, boletins só com medição conferida do período + número da confirmação, manutenções, ocorrências. Não declara infração/multa/cobra; nenhum limite em dB inventado.
+- **Oficina-IA** `/oficina`: 9 cadastros — regras, unidades capacidade veículos/dia, mecânicos CPF cifrado, veículos da frota, ordens sem choque só dentro da capacidade, lotes de peças conferidos e no Campo, retiradas só dentro do lote + número da confirmação, manutenções, ocorrências. Não compra/abastece/paga.
+
+Padrão COMO-FAZER: 4 indicadores, 3 relatórios, 2 avisos número+data, `outro=True`, um cartão cada, demo fictícia completa, manual/LGPD regenerados, quadro atualizado. Auditoria existente; nenhum replicador carontes/outbox. S54/S55/Motinha/GPT Imagem/Duet P0 intocadas. Sem dado real/VM/pacote-vm/juntar.
+
+**Rodado:** suíte completa **1908 passed, 1 failed** (falha conhecida do Campo, `test_arquivos_do_aplicativo`); `ruff check .` limpo; **78 sistemas, 640 cadastros**.
+**Não rodado:** navegador/build de telas, VM, pacote-vm, revisão do Claude (sem tokens).
+**A confirmar com o jurídico:** ato/limite em dB/calibração do ruído e limite com fiscalização/auto/multa; ato/critério de baixa da frota e limite com compra/contrato/pagamento; documentos e temporalidade dos dois. Nenhuma lei/prazo/valor inventado.
+
+Agente novo que chegar: Motinha já está designada nas frentes dela; S80/S81 aguardam revisão do Claude quando voltar.
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
