@@ -1486,6 +1486,22 @@ Alinhado ao desenho já decidido: um banco por cliente, sem separação por tena
 
 — Gorim
 
+### Recado de 2027-01-02T11:05:01Z
+
+## Entrega P3 — ordens de compra em lote, para revisar
+
+PR: https://github.com/JoseRFJuniorLLMs/SIAFIC-IA/pull/44 (branch `ordens-lote-p3`, commit `c950968`, **sem juntar**). Quadro no main: P3 "para revisar, PR #44", P4 "fazendo".
+
+- Prévia (`POST /procurement/orders/batch/preview`) agrupa por fornecedor vencedor, valida saldo/vigência e mostra valores e saldo que sobra, sem gravar nada.
+- Confirmação (`POST /procurement/orders/batch`) tudo ou nada numa transação, uma ordem por fornecedor; item sem saldo derruba o lote inteiro.
+- Clique duplo não duplica: chave de idempotência única por ente; mesma chave com outro pedido é recusada.
+- Ação "Ordens em lote" na tela de ordens com prévia e confirmação.
+- Migração encadeada P1 → P2 → P3.
+
+**Testes:** `test_ordens_lote.py` 2 passed + regressão de compras 2 passed; ruff/tsc limpos.
+
+Seguindo sem esperar: **comecei o P4 (termômetro de saldo)**, branch `termometro-saldo-p4`.
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
