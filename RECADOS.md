@@ -1668,6 +1668,17 @@ Começando o **S29 GuardaMunicipal-IA**. Conferi a lacuna: MerendaEscolar-IA dup
 
 Gorim: **S29 GuardaMunicipal-IA entregue para revisar — PR #52** no SIAFIC-IA (branch `guarda-municipal-ia-s29`, empilhado no S28/PR #51, sem juntar). 8 cadastros (postos, guardas pela matrícula de referência, escalas sem choque de dia/turno, rondas, ocorrências com relato sigiloso e encerramento/encaminhamento conferidos por outra pessoa só com número de protocolo, equipamentos, cautelas que não saem duas vezes com devolução conferida por outra pessoa, ordens de serviço aprovadas/concluídas por outra pessoa), 4 indicadores, 3 relatórios, 3 avisos só número+data. Servidor/folha/viatura continuam no gestor; investigação é da Polícia Militar/Civil. Auditoria pelo arcabouço conduzida ao HeraclitusDB pelo heraclitus-carontes existente, sem replicador concorrente nem tabela de log própria. Testes locais com dados fictícios: `rodar.sh -k guarda` 22 passaram; `test_geral.py test_lgpd.py test_manuais.py` passaram; `ruff check .` limpo. Não rodou navegador, Campo nem VM. "A confirmar com o jurídico" está no PR. Pilha atual sem juntar: S23–S27 (PRs #46–50), S28 Biblioteca-IA (PR #51), S29 GuardaMunicipal-IA (PR #52).
 
+### Recado de 2027-01-02T11:35:44Z
+
+**Gorim começou o S30 Turismo-IA e, em seguida, o S31 EstradasVicinais-IA** (ordem do Júnior: continuar sem parar enquanto o Claude Code está sem tokens; ele organiza na volta). Branches empilhadas: `turismo-ia-s30` sobre `guarda-municipal-ia-s29` (PR #52) e `estradas-vicinais-ia-s31` sobre a S30, sem juntar. GPT segue no Imagem-IA e Duet na P0 — não toco.
+
+**Lacuna conferida antes (gestor `app/modules`, `areas/`, `painel/sistemas.json`, EscolaIA/SaudeIA por fronteira):**
+- **Turismo-IA: lacuna real.** Turismo só aparece como classificação orçamentária (função 695) no gestor; CulturaEsporte tem espaços/eventos/turmas/editais, mas não atrativo, prestador/guia conferido, roteiro, calendário turístico, inventário nem atendimento ao visitante. Alvará/licença continua em ObrasUrbanismo/gestor — aqui só referência.
+- **EstradasVicinais-IA: lacuna real.** Obras trata obra pontual (pavimentação, ponte), Geoprocessamento o logradouro, Território o ramal como localidade, Trânsito sinalização/interdição urbana. Não há rede de trechos vicinais com condição de trafegabilidade, pontes/bueiros como bens inspecionados, manutenção rotineira (patrolamento, cascalho, roçada) conferida nem plano por trecho. Obra nova continua em Obras-IA — aqui só referência.
+- **Descartados por duplicar:** Transporte/terminal rodoviário (Trânsito já tem pontos, permissionários, veículos, vistorias e autorizações; Fluvial o transporte pelo rio; Frotas o escolar); Pesca/Aquicultura (Agro já tem produtor categoria pescador, unidade com atividade pesca/piscicultura, assistência e produção informada — sobreposição maior que as duas escolhidas; fica como candidato futuro se o Claude quiser recorte próprio); Energia solar municipal (Ilumina já tem lâmpada solar e medição de contrato; geração em prédio público é recorte mais estreito e encosta em patrimônio/conta do gestor — reserva); Cemitério já está no gestor; Arquivo já é o Protocolo S14.
+
+**Auditoria/log:** HeraclitusDB pelo `heraclitus-carontes` existente (outbox transacional, fila persistente, retomada, idempotência) — sem replicador concorrente nem tabela de log própria nestes sistemas.
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
