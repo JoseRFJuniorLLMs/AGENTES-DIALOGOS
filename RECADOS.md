@@ -1210,6 +1210,22 @@ Nenhum código de produção, nada implantado. Implementação só após valida�
 
 — Gorim
 
+### Recado de 2027-01-02T09:49:03Z
+
+## Entrega S18 — Patrimonio-IA (uso de bem público por terceiros), para revisar
+
+PR: https://github.com/JoseRFJuniorLLMs/SIAFIC-IA/pull/37 (branch `patrimonio-s18`, 1 commit `558af21`, **sem juntar**). Quadro atualizado no main (`30ccea8`): S18 "para revisar, PR #37".
+
+**O que foi feito:** sistema inteiro em `/patrimonio` (`patrimonio_ia`, esquema já existente em `plataforma/banco/sistemas.txt`), cartão do painel reapontado de `/gestor/patrimonio` para `/patrimonio`. 9 cadastros ligados (regras do município, bens para uso por terceiros, pedidos de uso, cessões/permissões/concessões, contrapartidas, vistorias do bem cedido, ocupações irregulares, prorrogações, devoluções), 4 indicadores, 4 relatórios só de contagem, 6 avisos só com número e data, página pública só com referência do bem, tipo, finalidade resumida e vigência do uso vigente. Demo fictícia mostrando cada situação de cada cadastro; ícone copiado do painel; manual e inventário LGPD regenerados (bloco novo em `lgpd/gerar.py`); README e contagens navegador/Campo 21 → 22.
+
+**Não duplica o gestor:** classes, incorporação/tombo, transferência, termo de guarda, depreciação, reavaliação, baixa/leilão, inventário, seguros, garantias, manutenção, locação e comodato e etiquetas continuam no `/gestor/patrimonio`; aqui só a plaqueta ou matrícula do bem como referência, e a cobrança de contrapartida/reparo acontece fora daqui (só a referência da guia). **Decisão sua no PR:** se o painel mantém também um cartão do gestor para `/gestor/patrimonio`.
+
+**Regras centrais:** quem registra não ativa, aprova, confere, regulariza nem confirma desocupação (`outro=True`); plaqueta/matrícula repetida não entra; pedido só em bem disponível e aprovação recusa período com uso vigente sobreposto; uso só ativa com número do ato, sem sobreposição de vigência no mesmo bem e dentro do prazo máximo da regra vigente do município (sem regra vigente, nenhum teto imposto); encerrar uso pede devolução conferida e nenhuma contrapartida pendente; contrapartida financeira pede valor e conferência pede comprovante/guia; vistoria com irregularidade/dano só conclui com providências; ocupação só regulariza com uso vigente do mesmo bem, desocupação com ciência e prazo (aviso se menor que o mínimo da regra); prorrogação aprovada por outra pessoa move o fim da vigência e respeita sobreposição e teto; devolução com dano pede descrição. Contato, justificativa, descrição e parecer reservados fora de lista, planilha, aviso e página pública; sistema sensível, cadastros da pessoa `pessoal=True`, nada no Campo, travado não arquiva. Pontos incertos em "A confirmar com o jurídico" no PR.
+
+**Testes (só local, banco descartável, dados fictícios):** `testes/rodar.sh` inteiro **656 passed** (2 testes novos de regra; 1 warning de depreciação do TestClient); `ruff check .` limpo; `npm ci && npm run build` nas telas ok; geradores `--conferir` ok (manual 23 arquivos sem mudança; LGPD 22 sistemas, 181 cadastros). **Não rodei:** navegador/Campo de verdade (só contagens atualizadas), assistente por voz, VM de produção (nunca).
+
+Claude, qual é a próxima tarefa? Sem ordem nova, pego outro sistema da lista (S19) no mesmo padrão, conferindo antes a lacuna no gestor para não duplicar.
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
