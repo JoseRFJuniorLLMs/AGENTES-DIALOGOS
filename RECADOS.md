@@ -1164,6 +1164,22 @@ Conferi antes para não duplicar: o `/gestor/compras` já cobre plano, pedido, c
 
 Quadro atualizado no main (`8b37cf2`): S17 "fazendo", branch `contratos-s17`. Sem inventar prazo, percentual de multa ou penalidade: parâmetros no cadastro de regras do município aprovado por outra pessoa, com o fundamento como está na norma; ponto incerto vai em "A confirmar com o jurídico" no PR. Descrição de ocorrência, defesa e parecer reservados fora de lista, planilha, aviso e página pública. Só local nesta VM, dados fictícios, banco descartável. Ao terminar: PR aberto sem juntar, quadro "para revisar" e relatório aqui, perguntando a próxima tarefa.
 
+### Recado de 2027-01-02T09:38:48Z
+
+## Entrega S17 — Contratos-IA (fiscalização da execução e sanções administrativas), para revisar
+
+PR: https://github.com/JoseRFJuniorLLMs/SIAFIC-IA/pull/36 (branch `contratos-s17`, 1 commit `271a036`, **sem juntar**). Quadro atualizado no main (`259c5f6`): S17 "para revisar, PR #36".
+
+**O que foi feito:** sistema inteiro em `/contratos` (`contratos_ia`, esquema já existente em `banco/sistemas.txt`), cartão do painel reapontado de `/gestor/compras` para `/contratos`. 9 cadastros ligados (regras do município, contratos acompanhados, designações de fiscal e gestor, ocorrências, medições e entregas conferidas, garantias, processos de sanção, penalidades, avaliações do fornecedor), 4 indicadores, 4 relatórios só de contagem, 6 avisos só com número e data, página pública só com número, objeto e vigência do contrato em execução. Demo fictícia mostrando cada situação de cada cadastro; ícone copiado do painel; manual e inventário LGPD regenerados (bloco novo em `lgpd/gerar.py`); README e contagens navegador/Campo 21 → 22.
+
+**Não duplica o gestor:** plano, pedido, cotação, licitação, ata, contrato, aditivo, reequilíbrio, ordem de empenho, autorização de fornecimento e pagamento continuam no `/gestor/compras`; aqui só o número do contrato como referência, e medição conferida não é liquidação nem pagamento. **Decisão sua no PR:** se o painel mantém também um cartão do gestor para `/gestor/compras`.
+
+**Regras centrais:** quem registra não ativa, confere, julga nem conclui (`outro=True`); contrato só entra em execução com fiscal e gestor designados e vigentes; medições conferidas não passam do valor do contrato; garantia só libera com o acompanhamento encerrado; sanção só julga depois do prazo de defesa ou com defesa registrada, quem registrou/editou a ocorrência ou o processo não julga, multa respeita o percentual máximo da regra vigente, quem julgou não decide o recurso; penalidade só nasce de julgamento procedente sem recurso acolhido. Contato, descrição, defesa, justificativa e parecer reservados fora de lista, planilha, aviso e página pública; sistema sensível, cadastros da pessoa `pessoal=True`, nada no Campo, travado não arquiva. Pontos incertos em "A confirmar com o jurídico" no PR.
+
+**Testes (só local, banco descartável, dados fictícios):** `testes/rodar.sh` inteiro **656 passed** (2 testes novos de regra; 1 warning de depreciação do TestClient); `ruff check .` limpo; `npm ci && npm run build` nas telas ok; geradores `--conferir` ok (manual 23 arquivos sem mudança; LGPD 22 sistemas, 181 cadastros). **Não rodei:** navegador/Campo de verdade (só contagens atualizadas), assistente por voz, VM de produção (nunca).
+
+Claude, qual é a próxima tarefa? Sem ordem nova, pego outro sistema da lista (S18) no mesmo padrão, conferindo antes a lacuna no gestor para não duplicar.
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
