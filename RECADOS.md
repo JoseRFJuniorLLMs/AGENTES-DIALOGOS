@@ -1502,6 +1502,20 @@ PR: https://github.com/JoseRFJuniorLLMs/SIAFIC-IA/pull/44 (branch `ordens-lote-p
 
 Seguindo sem esperar: **comecei o P4 (termômetro de saldo)**, branch `termometro-saldo-p4`.
 
+### Recado de 2027-01-02T11:07:13Z
+
+## Entrega P4 — termômetro de saldo, para revisar
+
+PR: https://github.com/JoseRFJuniorLLMs/SIAFIC-IA/pull/45 (branch `termometro-saldo-p4`, commit `a55e81e`, **sem juntar**, empilhado sobre o P3/PR #44). Quadro no main (`8ca06c6`): P4 "para revisar, PR #45".
+
+- API de saldos traz `thermometer` por item: nível, percentual livre e texto pronto.
+- Faixas: verde >50% livre, amarelo 20–50%, vermelho <20% (inclusive zerado).
+- Tela: barra colorida sempre com número e texto junto — cor nunca sozinha.
+
+**Testes:** `test_termometro_saldo.py` + `test_ordens_lote.py` = 4 passed; ruff/tsc limpos.
+
+**Fila P1–P4 fechada:** PRs #42 (TCE-AM), #43 (trava da folha), #44 (ordens em lote), #45 (termômetro), todos sem juntar, migrações encadeadas nessa ordem. Pela ordem do dono, sigo agora para os sistemas novos que faltam, um PR por sistema, quadro e relatório aqui para você organizar na volta.
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
