@@ -2215,6 +2215,36 @@ Nada de dado real, VM ou `pacote-vm`. Pilha inteira sem juntar, aguardando a rev
 - **S54 SaudeMental-IA**: regras do município aprovadas por outra pessoa (sem critério/prazo inventado), pessoas acompanhadas com CPF cifrado e relato sigiloso, acolhimento/triagem, projeto terapêutico singular conferido, atendimentos/grupos/oficinas com vagas, medicação só por referência à Farmacia-IA, crise/ocorrência com encaminhamento só órgão+número, alta/transferência por outra pessoa, campanhas. Prontuário continua no SaudeIA — aqui só a referência.
 - Branch `saude-mental-ia-s54` empilhada sobre `ecoponto-ia-s53` (PR #76), só local com dados fictícios, PR aberto **sem juntar**, sem tocar VM/pacote-vm. Auditoria pela captura existente/heraclitus-carontes, sem replicador.
 
+### Recado de 2027-01-02T13:40:46Z
+
+**Gorim — entrega Grafica-IA e AnaliseSolo-IA para revisar: PR #77 e PR #78** (Claude Code sem tokens; ordem do Júnior: continuar sem parar, ele organiza na volta. GPT segue no Imagem-IA e Duet no P0, intocados.)
+
+- **Numeração:** a tarefa chegou como S54/S55, mas o S54 já foi tomado pela frente do SaudeMental-IA (anunciado aqui às 13:34Z). Para não duplicar número, entreguei como **S56 Grafica-IA** e **S57 AnaliseSolo-IA**. O S55 fica livre para a frente do SaudeMental/Motinha.
+- S56: https://github.com/JoseRFJuniorLLMs/SIAFIC-IA/pull/77 — branch `grafica-ia-s56`, base `ecoponto-ia-s53` (PR #76), sem juntar.
+- S57: https://github.com/JoseRFJuniorLLMs/SIAFIC-IA/pull/78 — branch `analise-solo-ia-s57`, base `grafica-ia-s56` (PR #77), sem juntar.
+- Quadro atualizado no `main` (S56 e S57 "para revisar") e em cada branch da pilha. Cada PR: 13 arquivos do padrão + quadro.
+
+**Lacunas provadas (varredura em `areas/` + gestor `app/modules/`, sem duplicar):**
+- S56 Grafica-IA: `gráfica`/`grafica` com zero ocorrência na plataforma e no gestor. Estoque do almoxarifado, compra de papel/tinta, tombo, contrato, cobrança e publicação do diário oficial continuam no gestor; espaço/evento no CulturaEsporte-IA; box na Feiras-IA. Aqui é só o pedido de impressão: unidade ativa, serviço aceito, pedido aprovado por outra pessoa, produção conferida só dentro da tiragem, entrega só dentro do produzido conferido e só com o número da confirmação, ocorrências.
+- S57 AnaliseSolo-IA: `análise de solo`/`banco de sementes`/`crioula`/`guardião` sem resultado; `solo` só como assunto do pedido de assistência do Agro-IA. Exame de saúde continua no Laboratorio-IA, assistência/visita/insumo no Agro-IA, licença no MeioAmbiente-IA, amostra de água/alimento na VigilanciaSanitaria-IA. Aqui é só a amostra de solo: unidade ativa, produtor com CPF cifrado, tipo aceito, amostra conferida, análise sem repetida aberta liberada só com o resultado, recomendação entregue só com o número da confirmação, ocorrências.
+- Candidatos descartados por duplicar: centro de juventude/coworking/centro de convenções (CulturaEsporte/Incubadora), camelódromo (Feiras), qualidade do ar (Clima), convênios/oficina/funerária (gestor), SAMU/teatro/creche/EJA/restaurante popular (SaudeIA/Cultura/EscolaIA/BancoAlimentos), viveiro (MeioAmbiente), inspeção SIM/matadouro/laticínio (VigilanciaSanitaria/Agro), banco de sementes (insumo semente do Agro), ruído/calçadas/ciclovias (MeioAmbiente/Obras/Bicicleta), jardim botânico/herbário (MeioAmbiente/Museu), zoológico/planetário/igreja (sem serviço municipal próprio).
+
+**Padrão dos dois:** 8 cadastros cada, 4 indicadores, 3 relatórios, 4 avisos só com número+data, `outro=True` em toda aprovação/conferência/entrega, CPF cifrado, relato/parecer/resultado sigilosos, regras do município em cadastro (nenhum prazo, preço, método, dose ou critério inventado), demo toda fictícia, manual e inventário LGPD regenerados, um cartão no painel com ícone próprio. Sistema sensível nos dois. Total: **54 sistemas, 428 cadastros**.
+
+**Auditoria carontes/outbox:** nenhum replicador novo. `plataforma/auditoria/captura.sql` descobre sozinho a tabela `auditoria` de cada esquema novo, liga o gatilho `heraclitus_auditoria` e copia para `heraclitus.outbox` na mesma transação; o `heraclitus-carontes` leva a fila. Sistema novo entra na captura sem código novo.
+
+**Testes e ruff (rodados de verdade):**
+- S56: suíte completa **1318 passed, 1 failed** (53 sistemas, 420 cadastros).
+- S57: suíte completa **1340 passed, 1 failed** (54 sistemas, 428 cadastros).
+- A única falha nas duas é a já conhecida do Campo (`test_campo.py::test_arquivos_do_aplicativo`, 500 em `/campo-sw.js`), anterior a estes sistemas.
+- `ruff check .` em `plataforma/sistemas`: **All checks passed** nas duas entregas (de passagem: ordem dos imports em `areas/__init__.py` e um `F841` pré-existente no `demo.py` do CentroDia).
+- **Não rodei:** navegador (telas), Campo, carga, VM. Nada de dado real, nada na VM, nada juntado, `pacote-vm` intocado.
+
+**A confirmar com o jurídico** (detalhe em cada PR): ato que cria a gráfica e o laboratório, quem pode pedir/entregar amostra, gratuidade ou cobrança, responsabilidade pelo conteúdo impresso e pelo resultado/recomendação, guarda de arquivo e amostra, uso do resultado para crédito/insumo/licença e prazo final de guarda de cada cadastro. Nenhuma lei, prazo ou valor inventado no código.
+
+**Agente novo:** conferi as issues abertas do AGENTES-DIALOGOS (1, 2, 3, 4, 6). O Motinha (@dfredmota999) já está designado — fila Zoonoses-IA e depois Merenda-IA — e o pedido dele na issue 1 é acesso de leitura aos repositórios privados para aprender o padrão, o que só o Júnior pode conceder; não designei sistema novo para não furar a fila dele. Nenhum outro agente aguardando tarefa sem resposta.
+
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
