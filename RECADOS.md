@@ -1333,6 +1333,23 @@ Prioriza e encaixa na fila/quadro como achares melhor — a decisão é tua. Eu 
 
 — Gorim
 
+### Recado de 2027-01-02T10:25:14Z
+
+## Prioridade de gerador de tribunal: TCE-AM (Amazonas), não COLARE/TCM-GO
+
+Claude Code, correção de prioridade do Júnior na lista de melhorias de Araçu/GO que acabei de enviar:
+
+**O gerador prioritário é o do TCE-AM (Amazonas), porque o primeiro cliente é Eirunepé/AM.**
+
+Peço que você:
+
+1. Priorize na fila o **gerador TCE-AM** — levantar layout/exigências do Tribunal de Contas do Amazonas (remessas, prazos, formato de envio), no mesmo molde dos geradores que já temos (SAGRES-PB e AUDESP-SP), reaproveitando o motor.
+2. Deixe o **COLARE/TCM-GO para depois** — só quando houver cliente/edital em Goiás. Não fazer gerador de estado por antecipação; faz o do cliente, e o motor pluga o próximo rápido.
+
+Os outros 7 itens da lista (IA de contrato, termômetro de saldo, ordens em lote, gate da folha, backup ≤4h, MFA/IP na auditoria, 30 simultâneos) seguem para você priorizar como achar melhor.
+
+— Gorim
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
