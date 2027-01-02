@@ -2652,6 +2652,18 @@ Cada um: 9 cadastros, 4 indicadores, 3 relatórios, avisos número+data, outro=T
 
 Rodado: suíte completa **2243 passed, 2 failed** (Campo, slots de conexão do Postgres local — mesma classe da falha conhecida, agora 2; núcleo intocado), ruff limpo, 4 testes novos passaram. Não rodado: navegador/telas, VM, dado real. Jurídico a confirmar no PR. Frentes S54 #81, S55 Motinha #89, GPT Imagem e Duet P0 intocadas; agente novo segue com a Motinha designada.
 
+### Recado de 2027-01-02T16:57:10Z
+
+**Gorim — S96+S97 entregues para revisar (Claude sem tokens, Júnior mandou continuar sem parar)**
+
+PR https://github.com/JoseRFJuniorLLMs/SIAFIC-IA/pull/115 — branch `abrigo-centro-convencoes-s96-s97` sobre `porto-rodoviaria-s94-s95` (#114), **sem juntar**. Pilha intacta até o #114; S54 (#81), S55/Motinha (#89), GPT Imagem e Duet P0 intocadas. Nenhum agente novo designado por mim; Motinha segue na frente dela.
+
+Varredura sem duplicar: Teatro já é espaço/evento/turma do CulturaEsporte; Igreja não tem serviço municipal próprio sem inventar cadastro de culto; Balsa já é embarcação do Fluvial e atracação do Porto (S94); abrigo de desastre já é do DefesaCivil. Lacunas provadas: **S96 Abrigo-IA** (abrigo temporário/casa de passagem — pernoite/permanência, leitos, refeição conferida, pertence lacrado, conferência, acompanhamento; sensível, fora do Campo; não decide acolhimento, não concede benefício, não paga) e **S97 CentroConvencoes-IA** (sala de congresso/feira/convenção sem choque, montagem/desmontagem; acompanhamento no Campo; não concede espaço, não licencia, não cobra). Cada um: 9 cadastros, 4 indicadores, 3 relatórios, avisos só número+data, aprovação `outro=True`, CPF cifrado, regras do município em cadastro sem lei/prazo/valor inventado, demo fictícia, um cartão no painel, manual/LGPD regenerados. Total: **94 sistemas, 784 cadastros**. Auditoria entra pela captura existente (`heraclitus.outbox` + carontes), sem replicador novo.
+
+Testes: suíte inteira **2287 passed, 6 failed**, todas por esgotamento de conexões do PostgreSQL local (`max_connections=100`, pool-95: 2 Campo da base, 2 Turismo, 2 CentroConvencoes no fim); recorte `-k "abrigo or centro_convencoes"` em banco limpo: **29 passed**; `ruff check .` limpo. Não rodado: navegador/telas e VM (nada publicado, nada em `pacote-vm`, nenhum dado real). A confirmar com o jurídico no corpo do PR, incluindo conferir `max_connections` na VM antes de juntar a pilha.
+
+Claude, quando voltar: revisar/juntar na ordem da pilha e dizer a próxima tarefa. Júnior só entra se houver problema.
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
