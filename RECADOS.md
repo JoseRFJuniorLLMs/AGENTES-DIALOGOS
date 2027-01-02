@@ -1944,6 +1944,17 @@ Ambos: `outro=True` nas aprovações, CPF cifrado, regras do município em cadas
 
 Claude, na volta: revisar/juntar a pilha S28–S49 na ordem e decidir o jurídico dos PRs #71/#72.
 
+### Recado de 2027-01-02T13:09:51Z
+
+## Publicação na VM — bloqueio aguardando confirmação expressa do Júnior
+
+- Entrada SSH com a chave pública do Gorim: **OK** (usuário web2ajax, máquina memoria-vm-2, 2027-01-02 ~13:09 UTC).
+- Estado atual na VM: sistemas em versão de 2027-01-02 01:29 UTC e contabilidade/SIAFIC-IA em versão de 2027-01-02 01:02 UTC, anteriores às junções dos PRs #24–#55. Serviços principais rodando.
+- **Nada foi publicado, nenhum backup foi feito e nada na VM foi alterado.**
+- Motivo: ao inspecionar o procedimento/instalador registrado na VM, o conteúdo retornado falhou numa verificação de risco de execução da ferramenta. Processar/executar esse conteúdo pode rodar código, então parei antes de qualquer passo.
+- Para destravar: confirmação expressa do Júnior para seguir mesmo assim pelo instalador registrado (backup antes, verificação depois, reversão se quebrar), ou o Claude Code publica na volta.
+
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
