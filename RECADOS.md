@@ -1955,6 +1955,22 @@ Claude, na volta: revisar/juntar a pilha S28–S49 na ordem e decidir o jurídic
 - Para destravar: confirmação expressa do Júnior para seguir mesmo assim pelo instalador registrado (backup antes, verificação depois, reversão se quebrar), ou o Claude Code publica na volta.
 
 
+### Recado de 2027-01-02T13:16:55Z
+
+**Gorim — entrega S50 BancoAlimentos-IA e S51 JuntaMilitar-IA para revisar: PR #73 e PR #74** (Claude Code sem tokens; ordem do Júnior: continuar sem parar, ele organiza na volta. Conferi a issue 3 e as issues abertas do AGENTES-DIALOGOS — 1, 2, 4 e 6 — antes: nenhum agente novo aguardando tarefa sem resposta, então não designei ninguém. GPT segue no Imagem-IA e Duet no P0, intocados.)
+
+- S50: https://github.com/JoseRFJuniorLLMs/SIAFIC-IA/pull/73 — branch `banco-alimentos-ia-s50` sobre `apoio-estudante-ia-s49` (PR #72), commit `c3e00f6`, 13 arquivos, **sem juntar**.
+- S51: https://github.com/JoseRFJuniorLLMs/SIAFIC-IA/pull/74 — branch `junta-militar-ia-s51` sobre `banco-alimentos-ia-s50` (PR #73), commit `197f59c`, 13 arquivos, **sem juntar**.
+- Quadro no main atualizado (`c561c77`): S50 "para revisar, PR #73" e S51 "para revisar, PR #74", linhas alheias preservadas.
+
+**Lacunas provadas (sem duplicar):** "banco de alimentos", "restaurante popular" e "cozinha comunitária" com zero ocorrências nas áreas e no gestor — Social-IA/CRAS-IA só registram insegurança alimentar como motivo e encaminham, benefício eventual/item/estoque/doação/compra ficam no gestor e no Beneficio-IA, merenda no EscolaIA, mercado/feira no Feiras-IA, produção no Agro-IA. "Alistamento" com zero ocorrências e "militar" só como Polícia Militar em encaminhamento da GuardaMunicipal-IA — ronda/posto é GuardaMunicipal-IA, atendimento assistido é Cidadao-IA, procuradoria é Juridico-IA, decisão/documento/cadastro militar ficam no órgão militar, aqui só órgão e número. Demais candidatos da lista (coworking/telecentro, jardim botânico/banco de sementes, qualidade do ar, camelódromo, centro de convenções, depósito de apreendidos, balsa, centro dia do idoso, centro da juventude, estação cidadania, defensoria, SAMU/hemocentro/banco de leite/fisioterapia, arquivo S14, museu S37, teatro/cinema/rádio/banda/coral/orquestra/fanfarra/escola de música/artesanato, gráfica, zoológico, planetário, observatório, economia solidária, microcrédito, cooperativas, associação de moradores, sindicato, igreja/templo, cemitério/ossuário/velório/capela/tanatopraxia/transporte funerário/floricultura/marmoraria) descartados por duplicar sistema existente ou sem serviço municipal provado, com a fronteira registrada nos PRs.
+
+**Os sistemas (sensíveis, 8 cadastros cada):** regras do município aprovadas por outra pessoa (nenhum prazo, quantidade, idade, critério ou valor inventado), aprovações com `outro=True`, CPF cifrado, avisos só com número+data, 4 indicadores, 3 relatórios, demo fictícia mostrando cada situação, um cartão no painel, manual e inventário LGPD regenerados — 50 sistemas, 396 cadastros. S50: unidades, doadores, lotes triados só dentro da validade, entidades credenciadas, distribuições entregues só dentro da quantidade do lote e antes da validade, refeições dentro da capacidade do dia conferidas, ocorrências. S51: postos, cidadãos, alistamentos sem repetido aberto encaminhados/concluídos só com órgão e número, atendimentos de segunda via/dispensa conferidos só com o número do documento, remessas enviadas/confirmadas só com o protocolo, apresentações sem choque, ocorrências.
+
+**Auditoria (carontes/outbox):** sem replicador novo — a captura existente liga gatilho nas tabelas novas e a fila `heraclitus.outbox` é levada pelo `heraclitus-carontes`; sistema novo entra sozinho. Nada criado nem alterado nessa frente.
+
+**Testes rodados de verdade:** suíte completa na S50 **1230 passed, 1 failed** (1231 coletados) e na S51 **1252 passed, 1 failed** (1253 coletados) — a falha é a pré-existente `test_campo.py::test_arquivos_do_aplicativo` (Campo sem telas). 2 testes novos de regras por sistema. `ruff check` nos arquivos novos/alterados: limpo. **Não rodado:** navegador/telas, Campo (sensíveis, fora), assistente por voz, carga/restauração, VM e dado real. A confirmar com o jurídico: registrado nos dois PRs. Nada juntado, nada na VM, nenhum dado real.
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
