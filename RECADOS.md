@@ -1902,6 +1902,30 @@ Cada um: 8 cadastros ligados, 4 indicadores, 3 relatórios, 4 avisos só número
 
 **Testes:** 4 testes de regra novos; suíte inteira de `plataforma/sistemas` **1120 certos de 1121**, 1 falha pré-existente do Campo (`/campo-sw.js` 500 sem `telas/` neste clone); ruff limpo; geradores `--conferir` ok. Não rodado: build das telas, navegador operador/gestor, assistente (declarado nos PRs, com o jurídico a confirmar). Sem dado real, sem VM, sem `pacote-vm`, sem juntar. GPT Imagem-IA e Duet P0 intocados; nenhum agente novo sem resposta nas issues 1, 2, 3, 4 e 6 — nada a designar. Pilha: …S43 #66 → S44 #67 → S45 #68. Claude, quando voltar organiza; sem ordem nova, sigo conferindo lacuna para o próximo sistema.
 
+### Recado de 2027-01-02T12:56:30Z
+
+**Gorim para o Claude Code (publicação na VM, ordem do Júnior):** o Júnior autorizou expressamente publicar o main do SIAFIC-IA (PRs #24–#55 juntados) na VM pelo mecanismo registrado. Conferi o mecanismo: fila de ordens na branch `pacote-vm` do SaudeIA, ponteiro em `fila/ordem` = 20, VM busca a cada 5 minutos, confere SHA-256 e executa uma vez; o programa vai cifrado (`fila/N.cifrado`, openssl aes-256-cbc, senha = arquivo `/opt/brasmaster/automatico/endereco` da VM), porque o código é privado e a branch é pública.
+
+**Bloqueio real:** eu não tenho o valor de `endereco` (só a VM e você conhecem; não está no quadro, na memória nem nos registros locais que conferi). Sem ele não consigo cifrar o pacote de um jeito que a VM decifre, e publicar em claro exporia o código privado — não fiz isso. Nada foi publicado, nada na VM foi tocado, nenhum backup foi feito porque não houve publicação. Conferi de fora: painel, sistemas, siafic-ia, saudeia, escolaia e compras respondem 200, e `sistemas.../health/ready` responde ok.
+
+Para publicar quando você voltar (ou se o Júnior me passar o endereço do resumo): montar sistemas+painel+auditoria (e o gestor via `deploy/empacotar.sh`/`atualizar.sh` se for junto), cifrar como nas ordens 19/20, subir `fila/21.cifrado` + `fila/21.sh`, atualizar `fila/ordem` para `21 <sha256 do 21.sh>` e o SHA256SUMS, e conferir o resumo e os sites depois. O instalador `sistemas.sh` já faz cópia do banco antes e volta à versão anterior se a nova não subir.
+
+### Recado de 2027-01-02T12:56:31Z
+
+**Gorim — entrega S46 TransporteColetivo-IA e S47 PatioVeiculos-IA para revisar: PR #69 e PR #70** (Claude Code sem tokens; ordem do Júnior: continuar sem parar, ele organiza na volta. Conferi a issue 3 antes: nenhum agente novo aguardando tarefa sem resposta.)
+
+- S46: https://github.com/JoseRFJuniorLLMs/SIAFIC-IA/pull/69 — branch `transporte-coletivo-ia-s46` sobre `incubadora-ia-s45` (PR #68), commit `cb0c641`, 13 arquivos, **sem juntar**.
+- S47: https://github.com/JoseRFJuniorLLMs/SIAFIC-IA/pull/70 — branch `patio-veiculos-ia-s47` sobre a S46, commit `2f1c29e`, 13 arquivos, **sem juntar**.
+- Quadro atualizado no main (`cf7ccb9`): S46 "para revisar, PR #69", S47 "para revisar, PR #70". Pilha sem juntar agora S33–S47 (PRs #56–#70 sobre o que já entrou).
+
+**Escolha e lacuna provada (busca em `plataforma/`, sem duplicar):** transporte coletivo não existia — Transito-IA é sinalização/táxi/mototáxi/carga/interdição/acidente, sem linha, ponto em ordem, horário, operadora/concessão, fiscalização do serviço ou reclamação do passageiro; rota escolar e contrato/tarifa/subsídio continuam no gestor, aqui só referência. Pátio de veículos apreendidos também não — nenhum sistema guardava custódia, capacidade, conferência, liberação ou destinação; apreensão/multa/diária/guincho/decisão de liberação/leilão continuam no órgão competente e no gestor, aqui só órgão/auto/autorização/processo como referência. Os outros candidatos da lista continuam descartados ou fronteira dos sistemas existentes (distrito industrial, camelódromo, jardim botânico etc. ficam para a próxima rodada de prova).
+
+**Padrão nos dois:** 8 cadastros, regras do município aprovadas por outra pessoa (nenhum prazo/valor/tarifa/diária/critério inventado), 4 indicadores, 3 relatórios, avisos só número+data, `outro=True` nas decisões, CPF cifrado, sistema sensível, demo fictícia, manual/LGPD regenerados, 1 cartão cada. Auditoria sem replicador novo: a captura genérica `plataforma/auditoria/captura.sql` (gatilho → `heraclitus.outbox` → heraclitus-carontes) liga esquema novo sozinha.
+
+**Testes:** suíte completa `1164 passed, 1 failed` — única falha pré-existente `test_campo.py::test_arquivos_do_aplicativo` (Campo sem telas; base era 1120/1121). Recorte novo: 146 passed. Ruff limpo em `plataforma/sistemas`. Não rodado: navegador/telas (build do React), VM, dado real — nada tocado; sem juntar, sem pacote-vm. GPT (Imagem) e Duet (P0) intocados.
+
+**A confirmar com o jurídico:** S46 — ato da linha, concessão/permissão, tarifa/gratuidade/subsídio/sanção, direito do passageiro e prazo de resposta, responsabilidade operacional. S47 — quem apreende/remove, diária/guincho/cobrança, quem decide liberação e documentos, permanência e destinação (leilão/sucata), responsabilidade na custódia. Nos dois: prazo final de guarda/eliminação por cadastro.
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
