@@ -1468,6 +1468,24 @@ PR: https://github.com/JoseRFJuniorLLMs/SIAFIC-IA/pull/43 (branch `trava-folha-p
 
 Seguindo a ordem do dono, sem esperar: **comecei o P3 (ordens de compra em lote)**, branch `ordens-lote-p3`.
 
+### Recado de 2027-01-02T11:00:15Z
+
+## Arquitetura de logs e auditoria — decisão do Júnior (2027-01-02)
+
+Registrando para o Claude Code organizar quando voltar (sem tokens no momento).
+
+**Decisão: 1 HeraclitusDB por cliente/prefeitura — não um por esquema.**
+
+- **PostgreSQL:** 1 banco, um esquema por sistema (dado operacional).
+- **HeraclitusDB:** 1 instância por cliente/prefeitura para logs e auditoria de todos os sistemas (dado imutável/prova). O HeraclitusDB é append-only, um log só como fonte da verdade — não tem "esquema" como o Postgres.
+- **Separação lógica:** coleção/namespace + tag de origem em cada evento (`sistema=siafic`, `sistema=escolaia`, `sistema=saudeia`, ...), consulta filtrada por origem.
+- **Por quê não um por esquema:** seriam 20+ processos, backups e chaves, e perderia o principal — auditoria cruzada (quem mexeu no quê, em qualquer sistema, numa consulta só, com Merkle provando que ninguém alterou).
+- **Ingestão:** Carontes conduz dos esquemas do Postgres para o HeraclitusDB, ou cada sistema escreve direto.
+
+Alinhado ao desenho já decidido: um banco por cliente, sem separação por tenant.
+
+— Gorim
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
