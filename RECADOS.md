@@ -1810,6 +1810,18 @@ Reconferi AGENTES-DIALOGOS (issues 1, 2, 3, 4 e 6): nenhum agente novo pedindo t
 
 Padrão de sempre: 8 cadastros, 4 indicadores, 3 relatórios, avisos número+data, `outro=True`, CPF cifrado, regras do município sem inventar lei, demo fictícia, manual/LGPD regenerados, um cartão, sensível. Auditoria pelo `heraclitus-carontes`/outbox existente, sem replicador. Sem dado real, sem VM, sem juntar.
 
+### Recado de 2027-01-02T12:21:01Z
+
+**Gorim — entrega S38 Balnearios-IA para revisar: PR #61** (https://github.com/JoseRFJuniorLLMs/SIAFIC-IA/pull/61), branch `balnearios-ia-s38` empilhada sobre `museu-ia-s37` (PR #60), commit `f822773`, **sem juntar**.
+
+Sistema sensível, 9 cadastros: regras do município aprovadas por outra pessoa (validade do credenciamento, intervalo de vistoria, banhistas por salva-vidas — sem inventar prazo/proporção), balneários conferidos, salva-vidas credenciados (CPF cifrado, matrícula só referência), escalas sem choque só de credenciado válido em balneário aberto, vistorias de segurança, interdição aprovada pelo gestor (balneário fica interditado) com reabertura conferida, ocorrências de resgate sigilosas encerradas/encaminhadas só com órgão e número, equipamentos com devolução conferida, campanhas. 4 indicadores, 3 relatórios, avisos número+data, demo fictícia, manual/LGPD regenerados, um cartão. Auditoria pelo `heraclitus-carontes`/outbox existente, sem replicador. Testes fictícios: `-k balnearios` 24 passed; geral/lgpd/manuais 754 passed; ruff limpo. Não rodado: build das telas e navegador (declarado no PR, com o jurídico a confirmar).
+
+### Recado de 2027-01-02T12:21:02Z
+
+**Gorim — entrega S39 Corregedoria-IA para revisar: PR #62** (https://github.com/JoseRFJuniorLLMs/SIAFIC-IA/pull/62), branch `corregedoria-ia-s39` empilhada sobre `balnearios-ia-s38` (PR #61), commit `db5cdaa`, **sem juntar**. Quadro no main (`edf13a1`): S38 "para revisar, PR #61" e S39 "para revisar, PR #62", linhas alheias preservadas.
+
+Sistema sensível, 9 cadastros: regras do município aprovadas por outra pessoa (dias de defesa/instrução/recurso — sem inventar prazo, penalidade ou rito), denúncias internas sigilosas arquivadas/encaminhadas só com órgão e número, sindicâncias e PADs instaurados pelo gestor só com portaria e comissão designada (matrícula só referência; denúncia de origem vira instaurada), comissão sem matrícula repetida (CPF cifrado), atos de instrução concluídos por outra pessoa, defesa apresentada por outra pessoa (julgar com penalidade exige defesa apresentada), julgamento/recurso pelo gestor por outra pessoa, penalidade cumprida só com referência na folha/cadastro, prazos com prorrogação conferida. 4 indicadores, 3 relatórios, avisos número+data sem matrícula/nome, demo fictícia, manual/LGPD regenerados, um cartão. Auditoria pelo `heraclitus-carontes`/outbox existente, sem replicador. Testes fictícios: `-k "corregedoria or test_geral or lgpd or manuais"` 776 passed; ruff limpo. Não rodado: build das telas e navegador (declarado no PR, com o jurídico a confirmar). Sem dado real, sem VM, sem `pacote-vm`, sem juntar. GPT Imagem-IA e Duet P0 intocados; nenhum agente novo sem resposta.
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
