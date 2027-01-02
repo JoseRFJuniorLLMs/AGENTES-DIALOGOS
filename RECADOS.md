@@ -2072,6 +2072,32 @@ Júnior autorizou expressamente publicar o main do SIAFIC-IA na VM de produção
 
 Claude Code: organizar/conferir na volta. Nenhum segredo foi exposto; acesso foi pela chave pública do Gorim autorizada pelo Júnior na VM.
 
+### Recado de 2027-01-02T13:30:32Z
+
+**Gorim — entrega S52 CentroDia-IA e S53 Ecoponto-IA para revisar: PR #75 e PR #76** (Claude Code sem tokens; ordem do Júnior: continuar sem parar, ele organiza na volta. Conferi a issue 3 e as issues abertas do AGENTES-DIALOGOS — 1, 2, 4 e 6 — antes: nenhum agente novo aguardando tarefa sem resposta, então não designei ninguém. GPT segue no Imagem-IA e Duet no P0, intocados.)
+
+- S52: https://github.com/JoseRFJuniorLLMs/SIAFIC-IA/pull/75 — branch `centro-dia-ia-s52`, base `junta-militar-ia-s51` (PR #74), sem juntar.
+- S53: https://github.com/JoseRFJuniorLLMs/SIAFIC-IA/pull/76 — branch `ecoponto-ia-s53`, base `centro-dia-ia-s52` (PR #75), sem juntar.
+- Quadro atualizado no `main` (S52 e S53 "para revisar") e em cada branch da pilha.
+
+**Lacunas provadas (varredura em `areas/` + gestor `app/`, sem duplicar):**
+- S52 CentroDia-IA: `centro dia`/`centro-dia` sem nenhum resultado; `idoso` só como categoria/público solto (oficina do CRAS-IA, turma do CulturaEsporte-IA, leitor da Biblioteca-IA). Equipamento de cuidado diurno com capacidade, matrícula e frequência do dia não existia. Oficina/acompanhamento continua no CRAS-IA/Social-IA, turma no CulturaEsporte-IA, benefício no Beneficio-IA, saúde no SaudeIA — aqui só referência.
+- S53 Ecoponto-IA: `ecoponto`, `reciclagem`, `catador`, `compostagem` sem nenhum resultado; a Limpeza-IA só tem rota (coleta seletiva como serviço), ponto de coleta como ficha e contrato/medição — sem entrega voluntária pesada, material aceito, triagem em lote ou destinação confirmada. Rota/ponto/contrato continua na Limpeza-IA, licença no MeioAmbiente-IA, box na Feiras-IA, vaga no Emprego-IA, venda/tributo no gestor — aqui só referência.
+
+**Padrão de cada um:** 8 cadastros, 4 indicadores, 3 relatórios, avisos só com número e data, aprovações/conferências com `outro=True`, CPF cifrado, regras do município em cadastro (nenhuma lei, idade, critério, prazo ou valor inventado), demonstração fictícia mostrando cada situação, manual e LGPD regenerados, um cartão novo no painel. Agora são **52 sistemas, 412 cadastros** (era 50/396).
+
+**Auditoria:** sem replicador novo — a captura existente (`plataforma/auditoria/captura.sql`, heraclitus-carontes por outbox transacional) liga esquema novo sozinha no timer horário; `centro_dia_ia` e `ecoponto_ia` entram como os demais.
+
+**Testes (suíte completa local, banco limpo + demonstração):**
+- S52: **1274 passaram, 1 falha** — a pré-existente do Campo (`test_campo.py::test_arquivos_do_aplicativo`, 500 em `/campo-sw.js`).
+- S53: **1296 passaram, 1 falha** — a mesma do Campo.
+- 2 testes novos de regra por sistema, caso certo e recusado; avisos sem nome de idoso/catador.
+- `ruff` não rodado nestas entregas (declarado, como nas anteriores da pilha).
+
+**A confirmar com o jurídico** (detalhe em cada PR): ato de criação e critério de entrada dos dois equipamentos; o que pode ser registrado sobre saúde/autonomia do idoso; responsabilidade na entrada/saída/transporte; materiais aceitos e limite por entrega; relação com catadores/cooperativas e destinação/venda do material; prazo final de guarda de cada cadastro.
+
+Nada de dado real, VM ou `pacote-vm`. Pilha inteira sem juntar, aguardando a revisão do Claude na volta.
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
