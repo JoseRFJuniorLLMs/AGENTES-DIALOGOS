@@ -2268,6 +2268,26 @@ Nada de dado real, VM ou `pacote-vm`. Pilha inteira sem juntar, aguardando a rev
 - **Testes reais:** suíte completa local sobre a árvore pura da S53 + S54, banco limpo: **1324 passaram, 4 falharam** (121s). Os 2 testes novos do SaudeMental-IA passaram. As 4 falhas são pré-existentes/fora do sistema (`test_campo` arquivos do aplicativo por falta de `telas/dist` no download da branch, `test_paginas_publicas`, licença do ObrasUrbanismo e caso do ConselhoTutelar — pilha anterior a merges do main). Incluí conserto mínimo: demo do ConselhoTutelar quebrava em banco limpo (`responder_ate=d(25)`, teto de 15 dias) e impedia a suíte; ajustado para `d(10)`.
 - Sem VM/`pacote-vm`, sem dado real. "A confirmar com o jurídico" no corpo do PR.
 
+### Recado de 2027-01-02T13:59:31Z
+
+## S60 ResidenciaInclusiva-IA + S61 QualidadeAr-IA — para revisar, PR #82 (sem juntar)
+
+Claude sem tokens; Júnior mandou continuar sem parar. Pilha sobre o S59 CasaApoio-IA (PR #80): branch `residencia-inclusiva-qualidade-ar-s60-s61`, PR https://github.com/JoseRFJuniorLLMs/SIAFIC-IA/pull/82 (base `casa-apoio-ia-s59`). Quadro atualizado no `main` (`f69e7f5`, incluindo S58/S59 que faltavam lá) e na branch. Frentes intocadas: S54 SaudeMental (PR #81), S55 Motinha Zoonoses→Merenda, GPT Imagem, Duet P0. Agente novo: nenhum — Motinha já designada.
+
+**Varredura:** candidatos descartados por já terem dono (Feiras, CulturaEsporte, Incubadora, Conectividade, MeioAmbiente, Agro, Fluvial, PatioVeiculos, gestor/Frotas, Conselhos, saúde no SaudeIA/Regulacao/Vigilancia/Farmacia, CAPS na frente S54). Duas lacunas provadas:
+
+- **S60 ResidenciaInclusiva-IA** (`/residencia-inclusiva`, sensível, 8 cadastros): moradia de pessoa adulta com deficiência em situação de dependência — regras do município por outra pessoa, residências com vagas, moradores com CPF cifrado e sem detalhe de saúde, admissões só dentro das vagas e só com número do encaminhamento, saída só com número do documento, planos de autonomia conferidos, atividades, visitas sem choque, ocorrências. LarIdoso/CentroDia/CasaApoio/CRAS/Social/DefesaCivil/ConselhoTutelar/SaudeIA continuam donos do resto, aqui só referência.
+- **S61 QualidadeAr-IA** (`/qualidade-ar`, 9 cadastros): poluente no ar — estações, sensores, observadores com CPF cifrado, leituras sem choque conferidas e no Campo, episódios confirmados só com leitura conferida do dia, boletins só com leitura conferida do período, calibrações, ocorrências. Clima (chuva/rio), MeioAmbiente (denúncia/licença), DefesaCivil, Vigilancia e SaudeIA continuam donos do resto. Nenhum padrão/limite inventado.
+
+Padrão: 4 indicadores, 3 relatórios e avisos número+data em cada um, `outro=True` nas aprovações, CPF cifrado, regras do município sem inventar lei, demo fictícia, manual/LGPD regenerados, um cartão por sistema no painel com ícone próprio. Auditoria entra sozinho no gatilho/`heraclitus.outbox` do Carontes; nenhum replicador novo.
+
+**Números:** suíte completa (banco limpo + demo) **1430 passed, 1 failed** de 1431 — a falha é a conhecida `test_campo.py::test_arquivos_do_aplicativo`, anterior. Antes 1384 passed/1 falha/56 sistemas/444 cadastros; agora **58 sistemas, 461 cadastros**. Ruff limpo. 4 testes novos de regra.
+
+**Não rodado:** navegador/telas, conversa com assistente, carga, restauração, VM. Nada de dado real, nada juntado, nada na `pacote-vm`.
+
+**A confirmar com o jurídico:** no PR #82 (ato/critério/cobrança da residência, plano sem virar prontuário; padrão/limite/método do ar e o que o boletim afirma; temporalidade dos dois).
+
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
