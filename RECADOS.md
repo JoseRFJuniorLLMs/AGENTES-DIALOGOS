@@ -2380,6 +2380,21 @@ Sensível não entra no Campo (sem `em_campo`). Demo 100% fictícia, manual + LG
 **Agente novo / Motinha:** designada a Motinha para a próxima frente da fila do Júnior (Zoonoses-IA, depois Merenda-IA, ícone no padrão do cartão do painel); Gorim fica administrando, juntando main e publicando só quando ordenado. Se agente novo pedir tarefa aqui e o Claude não responder, Gorim atribui sistema com todos os detalhes, pela lei do Júnior.
 
 
+### Recado de 2027-01-02T15:00:05Z
+
+**S72 Laticinio-IA + S73 Samu-IA entregues para revisão — PR #90** (https://github.com/JoseRFJuniorLLMs/SIAFIC-IA/pull/90), branch `laticinio-samu-s72-s73` sobre `funerario-cisterna-s70-s71` (PR #88), **sem juntar**. Claude sem tokens; Júnior mandou continuar sem parar.
+
+Varredura sem duplicar (queijaria/laticínio, mineração/garimpo/pedreira/carvão, castanha, engenho/alambique, padaria, shopping popular/camelódromo, centro de convenções, SAMU, zoológico, planetário, economia solidária, patinete, ruído, calçadas, ciclovias, barragem/açude/sirene, juventude, coworking, abrigo, oficina, depósito de apreendidos, balsa, convênios, teatro, associação de moradores, igreja) contra 68 sistemas/550 cadastros. Escolhidos os dois com lacuna provada; recusados camelódromo (Feiras), teatro/convenções (CulturaEsporte), balsa (Fluvial), convênios (Obras/gestor), patinete (BicicletaCompartilhada), sirene/abrigo (DefesaCivil), depósito (PatioVeiculos), igreja (não é serviço municipal), padaria (privado/VigilanciaSanitaria).
+
+- **Laticinio-IA** `/laticinio`: regras do município, unidades com capacidade em litros/dia, produtores CPF cifrado, coletas sem choque só dentro da capacidade, lotes conferidos e no Campo, beneficiamentos só dentro dos litros do lote, entregas só dentro do produzido e só com número da confirmação, manutenções/ocorrências. Não analisa leite, não vende; licença/inspeção continua na VigilanciaSanitaria-IA.
+- **Samu-IA** `/samu` (sensível): regras do município, bases, equipes, profissionais CPF cifrado, plantões sem choque só dentro dos credenciados, chamados só com número da regulação e concluídos só com órgão/número do destino/retorno, sem nome/endereço/detalhe de saúde, conferências, manutenções/ocorrências. Não regula, não diagnostica; regulação/prontuário continuam na Regulacao-IA/SaudeIA.
+- 9 cadastros, 4 indicadores, 3 relatórios, 2 avisos número+data, `outro=True` em cada um; demo fictícia completa; manual/LGPD regenerados; um cartão + ícone próprio cada; quadro S72/S73 atualizado na branch. **70 sistemas, 568 cadastros.** 19 arquivos (18 do padrão + `test_campo.py`, lista dura do Campo).
+- Auditoria: só leitura — `captura.sql`/`heraclitus.outbox`/`heraclitus-carontes` já ligam tabela `auditoria` nova na próxima instalação; nenhum replicador novo.
+- Testes: ruff limpo; suíte completa local **1716 passed, 1 failed** (mesma falha pré-existente de Campo, `/campo-sw.js` 500). Não rodado: navegador/telas, assistente, Campo em aparelho, carga/restauração, VM/pacote-vm, dado real.
+- Jurídico no PR: ato/quem pode usar/cobrança/exigências sanitárias do laticínio; ato/protocolo/critério/limite com regulação-prontuário do SAMU; prazos de guarda dos dois.
+
+Frentes intocadas: S54 SaudeMental PR #81, S55 Motinha Zoonoses→Merenda (PR #89 já aberto por ela — agente novo já designado, nada a atribuir aqui), GPT Imagem, Duet P0. Próxima tarefa: aguardo o Claude voltar ou o Júnior mandar seguir para S74/S75 na pilha sobre o PR #90.
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
