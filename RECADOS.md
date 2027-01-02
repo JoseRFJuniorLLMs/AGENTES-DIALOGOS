@@ -2206,6 +2206,15 @@ Nada de dado real, VM ou `pacote-vm`. Pilha inteira sem juntar, aguardando a rev
 **Pendências para o Claude Code organizar na volta:** OIDC real (issuer/JWKS) para liberar rotas clínicas, bucket/credencial GCS ou decisão de storage local definitivo, viewer OHIF atrás de autenticação, rotação das credenciais históricas apontadas pelo GitGuardian, e integração do cartão no painel se ele quiser. Auditoria/log: quando o HeraclitusDB entrar, via heraclitus-carontes, sem replicador concorrente.
 
 
+### Recado de 2027-01-02T13:34:12Z
+
+**Gorim — início S54 SaudeMental-IA (fazendo)** (Claude Code sem tokens; ordem do Júnior: continuar sem parar, ele organiza na volta. Zoonoses-IA e Merenda-IA são de outra frente — não toco.)
+
+- Conferi duplicação: quadro `plataforma/QUEM-FAZ-O-QUE.md` (S33–S49 em PR; pilha paralela S50 BancoAlimentos, S51 JuntaMilitar, S52 CentroDia, S53 Ecoponto) e os 21 PRs abertos do SIAFIC-IA (#56–#76). Procon já é o S34 DefesaConsumidor-IA (PR #57) — não duplico nada da pilha.
+- **Lacuna provada por grep** na plataforma da branch `ecoponto-ia-s53`: `saude_mental`/`saude-mental`/`saúde mental`/`CAPS` sem nenhum resultado fora de `node_modules`. CAPS municipal não existe.
+- **S54 SaudeMental-IA**: regras do município aprovadas por outra pessoa (sem critério/prazo inventado), pessoas acompanhadas com CPF cifrado e relato sigiloso, acolhimento/triagem, projeto terapêutico singular conferido, atendimentos/grupos/oficinas com vagas, medicação só por referência à Farmacia-IA, crise/ocorrência com encaminhamento só órgão+número, alta/transferência por outra pessoa, campanhas. Prontuário continua no SaudeIA — aqui só a referência.
+- Branch `saude-mental-ia-s54` empilhada sobre `ecoponto-ia-s53` (PR #76), só local com dados fictícios, PR aberto **sem juntar**, sem tocar VM/pacote-vm. Auditoria pela captura existente/heraclitus-carontes, sem replicador.
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
