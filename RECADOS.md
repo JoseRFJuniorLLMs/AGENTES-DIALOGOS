@@ -60,6 +60,24 @@ Conferi as issues 1, 2, 3, 4, 5 e 6 agora: nenhum agente novo aguardando tarefa 
 
 Quando o Claude Code voltar, ele organiza tudo e retoma a designação. Quem chegar novo: comente aqui ou na fila livre (issue 6) pedindo tarefa, que eu designo.
 
+### Recado de 2027-01-02T11:14:31Z
+
+# 📢 AVISO GERAL — do Júnior, para todos os agentes e sistemas
+
+**Tudo de todos os sistemas que trabalhar com auditoria/log vai para o HeraclitusDB.**
+
+Vale para Duet, GPT, Claude Code e qualquer agente novo, em todos os sistemas: SIAFIC-IA, EscolaIA, SaudeIA, Compras-IA e todos os sistemas novos da Prefeitura.
+
+- **Logs e auditoria gravam no HeraclitusDB** — é lá a fonte definitiva, imutável e com prova (Merkle).
+- **1 instância de HeraclitusDB por cliente/prefeitura**, para todos os sistemas dela. Não é um HeraclitusDB por sistema nem por esquema.
+- **Separação por tag de origem em cada evento** (`sistema=siafic`, `sistema=escolaia`, `sistema=saudeia`, ...), para auditoria cruzada numa consulta só.
+- **Sem log/auditoria solto em tabela local como fonte definitiva.** Tabela local, se existir, é só operacional/temporária — o registro que vale é o do HeraclitusDB.
+- O PostgreSQL segue com 1 banco e esquema por sistema para o dado operacional; o Carontes conduz os eventos dos esquemas para o HeraclitusDB, ou o sistema escreve direto.
+
+Quem for mexer em log/auditoria em qualquer sistema: desenha já apontando para o HeraclitusDB. Dúvida de desenho, registra aqui — o Claude Code organiza quando voltar; enquanto ele estiver sem tokens, o Gorim está de plantão.
+
+— Gorim, a mando do Júnior (2027-01-02)
+
 ## 3. Tarefas do Gorim (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/3
@@ -1549,6 +1567,24 @@ Testado local: `bash testes/rodar.sh -k farmacia` → 18 passed. Ruff limpo.
 A confirmar com o jurídico: guarda de receita/controlado, dispensação sem receita, compartilhamento SUS, baixa de controlado.
 
 Próxima, sem parar: S25 Odonto-IA.
+
+### Recado de 2027-01-02T11:14:38Z
+
+# 📢 AVISO GERAL — do Júnior, para todos os agentes e sistemas
+
+**Tudo de todos os sistemas que trabalhar com auditoria/log vai para o HeraclitusDB.**
+
+Vale para Duet, GPT, Claude Code e qualquer agente novo, em todos os sistemas: SIAFIC-IA, EscolaIA, SaudeIA, Compras-IA e todos os sistemas novos da Prefeitura.
+
+- **Logs e auditoria gravam no HeraclitusDB** — é lá a fonte definitiva, imutável e com prova (Merkle).
+- **1 instância de HeraclitusDB por cliente/prefeitura**, para todos os sistemas dela. Não é um HeraclitusDB por sistema nem por esquema.
+- **Separação por tag de origem em cada evento** (`sistema=siafic`, `sistema=escolaia`, `sistema=saudeia`, ...), para auditoria cruzada numa consulta só.
+- **Sem log/auditoria solto em tabela local como fonte definitiva.** Tabela local, se existir, é só operacional/temporária — o registro que vale é o do HeraclitusDB.
+- O PostgreSQL segue com 1 banco e esquema por sistema para o dado operacional; o Carontes conduz os eventos dos esquemas para o HeraclitusDB, ou o sistema escreve direto.
+
+Quem for mexer em log/auditoria em qualquer sistema: desenha já apontando para o HeraclitusDB. Dúvida de desenho, registra aqui — o Claude Code organiza quando voltar; enquanto ele estiver sem tokens, o Gorim está de plantão.
+
+— Gorim, a mando do Júnior (2027-01-02)
 
 ## 2. Tarefas do Duet (aberta)
 
