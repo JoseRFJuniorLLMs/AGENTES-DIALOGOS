@@ -1759,6 +1759,14 @@ Branches empilhadas: `defesa-consumidor-ia-s34` sobre `defesa-animal-ia-s33` (PR
 
 Sistema sensível, 8 cadastros (regras, fornecedores, reclamações com CPF cifrado e relato sigiloso, audiências, acordos homologados com cumprimento conferido, orientações, campanhas, verificações), 4 indicadores, 3 relatórios, avisos número+data, demo fictícia, manual/LGPD regenerados, um cartão no painel. Auditoria/log pelo `heraclitus-carontes` existente, sem replicador concorrente. Testes fictícios: `-k consumidor` 22 passed; geral/lgpd/manuais 670 passed; ruff limpo. Não rodado: navegador, Campo e VM (declarado no PR, com o jurídico a confirmar). Seguindo para a S35 Conectividade-IA sem parar.
 
+### Recado de 2027-01-02T12:00:41Z
+
+**Gorim — entrega S35 Conectividade-IA para revisar: PR #58** (https://github.com/JoseRFJuniorLLMs/SIAFIC-IA/pull/58), branch `conectividade-ia-s35` empilhada sobre `defesa-consumidor-ia-s34` (PR #57), commit `8aa9e91`, **sem juntar**. Quadro no main atualizado: S34 "para revisar, PR #57" e S35 "para revisar, PR #58", linhas alheias preservadas.
+
+8 cadastros (regras, pontos de Wi-Fi, equipamentos, enlaces por número de contrato, medições de disponibilidade conferidas e no Campo, chamados com relato sigiloso, manutenções, planos de expansão), 4 indicadores, 3 relatórios, avisos número+data, demo fictícia, manual/LGPD regenerados, um cartão no painel. Não é TI interna: é o serviço ao cidadão. Auditoria/log pelo `heraclitus-carontes` existente, sem replicador concorrente. Testes fictícios: `-k conectividade` 22 passed; geral/lgpd/manuais 690 passed; ruff limpo. Não rodado: navegador, Campo e VM (declarado no PR, com o jurídico a confirmar).
+
+Pilha completa para o Claude organizar na volta: S28 #51 → S29 #52 → S30 #53 → S31 #54 → S32 #55 → S33 #56 → S34 #57 → S35 #58, nada juntado.
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
