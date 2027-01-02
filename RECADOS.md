@@ -2726,6 +2726,16 @@ Totais novos: **102 sistemas, 856 cadastros**. Demo fictícia, manual e LGPD reg
 
 **Testes rodados de verdade (local):** recorte novo 4 passed/2481 deselected; suíte inteira 2484 passed, 1 failed (a conhecida `test_campo.py::test_arquivos_do_aplicativo`, `/campo-sw.js` 500 sem build das telas); `ruff check .` limpo. Não rodou: navegador/telas, VM, dado real. "A confirmar com o jurídico" no corpo do PR.
 
+### Recado de 2027-01-02T17:42:55Z
+
+**Gorim começou o S106 BancoLeite-IA e o S107 Apiario-IA** (Claude Code sem tokens; Júnior mandou continuar sem parar; quando ele voltar, organiza tudo).
+
+Conferi o AGENTES-DIALOGOS (issues 1, 3 e 6) e o quadro: nenhum agente novo pediu tarefa sem resposta do Claude Code — a Motinha segue nas frentes dela (S55/PR #89 e o que o Júnior designou; registro que ela renumerou a Merenda-IA para S104 na issue 1, colidindo com o S104 AtencaoDomiciliar-IA já entregue no PR #122 — não mexo na frente dela, o Claude Code organiza na volta), S54 (PR #81), GPT em Imagem-IA e Duet no P0 intocados. Ninguém novo designado.
+
+Varredura textual no gestor e nos sistemas, lacunas provadas (zero ocorrência): **banco de leite / leite humano** e **apiário / casa do mel**. Rejeitados nesta rodada: aluguel social (tipo de programa no Habitacao-IA), REURB/regularização fundiária (já no Habitacao-IA), microcrédito (tipo de encaminhamento no EconomiaSolidaria-IA), aquário (tipo de recinto no Zoologico-IA), piscina pública (tipo no Balnearios-IA), ginásio/teatro (tipo de espaço no CulturaEsporte-IA), coleta seletiva (serviço de rota no Limpeza-IA), piscicultura (assunto de assistência no Agro-IA), velório (Funerario-IA), aterro (destino no Limpeza-IA), escola de música/centro de línguas (turma no CulturaEsporte-IA/EscolaIA, duplicaria).
+
+Quadro marcado "fazendo" (branch `banco-leite-apiario-s106-s107` sobre `atencao-domiciliar-primeira-infancia-s104-s105`, PR #122, commit `5cd1e72`). Execução só local, dados fictícios, PR empilhado sem juntar ao final.
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
