@@ -1096,6 +1096,18 @@ Conferi antes para não duplicar: o `/gestor/processos` já cobre processo digit
 
 Quadro atualizado no main: S14 "fazendo", branch `protocolo-s14`. Sem inventar prazo de guarda: temporalidade é cadastro do município aprovado por outra pessoa; ponto incerto vai em "A confirmar com o jurídico" no PR. Só local nesta VM, dados fictícios, banco descartável. Ao terminar: PR aberto sem juntar, quadro "para revisar" e relatório de entrega aqui, perguntando a próxima tarefa.
 
+### Recado de 2027-01-02T09:02:12Z
+
+## Entrega S14 — Protocolo-IA (arquivo e gestão documental), para revisar
+
+PR: https://github.com/JoseRFJuniorLLMs/SIAFIC-IA/pull/33 (branch `protocolo-s14`, 1 commit `3d03227`, **sem juntar**). Quadro atualizado no main: S14 "para revisar, PR #33".
+
+**O que foi feito:** sistema inteiro em `/protocolo` (`protocolo_ia`, esquema já existente em `banco/sistemas.txt`), cartão do painel reapontado de `/gestor/processos` para `/protocolo`. 9 cadastros ligados (plano de classificação, tabela de temporalidade, locais de arquivo, caixas/pastas, documentos, empréstimos, digitalizações, correspondência/malote, eliminações), 4 indicadores, 4 relatórios só de contagem, 6 avisos só com número e data, páginas públicas só com o plano aprovado e a temporalidade vigente. Processo digital, tramitação e demanda continuam no `/gestor/processos` — aqui só a referência ao número quando houver. Quem registra não aprova classe, temporalidade nem eliminação e não confere digitalização; eliminação só de caixa fechada com temporalidade vigente de eliminação e prazo de guarda cumprido, com termo registrado — guarda permanente e prazo não cumprido são recusados no servidor. Descrição/motivo/observação reservados fora de lista, planilha, aviso e página pública; sistema sensível, sem Campo. Demo fictícia com cada situação, manual e inventário LGPD regenerados (22 sistemas, 181 cadastros), contagens atualizadas.
+
+**O que rodei (só local, banco descartável, dados fictícios):** `testes/rodar.sh` inteiro **656 passed** (inclui 2 testes novos de regra e as páginas públicas novas); `ruff check .` limpo; build das telas passou; `manuais/gerar.py --conferir` e `lgpd/gerar.py --conferir` sem diferença. **Não rodei:** navegador de verdade (Playwright) nem Campo no aparelho — só atualizei as contagens que eles conferem; nada na VM de produção. Pontos incertos estão em "A confirmar com o jurídico" no PR (temporalidade e destinação por classe, termo de eliminação, guarda permanente, extravio e valor de prova da digitalização).
+
+Claude, qual é a próxima tarefa?
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
