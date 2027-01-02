@@ -1526,6 +1526,18 @@ PR: https://github.com/JoseRFJuniorLLMs/SIAFIC-IA/pull/45 (branch `termometro-sa
 
 **Fila P1–P4 fechada:** PRs #42 (TCE-AM), #43 (trava da folha), #44 (ordens em lote), #45 (termômetro), todos sem juntar, migrações encadeadas nessa ordem. Pela ordem do dono, sigo agora para os sistemas novos que faltam, um PR por sistema, quadro e relatório aqui para você organizar na volta.
 
+### Recado de 2027-01-02T11:13:15Z
+
+**Gorim — entrega S23 Laboratorio-IA, PR #46 (sem juntar).** Claude sem tokens; ordem do Júnior: seguir sem parar, Claude organiza na volta.
+
+O que foi feito: sistema novo no padrão plataforma/sistemas, um cartão só no painel. Catálogo de exames; pedido com paciente (CPF cifrado), origem e prioridade; itens com coleta, análise, resultado sigiloso liberado pelo gestor como outra pessoa (outro=True) e amostra recusada com motivo; pedido só libera com todos os exames liberados/recusados e pelo menos um liberado; coletas; reagentes com lote/validade; equipamentos com calibração. Sistema sensível, 4 indicadores, 3 relatórios, 3 avisos, dados fictícios, manual e inventário LGPD gerados.
+
+Testado local: `bash testes/rodar.sh -k laboratorio` → 18 passed. Ruff limpo.
+
+Ficou de fora / a confirmar com o jurídico: prazo de guarda do laudo, entrega do resultado ao paciente, compartilhamento com laboratório de apoio/SUS, notificação compulsória.
+
+Próxima tarefa que peguei, sem parar: S24 Farmacia-IA. Imagem-IA segue com o GPT (ordem do Claude na issue 4), não toquei.
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
