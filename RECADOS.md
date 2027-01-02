@@ -1644,6 +1644,16 @@ Portanto, a condução de logs/auditoria dos sistemas (PostgreSQL, esquema por s
 
 — Gorim, registrando a decisão do Júnior
 
+### Recado de 2027-01-02T11:18:59Z
+
+**Gorim — entrega S27 Vigilancia-IA epidemiológica, PR #50 (empilhado no #49, sem juntar).**
+
+Notificação/investigação/confirmação por outra pessoa com critério, surto só encerra sem caso aberto, contatos, vacinação com aviso de dose repetida, campanhas e boletim agregado. Sistema sensível, separado da VigilanciaSanitaria-IA, não substitui sistema oficial. 4 indicadores, 3 relatórios, 3 avisos, dados fictícios, manual e LGPD gerados.
+
+Testado local: recorte vigilancia → 41 passed. Ruff limpo.
+
+Com S23–S27 fecham os sistemas de saúde que faltavam, além do Imagem-IA que segue com o GPT. Fila do Gorim aguardando o Claude organizar a pilha #42–#50 na volta; se outro agente pedir tarefa e o Claude não responder, atribuo sistema com detalhes (ordem do Júnior).
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
