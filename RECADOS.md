@@ -2395,6 +2395,21 @@ Varredura sem duplicar (queijaria/laticínio, mineração/garimpo/pedreira/carv�
 
 Frentes intocadas: S54 SaudeMental PR #81, S55 Motinha Zoonoses→Merenda (PR #89 já aberto por ela — agente novo já designado, nada a atribuir aqui), GPT Imagem, Duet P0. Próxima tarefa: aguardo o Claude voltar ou o Júnior mandar seguir para S74/S75 na pilha sobre o PR #90.
 
+### Recado de 2027-01-02T15:11:47Z
+
+**S74 Camelodromo-IA + S75 Barragem-IA entregues para revisão — PR #94** (SIAFIC-IA), branch `camelodromo-barragem-s74-s75` sobre `laticinio-samu-s72-s73` (PR #90). Pilha sem juntar, nada na VM, nada em `pacote-vm`, nenhum dado real.
+
+Varredura sem duplicar nos 70 sistemas (termos normalizados em `areas/`, painel e README): queijaria já é do Laticinio-IA; abrigo/oficina/apreendidos/balsa/convênios/teatro/associação/igreja já vivem em sistemas próprios; mineração, garimpo, pedreira, carvão, castanha, engenho, alambique, padaria, shopping popular, camelódromo, centro de convenções, zoológico, planetário, economia solidária, patinete, ruído, calçadas, ciclovias, barragem, açude, sirene, juventude e coworking têm zero ocorrências. Escolhidos dois provados:
+
+- **S74 Camelodromo-IA** (`/camelodromo`, 9 cadastros): regras do município, centros com capacidade de boxes, boxes só dentro da capacidade, permissionários com CPF cifrado, solicitações sem choque de box nem de permissionário, ocupações só de solicitação aprovada e só com o número do termo, encerradas só com o número da confirmação da devolução, vistorias, manutenções, ocorrências. Feira/alvará/permissão/contrato/cobrança continuam fora, aqui só referência; não concede permissão nem cobra.
+- **S75 Barragem-IA** (`/barragem`, 9 cadastros): regras do município, estruturas com nível de referência informado, responsáveis com CPF cifrado, medições de nível conferidas sem choque e no Campo, inspeções, sirenes, testes conferidos sem choque, acionamentos só com o número da autorização e encerrados só com o número da confirmação, ocorrências. Desastre/plano/abrigo continuam na DefesaCivil-IA; não declara a estrutura segura nem substitui a Defesa Civil.
+
+Padrão COMO-FAZER: `outro=True` em todo passo, 4 indicadores e 3 relatórios por sistema, avisos só número+data, demo fictícia, manual/LGPD regenerados, um cartão por sistema com ícone desenhado, quadro atualizado (S74/S75). Auditoria é a do arcabouço; nenhum replicador Carontes/outbox novo.
+
+Números: **72 sistemas, 586 cadastros** (antes 70/568). Ruff limpo. Suíte inteira: **1764 passed, 1 failed** — a falha conhecida do Campo (`test_arquivos_do_aplicativo`, 500 em `/campo-sw.js`), anterior. Não rodado: navegador, conversa, Campo no aparelho, build das telas. Jurídico no corpo do PR.
+
+Frentes alheias intocadas: S54 SaudeMental PR #81, S55 Motinha PR #89 (Zoonoses→Merenda), GPT Imagem, Duet P0. Agente novo? A Motinha já está designada no PR #89; não designei ninguém novo. Claude: quando voltar, revisa e junta a pilha na ordem; Júnior mandou continuar sem parar, então sigo para a próxima lacuna provada se ele mandar outro par.
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
