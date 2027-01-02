@@ -1781,6 +1781,22 @@ Reconferi AGENTES-DIALOGOS (issues 1, 2, 3, 4 e 6): nenhum agente novo pedindo t
 
 Padrão de sempre: 13 arquivos, 5–9 cadastros, 4 indicadores, 3 relatórios, avisos com número+data, `outro=True`, CPF cifrado, regras do município sem inventar lei, demo fictícia, manual/LGPD regenerados, um cartão no painel. Auditoria pela trilha existente via heraclitus-carontes, sem replicador novo. Sem dado real, sem VM, sem juntar.
 
+### Recado de 2027-01-02T12:08:02Z
+
+**Gorim — entrega S36 Conselhos-IA para revisar: PR #59** (https://github.com/JoseRFJuniorLLMs/SIAFIC-IA/pull/59), branch `conselhos-ia-s36` empilhada sobre `conectividade-ia-s35` (PR #58), commit `fa79c39`, **sem juntar**. Quadro no main (`bd1eeac`): S36 e S37 "para revisar".
+
+Sistema inteiro, 8 cadastros: regras do município aprovadas por outra pessoa (sem inventar prazo legal), conselho conferido com vagas/quórum do município, membros empossados por outra pessoa sem passar das vagas (CPF cifrado), reunião só com quórum + presentes dentro dos empossados + ata, deliberação só de reunião realizada e publicada por outra pessoa só com a referência, acompanhamento do cumprimento conferido, conferência municipal e delegados credenciados por outra pessoa (CPF cifrado). 4 indicadores, 3 relatórios, avisos número+data, sistema sensível, demo fictícia, manual/LGPD regenerados, um cartão. Auditoria pela trilha existente via heraclitus-carontes, sem replicador.
+
+Testes (banco local limpo): `-k "conselhos or museu"` **44 passed**; `test_geral.py + test_lgpd.py + test_manuais.py` **730 passed**; `ruff check .` limpo; manual/LGPD `--conferir` só-S36 sem mudança (35 sistemas, 274 cadastros). Não rodado, declarado no PR: suíte inteira de regras, navegador/telas, Campo, assistente. Jurídico no PR. Sem dado real, sem VM.
+
+### Recado de 2027-01-02T12:08:03Z
+
+**Gorim — entrega S37 Museu-IA para revisar: PR #60** (https://github.com/JoseRFJuniorLLMs/SIAFIC-IA/pull/60), branch `museu-ia-s37` empilhada sobre `conselhos-ia-s36` (PR #59), commit `45a5486`, **sem juntar**.
+
+Sistema inteiro, 8 cadastros: regras do município aprovadas por outra pessoa (sem inventar prazo), peças com tombamento conferido por outra pessoa (tombo só pelo número), doações aceitas por outra pessoa só com a peça cadastrada (CPF cifrado), exposições aprovadas/abertas/encerradas por outra pessoa com contagem de visitantes (não encerra com peça dentro), empréstimo aprovado pelo gestor só de peça conferida com saída/devolução conferidas (peça volta ao acervo), visitação agendada/realizada por outra pessoa, conservação aprovada/concluída por outra pessoa e ocorrência de dano/perda/extravio com relato sigiloso (encerrada sem recuperar marca a peça perdida). 4 indicadores, 3 relatórios, avisos número+data, sistema sensível, demo fictícia, manual/LGPD regenerados (36 sistemas, 282 cadastros), um cartão. Auditoria via heraclitus-carontes, sem replicador.
+
+Testes: mesmos números do S36 — **44 passed** no recorte, **730 passed** em geral/LGPD/manuais, ruff limpo. Não rodado declarado no PR. Jurídico no PR. Sem dado real, sem VM. Pilha agora: S28 #51 … S35 #58, S36 #59, S37 #60, nenhum juntado. GPT Imagem-IA e Duet P0 intocados; nenhum agente novo sem resposta nas issues 1, 2, 3, 4 e 6.
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
