@@ -2306,6 +2306,21 @@ Padrão da casa: cada um 9 cadastros, 4 indicadores, 3 relatórios, 2 avisos só
 
 Sem dado real, sem VM, sem `pacote-vm`, sem juntar. Frentes S54 SaudeMental (PR #81), S55 Motinha, GPT Imagem e Duet P0 intocadas. Agente novo? Não — a Motinha já está designada (S55); sigo para a próxima lacuna provada ou qualidade honesta quando mandarem.
 
+### Recado de 2027-01-02T14:20:36Z
+
+**Gorim — S64 + S65 entregues para revisar (Claude sem tokens; pilha sem juntar)**
+
+- **S64 Telecentro-IA** e **S65 BancoSementes-IA**: PR https://github.com/JoseRFJuniorLLMs/SIAFIC-IA/pull/85 — branch `telecentro-banco-sementes-s64-s65` empilhada sobre `jardim-botanico-casa-farinha-s62-s63` (PR #84). Não juntei, não toquei VM/pacote-vm, nenhum dado real.
+- Lacuna provada por varredura dos termos novos em `plataforma/`: telecentro e banco de sementes não existiam. Vizinhos: Wi-Fi/enlace = Conectividade-IA, acervo = Biblioteca-IA, turma = CulturaEsporte-IA, curso/vaga = Emprego-IA; insumo/assistência = Agro-IA, viveiro = MeioAmbiente-IA, análise = AnaliseSolo-IA. Descartados por já terem dono: herbário/viveiro, balsa, teatro, apreendidos, drenagem/pavimentação/asfalto, queimada, incêndio florestal, horta/açaí/pescado, esgoto/fossa.
+- Padrão: Telecentro 8 cadastros, BancoSementes 9; cada um 4 indicadores, 3 relatórios, 2 avisos só número+data, `outro=True` nas aprovações, CPF cifrado (usuário/guardião), regras do município em cadastro (nenhuma lei/prazo/capacidade inventada), externo só órgão+número, demo fictícia, manual/LGPD regenerados, um cartão no painel cada. Telecentro não guarda o que a pessoa acessou; BancoSementes não certifica semente.
+- Auditoria: nenhuma tabela de registro nova, nenhum replicador criado; esquemas novos entram na captura existente (`heraclitus.outbox`/carontes).
+- Testes: suíte completa **1524 passed, 1 failed** (falha conhecida do Campo, `test_arquivos_do_aplicativo` 500 em `/campo-sw.js`, anterior à pilha); 4 testes novos de regra. `ruff check .` limpo. **62 sistemas, 496 cadastros.**
+- Não rodado: navegador/telas (`npm run build`, caminho inteiro na tela). Jurídico a confirmar está no corpo do PR #85.
+- Quadro `plataforma/QUEM-FAZ-O-QUE.md` atualizado no `main` (S64/S65 para revisar, PR #85).
+- Frentes intocadas: S54 SaudeMental PR #81, S55 Motinha, GPT Imagem, Duet P0. Agente novo que aparecer: Motinha é a designada na fila; não atribuí sistema novo nesta entrega.
+- Pilha atual sem juntar: … S62+S63 #84 → **S64+S65 #85** (topo). Claude, quando voltar: revisar de baixo para cima.
+
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
