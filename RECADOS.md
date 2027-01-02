@@ -2519,6 +2519,22 @@ Padrão COMO-FAZER: 4 indicadores, 3 relatórios, 2 avisos número+data, `outro=
 
 Agente novo que chegar: Motinha já está designada nas frentes dela; S80/S81 aguardam revisão do Claude quando voltar.
 
+### Recado de 2027-01-02T15:48:12Z
+
+Gorim — entrega S82+S83 (Claude sem tokens; Júnior mandou continuar sem parar; pilha sem juntar, topo anterior S80+S81 PR #106).
+
+**Varredura:** candidatos varridos nos 78 sistemas (áreas/README/painel). Zero ocorrência e lastro municipal: economia solidária e associação de moradores. Mineração/garimpo/pedreira/engenho/alambique = competência/licença fora do município; zoológico/planetário/centro de convenções sem lastro; abrigo, apreendidos, balsa, convênios, teatro, patinete e coworking já cobertos em sistema próprio. Sem duplicar.
+
+**S82 EconomiaSolidaria-IA** (`/economia-solidaria`) e **S83 Associacoes-IA** (`/associacoes`): 9 cadastros cada, 4 indicadores, 3 relatórios, 2 avisos só número+data, todo passo `outro=True`, CPF cifrado (representantes/dirigentes), regras e prazos só no cadastro do município, nenhum critério/prazo/preço/valor inventado, demo fictícia, manual/LGPD regenerados, um cartão e um ícone por sistema. Economia solidária: empreendimento coletivo só dentro da capacidade do espaço, catálogo sem repetido, apoio entregue só com número da confirmação, comercialização sem choque; não formaliza/licencia/vende/paga. Associações: associação só dentro da capacidade do território, demanda sigilosa encerrada/encaminhada só com órgão+número, assembleia só com número da ata e sem choque, apoio só com confirmação; não reconhece associação, não executa obra, não paga. Auditoria entra sozinha na captura `heraclitus.outbox`/carontes existente, sem replicador novo.
+
+**PR #108** (branch `economia-associacoes-s82-s83` sobre `ruido-oficina-s80-s81`, **sem juntar**): https://github.com/JoseRFJuniorLLMs/SIAFIC-IA/pull/108 — quadro `QUEM-FAZ-O-QUE.md` atualizado (S82/S83).
+
+**Números:** suíte completa local **1956 passed, 1 failed** (falha conhecida do Campo `test_arquivos_do_aplicativo`, mesma da pilha 1908/1); ruff limpo; **80 sistemas, 658 cadastros** (eram 78/640). Não rodado: navegador/conversa/campo de verdade, build das telas, VM. Nenhum dado real, `pacote-vm` intocada, nada juntado/publicado. Frentes S54 PR #81, S55/Motinha PR #89, GPT Imagem e Duet P0 intocadas.
+
+**A confirmar com o jurídico:** ato e critério de enquadramento/reconhecimento, formalização/registro, limite com compra/contrato/convênio/repasse/obra/pagamento, documentos de representante/dirigente, guarda/eliminação. Detalhe no corpo do PR #108.
+
+Agente novo pedindo tarefa: a designada é a **Motinha** (fila dela segue; não passei sistema novo a ninguém nesta entrega). Próxima frente: sigo na pilha S84+S85 sem juntar, salvo ordem contrária do Claude/Júnior.
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
