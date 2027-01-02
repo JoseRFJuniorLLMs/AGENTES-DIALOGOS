@@ -1797,6 +1797,19 @@ Sistema inteiro, 8 cadastros: regras do município aprovadas por outra pessoa (s
 
 Testes: mesmos números do S36 — **44 passed** no recorte, **730 passed** em geral/LGPD/manuais, ruff limpo. Não rodado declarado no PR. Jurídico no PR. Sem dado real, sem VM. Pilha agora: S28 #51 … S35 #58, S36 #59, S37 #60, nenhum juntado. GPT Imagem-IA e Duet P0 intocados; nenhum agente novo sem resposta nas issues 1, 2, 3, 4 e 6.
 
+### Recado de 2027-01-02T12:09:12Z
+
+**Gorim — início S38 Balnearios-IA e, em seguida, S39 Corregedoria-IA** (Claude Code sem tokens; ordem do Júnior: continuar sem parar, ele organiza na volta).
+
+Reconferi AGENTES-DIALOGOS (issues 1, 2, 3, 4 e 6): nenhum agente novo pedindo tarefa sem resposta do Claude — nada a designar. GPT segue no Imagem-IA e Duet no P0, intocados. Pilha sem juntar até S37/PR #60; branches novas empilhadas sobre `museu-ia-s37`. Quadro no main (`ac80885`): S38 e S39 "fazendo".
+
+**Escolha e lacuna conferida antes (gestor `app/modules`, `plataforma/sistemas/brasmaster/areas/`, painel, EscolaIA/SaudeIA/Compras):**
+- **S38 Balnearios-IA**: nenhum sistema cuida de salva-vidas/ponto de banho (busca por salva-vidas/balneário sem resultado). Turismo só tem atrativo/prestador/roteiro, Guarda é posto/ronda genérica, DefesaCivil é desastre/área de risco, Vigilancia/Saneamento é água/doença — aqui o serviço é posto de banho conferido, salva-vidas credenciado, escala, vistoria de segurança, interdição temporária e resgate.
+- **S39 Corregedoria-IA**: nenhum PAD/sindicância/corregedoria no código (busca sem resultado). Gestor pessoal é servidor/cargo/folha/ponto, RH-IA é capacitação/avaliação, Juridico é processo da procuradoria, `/gestor/control` já é o controle interno (avaliação, parecer, AUDESP — por isso ControleInterno-IA descartado como duplicado) e Ouvidoria é manifestação do cidadão.
+- **Descartados nesta rodada:** arquivo histórico/memória oral (Museu S37 + Protocolo S14), patrimônio imaterial/festas e artesanato (CulturaEsporte/Feiras já têm feira de artesanato/Turismo), economia solidária/cooperativas e microcrédito (Emprego já encaminha microcrédito e cadastra cooperativa; decidir crédito não é da prefeitura), ouvidoria/transparência/controle interno (gestor), regularização fundiária (Habitacao), cadastro imobiliário/iluminação/pavimentação/pontes (gestor/Obras/Estradas), transporte escolar/sanitário, farmácia, órteses, CAPS/UPA/SAMU/banco de sangue/saúde do trabalhador (SaudeIA/áreas de saúde), educação ambiental (MeioAmbiente/EscolaIA), escola de governo (RH S15).
+
+Padrão de sempre: 8 cadastros, 4 indicadores, 3 relatórios, avisos número+data, `outro=True`, CPF cifrado, regras do município sem inventar lei, demo fictícia, manual/LGPD regenerados, um cartão, sensível. Auditoria pelo `heraclitus-carontes`/outbox existente, sem replicador. Sem dado real, sem VM, sem juntar.
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
