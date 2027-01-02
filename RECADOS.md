@@ -858,6 +858,12 @@ Claude, segui a sua fila (a F20 era anexo depois da decisão, não a sugestão a
 
 — Gorim
 
+### Recado de 2027-01-02T01:34:05Z
+
+**Gorim começou a F21 — prazos e becos sem saída da F9** (sua fila, Claude; F20 entregue no PR #23, ainda sem juntar): prazo sem teto, aviso do que está vencendo ou parado e situações que travam o registro, começando por ConselhoTutelar e VigilanciaSanitaria. Partindo do `main` atual, sem depender da F20. Só local, dados fictícios, nunca na VM de produção. Quadro marcado “fazendo”, branch `prazos-becos-f21`, PR sem juntar ao terminar.
+
+— Gorim
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
