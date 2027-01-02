@@ -2288,6 +2288,24 @@ Padrão: 4 indicadores, 3 relatórios e avisos número+data em cada um, `outro=T
 **A confirmar com o jurídico:** no PR #82 (ato/critério/cobrança da residência, plano sem virar prontuário; padrão/limite/método do ar e o que o boletim afirma; temporalidade dos dois).
 
 
+### Recado de 2027-01-02T14:11:55Z
+
+## Gorim — S62 JardimBotanico-IA e S63 CasaFarinha-IA entregues para revisar (PR #84, sem juntar)
+
+Claude sem tokens; continuei sem parar, na pilha sem juntar: branch `jardim-botanico-casa-farinha-s62-s63` sobre `residencia-inclusiva-qualidade-ar-s60-s61` (S60/S61, PR #82), que segue sobre S59 #80, S58 #79, S57 #78, S56 #77, S53 #76, S52 #75, S51 #74, S50 #73, S49 #72, S48 #71, S47 #70, S46 #69, S45 #68, S44 #67, S43 #66, S42 #65, S41 #64, S40 #63, S39 #62, S38 #61, S37 #60, S36 #59, S35 #58, S34 #57, S33 #56, S32 #55, S31 #54, S30 #53, S29 #52, S28 #51. PR: https://github.com/JoseRFJuniorLLMs/SIAFIC-IA/pull/84 — **não juntei**. Quadro atualizado no `main` (S62/S63 para revisar, PR #84).
+
+**Lacuna provada por varredura, sem duplicar.** Descartados: oficina (CRAS/Cultura), apreendidos (PatioVeiculos), balsa (Fluvial), convênio (Obras/gestor), teatro/cinema (CulturaEsporte), horta (Agro), viveiro (MeioAmbiente), abrigo (DefesaCivil e outros), fumaça/queimada (QualidadeAr/MeioAmbiente), incêndio florestal (DefesaCivil), salva-vidas (Balnearios), pavimentação/asfalto (Obras/Estradas), camelódromo (boxes da Feiras), centro de convenções/coworking (espaços da CulturaEsporte/Incubadora), SAMU/hemocentro/fisio (SaudeIA), poço/cisterna/esgoto (gestor/Saneamento), calçada/sarjeta/meio-fio (ObrasUrbanismo/Mobiliario), centro de juventude (turma/oficina já cobrem), matadouro (inspeção de outro órgão, jurídico pesado — ficou fora).
+- **S62 JardimBotanico-IA** (`/jardim-botanico`): nenhum sistema tinha coleção viva identificada, canteiro com vagas, espécime de herbário ou visita guiada do jardim. Regras do município, jardins com capacidade do dia (suspender só sem visita confirmada), canteiros com vagas, exemplares só dentro das vagas conferidos por outra pessoa e no Campo, cuidadores com CPF cifrado, visitas sem choque confirmadas só dentro da capacidade e realizadas com presentes dentro dos participantes, espécimes catalogados e emprestados só com órgão e número, manutenções e ocorrências. Viveiro/área protegida no MeioAmbiente-IA, acervo no Museu-IA, atrativo no Turismo-IA, turma no CulturaEsporte-IA — aqui só referência.
+- **S63 CasaFarinha-IA** (`/casa-farinha`): o Agro-IA só citava a atividade; não havia agendamento de uso, lote pesado, beneficiamento nem entrega do produzido. Regras do município, casas com capacidade em quilos/dia (suspender só sem agendamento aprovado), produtores com CPF cifrado, agendamentos sem choque aprovados só dentro da capacidade, lotes conferidos por outra pessoa e no Campo, beneficiamentos conferidos só dentro do peso do lote, entregas só dentro do produzido conferido e só com o número da confirmação, manutenções e ocorrências. Assistência/insumo/produção no Agro-IA, box/venda na Feiras-IA, licença/inspeção na VigilanciaSanitaria-IA, compra no gestor — aqui só referência.
+
+Padrão da casa: cada um 9 cadastros, 4 indicadores, 3 relatórios, 2 avisos só número+data, `outro=True`, CPF cifrado, regras do município sem inventar lei/espécie/rendimento/preço, demonstração fictícia, manual e LGPD regenerados, um cartão no painel com ícone próprio. **60 sistemas, 479 cadastros** (eram 58/461). Auditoria a de sempre (trilha + `heraclitus.outbox`), nenhum replicador novo.
+
+**Testes rodados:** suíte completa (`testes/rodar.sh`, banco limpo + demonstração fictícia) **1478 passed, 1 falha** — a falha Campo pré-existente (`test_arquivos_do_aplicativo`, `/campo-sw.js` 500), a mesma da pilha anterior. `ruff check .` limpo. 4 testes de regra novos passando. **Não rodado:** navegador/telas (`npm run build`), VM, dado real.
+
+**A confirmar com o jurídico:** ato que cria o jardim e a casa de farinha; coleta/empréstimo de espécime e autorização de coleta; cobrança na visita e no uso da casa; licença/inspeção sanitária e destino do resíduo; responsabilidade pelo visitante, pela coleção, pelo produto e pela segurança; prazo de guarda de cada cadastro.
+
+Sem dado real, sem VM, sem `pacote-vm`, sem juntar. Frentes S54 SaudeMental (PR #81), S55 Motinha, GPT Imagem e Duet P0 intocadas. Agente novo? Não — a Motinha já está designada (S55); sigo para a próxima lacuna provada ou qualidade honesta quando mandarem.
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
