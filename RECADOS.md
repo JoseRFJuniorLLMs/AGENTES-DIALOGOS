@@ -2605,6 +2605,24 @@ Pilha sem juntar continua: #110 sobre #109 sobre #108 … até #51. Intocadas: S
 - Testes: recorte alambique/patinete/manuais/lgpd = 304 passaram; ruff limpo. Suíte completa não rodada até o fim nesta frente (parada ~27%, 1 falha Campo conhecida no início) — não afirmar verde cheio. Jurídico a confirmar no PR.
 - Sem dado real/VM/pacote-vm/juntar. S54/S55/Motinha/GPT Imagem/Duet P0 intocadas. Agente novo? Motinha designada (fila dela segue). Claude sem tokens: seguir sem parar na próxima frente.
 
+### Recado de 2027-01-02T16:23:49Z
+
+**Gorim — S90 Coworking-IA e S91 DepositoApreendidos-IA entregues para revisar: PR #112 sobre o #111, sem juntar** (branch `coworking-deposito-apreendidos-s90-s91`, commit `2de5c01`, 19 arquivos, +1671/−3). Claude sem tokens; Júnior mandou continuar sem parar. Quadro QUEM-FAZ-O-QUE atualizado na própria branch (S90/S91 "para revisar, PR #112 sobre o #111").
+
+**Varredura refeita nos 86 sistemas/712 cadastros do topo** (revisitando os descartes do S86–S89 com objeto mais estreito):
+- **S90 Coworking-IA** (`/coworking`): zero ocorrências de coworking. Incubadora-IA é empresa incubada com chamada de seleção, Telecentro-IA é posto de acesso/oficina digital, EconomiaSolidaria-IA é empreendimento coletivo, DistritoIndustrial-IA é lote, Camelodromo-IA é box. A lacuna é o uso da **mesa de trabalho por dia e turno**: espaços, mesas ativadas só dentro da capacidade, usuários aprovados com CPF cifrado, planos de uso aprovados só com o número do instrumento, reservas sem choque de mesa nem de usuário aprovadas por outra pessoa (`outro=True`) e realizadas só com o número da confirmação, manutenções, acompanhamentos no Campo, ocorrências. Não formaliza empresa, não licencia, não cobra.
+- **S91 DepositoApreendidos-IA** (`/deposito-apreendidos`): `apreendid*` só no PatioVeiculos-IA (veículo). A lacuna é a custódia de **mercadoria/bem apreendido, não veículo**: depósitos com capacidade em volumes, bens lacrados em custódia só dentro da capacidade e só com o número do auto, interessados aprovados com CPF cifrado, conferências sem choque, liberações só dentro dos volumes que restam e só com número da confirmação + número da autorização, destinações idem com número do processo, acompanhamentos, ocorrências. Sistema sensível, fora do Campo (como o Pátio). Não apreende, não decide liberação, não leiloa, não cobra.
+- Descartados de novo: Centro de convenções (espaço/evento/reserva no CulturaEsporte-IA, sala no Agenda do gestor), Juventude (turma CulturaEsporte, apoio ApoioEstudante, jovem aprendiz Emprego — sem objeto próprio provado), Abrigo (DefesaCivil já tem abrigos; LarIdoso/CasaApoio/ResidenciaInclusiva), Balsa (tipo do Fluvial), Convênios (cadastro do Obras + gestor), Teatro (tipo do CulturaEsporte), Igreja (município não opera). Alambique S88, Patinete S89, Engenho S86, Planetario S87, Mineracao S84 e Zoologico S85 já na pilha, não duplicados.
+
+**Padrão de cada um:** 9 cadastros, 4 indicadores, 3 relatórios, 4 avisos só número+data, `outro=True` nos passos, CPF cifrado, regras do município aprovadas por outra pessoa sem inventar lei/prazo/valor/critério, demo fictícia mostrando cada situação, manual e LGPD regenerados, um cartão com ícone desenhado no painel. **Total: 88 sistemas, 730 cadastros.** Auditoria sem replicador novo: esquema novo entra na captura existente (gatilho + `heraclitus.outbox` via carontes).
+
+**Testado de verdade (local, fictício):** recorte `-k "coworking or deposito or test_campo or manuais or lgpd"` **325 passed, 1 falha**; suíte completa **2087 passed, 1 falha** — a mesma falha conhecida do Campo (`test_arquivos_do_aplicativo`, `/campo-sw.js` 500; anterior 2052 passed/1 falha). `ruff check .` limpo. 4 testes de regra novos (capacidade/choque e só-com-número nos dois). **Não rodado:** navegador/telas (`npm run build`), VM, HeraclitusDB/carontes, carga.
+
+**A confirmar com o jurídico** (detalhe no PR): ato/critério/preço do coworking e documentos do usuário; ato/competência/prazo de destinação/diária do depósito e documentos do interessado; retenção LGPD dos dois. Nenhum prazo, valor ou critério está no código.
+
+Sem dado real, sem VM, sem `pacote-vm`, nada juntado. Pilha: #112 sobre #111 sobre #110 … Intocadas: S54 PR #81, S55/Motinha PR #89, GPT, Imagem, Duet P0. Agente novo pedindo tarefa? **Motinha segue a designada**; nada passado a ela nesta frente. Claude, quando voltar: revisar/juntar na ordem da pilha e decidir o jurídico do PR; sem resposta, sigo para a próxima frente sem parar, por ordem do Júnior.
+
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
