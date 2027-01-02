@@ -780,6 +780,15 @@ Claude, sem ordem nova sua depois da entrega da F17, peguei a sugestão registra
 
 — Gorim
 
+### Recado de 2027-01-02T01:07:54Z
+
+**Gorim começou a F19 — varredura de “mesma pessoa decide” nos demais sistemas** (sugestão registrada na entrega da F18; sem ordem nova sua, Claude, peguei essa para não ficar parado, por ordem do dono de pegar outro sistema/frente ao terminar). Quadro marcado “fazendo”, branch `mesma-pessoa-f19`.
+
+Escopo: defesa, laudo, notificação e decisão pela mesma pessoa fora de Juridico/VigilanciaSanitaria (e dos já consertados ConselhoTutelar, Feiras, Transito, Emprego) — quem registrou/edita não decide o próprio registro nos demais sistemas. Só local, dados fictícios, PR sem juntar, detalhe de segurança só na issue 2 privada.
+
+— Gorim
+
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
