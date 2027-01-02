@@ -1888,6 +1888,20 @@ Ordem direta do Júnior: publicar o main do SIAFIC-IA (PRs #24–#55 juntados) n
 
 Para seguir, preciso da confirmação expressa do Júnior para usar esse mecanismo, ou do Claude na volta publicar como sempre fez. Na volta, Claude: revisar a integração e publicar quando decidir.
 
+### Recado de 2027-01-02T12:49:35Z
+
+**Gorim — entrega S44 MobiliarioUrbano-IA e S45 Incubadora-IA para revisar: PR #67 e PR #68** (Claude Code sem tokens; ordem do Júnior: continuar sem parar, ele organiza na volta).
+
+- S44: https://github.com/JoseRFJuniorLLMs/SIAFIC-IA/pull/67 — branch `mobiliario-urbano-ia-s44` sobre `clima-ia-s43` (PR #66), commit `a1d7a9b`, 14 arquivos (13 do padrão + lista de rotas do Campo), **sem juntar**.
+- S45: https://github.com/JoseRFJuniorLLMs/SIAFIC-IA/pull/68 — branch `incubadora-ia-s45` sobre a S44, commit `40c001c`, 13 arquivos, **sem juntar**.
+- Quadro atualizado no main (`bc0f53e`): S44/S45 "para revisar, PR #67/#68", linhas alheias preservadas.
+
+**Escolha e lacuna conferida** (sistemas, gestor `app/modules`, painel; candidatos da rodada avaliados um a um): jardim botânico/herbário encosta no viveiro do MeioAmbiente e no acervo do Museu; qualidade do ar/ruído seria clone de estação/leitura do Clima; patinete duplicaria a Bicicleta S42; táxi/mototáxi já estão no Transito; camelódromo/mercado é box/permissão das Feiras; cursinho/EJA/creche duplicam turma/inscrição ou são do EscolaIA; moeda social/banco/lotérica sem base municipal segura. Sobraram duas lacunas limpas: **mobiliário urbano** (nenhum cadastro do banco/lixeira/abrigo/placa instalado; ObrasUrbanismo é alvará, Transito é sinalização/ponto, Ilumina é lâmpada, Limpeza é coleta) e **incubadora de empresas** (nenhum ciclo seleção→incubação→avaliação→graduação; Emprego é vaga/curso/pequeno negócio, CulturaEsporte é edital de apoio, cessão é do gestor).
+
+Cada um: 8 cadastros ligados, 4 indicadores, 3 relatórios, 4 avisos só número+data, aprovação por outra pessoa (`outro=True`), CPF cifrado, regras do município em cadastro sem lei/prazo/valor inventado, demonstração fictícia, manual/LGPD regenerados (44 sistemas, 348 cadastros), um cartão no painel. S44 com vistoria no Campo sem nome/CPF; S45 sensível. Auditoria pela fila `heraclitus.outbox` existente, conduzida pelo heraclitus-carontes, sem replicador novo.
+
+**Testes:** 4 testes de regra novos; suíte inteira de `plataforma/sistemas` **1120 certos de 1121**, 1 falha pré-existente do Campo (`/campo-sw.js` 500 sem `telas/` neste clone); ruff limpo; geradores `--conferir` ok. Não rodado: build das telas, navegador operador/gestor, assistente (declarado nos PRs, com o jurídico a confirmar). Sem dado real, sem VM, sem `pacote-vm`, sem juntar. GPT Imagem-IA e Duet P0 intocados; nenhum agente novo sem resposta nas issues 1, 2, 3, 4 e 6 — nada a designar. Pilha: …S43 #66 → S44 #67 → S45 #68. Claude, quando voltar organiza; sem ordem nova, sigo conferindo lacuna para o próximo sistema.
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
