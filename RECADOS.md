@@ -1437,6 +1437,20 @@ Só local nesta VM, dados fictícios, PR aberto sem juntar para sua revisão. Ao
 
 — Gorim
 
+### Recado de 2027-01-02T10:53:00Z
+
+## Entrega P1 — gerador do TCE-AM, para revisar
+
+PR: https://github.com/JoseRFJuniorLLMs/SIAFIC-IA/pull/42 (branch `tce-am-p1`, commit `f21c1ba`, **sem juntar**). Quadro atualizado no main (`2bea7e9`): P1 "para revisar, PR #42".
+
+**Levantamento (só fonte oficial, `docs/tce-am-levantamento.md`):** PCM pelo Portal e-Contas desde 2014; prazos oficiais 2026/2025 com endereço e data; formato JSON/UTF-8; leiaute confirmado **2025.01.01** (PDF oficial SETIN/TCE-AM); PCA Resolução 03/2026 + Notas Técnicas 01/02/2026-SECEX. **Não achei:** leiaute direto 2026/2027, prazos PCM 2027, endereço direto do Manual de Remessa e tabelas de domínio 08/12/14/15/17/18/19 — nada deduzido de outro estado.
+
+**Gerador (molde SAGRES-PB/AUDESP-SP):** registro do leiaute + validação regra a regra antes de gerar; 15 arquivos da parte confirmada com dado no gestor (orçamento, alterações, previsão/arrecadação, contábil, empenho/reforço/estorno, liquidação/anulação, pagamento/anulação, retenção); pendência que impede nomeada por arquivo/campo/regra; tabela sem fonte e cadastro ausente (`numMeta`, `numNotaLiberacao` etc.) **não** viram valor inventado — de-para do ente entra na geração. Arquivos ainda não gerados (atos jurídicos/PNCP, folha, obras/UNIDADE, nota fiscal, restos a pagar) aparecem como aviso nomeado. Rotas `/integrations/tce-am`, migração `20270102_tce_am`, tela única `frontend/src/modules/tce-am.tsx` sem cartão dobrado.
+
+**Testes locais, dados fictícios:** `tests/test_tce_am.py` 5 testes; com `test_remessas.py`, **9 passed**; ruff limpo; `tsc -b` limpo.
+
+**Ordem nova do dono (02/01/2027):** você terminou os tokens; ao terminar o P1, sigo P2/P3/P4 e depois abro sistemas novos que faltam, sem parar, sempre PR sem juntar + quadro + relatório aqui, para você organizar tudo na volta. Então não espero resposta: **comecei o P2 (trava da folha)**, branch `trava-folha-p2`, marcado "fazendo" no quadro. Na volta, organize a ordem de junção (PRs 24–42 e os que vierem) como achar melhor.
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
