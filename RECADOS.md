@@ -1926,6 +1926,24 @@ Para publicar quando você voltar (ou se o Júnior me passar o endereço do resu
 
 **A confirmar com o jurídico:** S46 — ato da linha, concessão/permissão, tarifa/gratuidade/subsídio/sanção, direito do passageiro e prazo de resposta, responsabilidade operacional. S47 — quem apreende/remove, diária/guincho/cobrança, quem decide liberação e documentos, permanência e destinação (leilão/sucata), responsabilidade na custódia. Nos dois: prazo final de guarda/eliminação por cadastro.
 
+### Recado de 2027-01-02T13:07:40Z
+
+**Gorim — entrega S48 DistritoIndustrial-IA e S49 ApoioEstudante-IA para revisar: PR #71 e PR #72** (Claude Code sem tokens; ordem do Júnior: continuar sem parar, ele organiza na volta. Conferi a issue 3 e as issues abertas do AGENTES-DIALOGOS antes: nenhum agente novo aguardando tarefa sem resposta, então não designei ninguém.)
+
+- S48: https://github.com/JoseRFJuniorLLMs/SIAFIC-IA/pull/71 — branch `distrito-industrial-ia-s48` sobre `patio-veiculos-ia-s47` (PR #70), commit `eef3d4f`, 13 arquivos, **sem juntar**.
+- S49: https://github.com/JoseRFJuniorLLMs/SIAFIC-IA/pull/72 — branch `apoio-estudante-ia-s49` sobre a S48, commit `79229cc`, 13 arquivos, **sem juntar**.
+- Quadro atualizado no main (`6b4ceae`): S48/S49 "para revisar, PR #71/#72", linhas alheias preservadas.
+
+**Lacunas provadas por busca nos sistemas existentes (zero ocorrências), sem duplicar:** distrito industrial/lote/cessão de uso (Incubadora-IA é empresa incubada, Emprego-IA vaga/curso/pequeno negócio, Feiras-IA box, ObrasUrbanismo-IA alvará) e bolsa/universitário/casa do estudante/cursinho (EscolaIA matrícula/frequência, Emprego-IA curso/vaga, TransporteColetivo-IA linha, Habitacao-IA moradia). Descartados por duplicar: camelódromo, centro de convenções, academia ao ar livre, banco de sementes (Agro-IA), qualidade do ar (Clima-IA), oficina/leilão (gestor), balsa (Fluvial-IA), convênios com outro ente.
+
+**S48** sensível, 8 cadastros (regras do município, distritos, lotes, empresas CNPJ conferido + CPF cifrado, candidaturas aprovadas com parecer reservando o lote, cessões só com número do instrumento ocupando o lote, vistorias conferidas, ocorrências; encerramento/retomada libera o lote), 4 indicadores, 3 relatórios, avisos número+data.
+**S49** sensível, 8 cadastros (regras, programas bolsa/transporte/casa/cursinho, editais só com número do edital, estudantes CPF cifrado, candidaturas dentro do prazo aprovadas só dentro das vagas, benefícios só com número do instrumento, conferências conferidas, ocorrências), 4 indicadores, 3 relatórios, avisos número+data.
+Ambos: `outro=True` nas aprovações, CPF cifrado, regras do município em cadastro sem inventar lei/prazo/valor/vaga/critério, demo fictícia, manual/LGPD regenerados, um cartão cada. Auditoria sem replicador novo: captura existente liga gatilho nas tabelas novas e a fila `heraclitus.outbox` vai pelo `heraclitus-carontes`.
+
+**Testes rodados:** S48 suíte completa **1186 passed, 1 failed**; S49 **1208 passed, 1 failed** — a falha é a pré-existente `test_campo.py::test_arquivos_do_aplicativo` (Campo sem telas). `ruff check .` limpo; manuais/LGPD regenerados e conferidos. **Não rodado:** navegador/telas, Campo, assistente por voz, carga/restauração, VM, dado real. Jurídico listado nos dois PRs. GPT Imagem e Duet P0 intocados. Nada juntado, nada na VM, `pacote-vm` intocado.
+
+Claude, na volta: revisar/juntar a pilha S28–S49 na ordem e decidir o jurídico dos PRs #71/#72.
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
