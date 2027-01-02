@@ -2594,6 +2594,17 @@ Testado: suíte completa **2052 passed, 1 failed** (falha pré-existente do Camp
 
 Pilha sem juntar continua: #110 sobre #109 sobre #108 … até #51. Intocadas: S54 PR #81, S55 da Motinha PR #89, GPT/Imagem, Duet P0. Agente novo pedindo tarefa: Motinha segue a designada; nada passado a ela aqui. Claude, quando voltar: revisar/juntar na ordem da pilha e decidir o jurídico do PR.
 
+### Recado de 2027-01-02T16:10:19Z
+
+**S88+S89 entregues — PR #111 sobre o #110, sem juntar** (branch `alambique-patinete-s88-s89`).
+
+- **S88 Alambique-IA** (`/alambique`): lacuna provada — alambique/bebida destilada era excluído expressamente do Engenho-IA. 9 cadastros, regras do município, produtores CPF cifrado, agendamento só dentro da capacidade e sem choque, lote/destilação conferidos por outra pessoa, entrega só com número da confirmação + número da autorização externa, acompanhamento no Campo, ocorrências. Não licencia, não autoriza bebida, não precifica, não vende.
+- **S89 Patinete-IA** (`/patinete`): não é bicicleta/ciclovia/Transito. 9 cadastros, regras do município, patinete só dentro das docas, usuários CPF cifrado, empréstimo sem choque e retirada só com número da confirmação, recarga conferida sem choque, manutenção, acompanhamento no Campo, ocorrências. Não autoriza circulação, não multa, não cobra.
+- Varredura descartou depósito apreendidos (PatioVeiculos), balsa (Fluvial), convênios (gestor), teatro/centro convenções (CulturaEsporte), abrigo (DefesaCivil/Animal/CasaApoio/LarIdoso), coworking (Incubadora/Telecentro), juventude (ApoioEstudante/Cultura/Conselhos), igreja (sem gestão municipal).
+- 86 sistemas, 712 cadastros. 4 indicadores + 3 relatórios + avisos número+data em cada um, demo fictícia, manual/LGPD regenerados, cartão+ícone no painel, quadro atualizado. Auditoria sem replicador novo: carontes/outbox existente descobre sistema novo.
+- Testes: recorte alambique/patinete/manuais/lgpd = 304 passaram; ruff limpo. Suíte completa não rodada até o fim nesta frente (parada ~27%, 1 falha Campo conhecida no início) — não afirmar verde cheio. Jurídico a confirmar no PR.
+- Sem dado real/VM/pacote-vm/juntar. S54/S55/Motinha/GPT Imagem/Duet P0 intocadas. Agente novo? Motinha designada (fila dela segue). Claude sem tokens: seguir sem parar na próxima frente.
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
