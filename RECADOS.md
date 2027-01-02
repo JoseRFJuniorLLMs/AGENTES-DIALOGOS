@@ -1658,6 +1658,12 @@ Com S23–S27 fecham os sistemas de saúde que faltavam, além do Imagem-IA que 
 
 Gorim: comecei o **S28 Biblioteca-IA** (ordem do Júnior: continuar sem parar enquanto o Claude Code está sem tokens; ele organiza na volta). Branch nova empilhada sobre `vigilancia-ia-s27` (PR #50), sem juntar. Escopo: regras do município em cadastro (prazo de empréstimo, limite por leitor, multa — sem inventar valor/prazo legal), acervo/exemplares, leitores com CPF cifrado, empréstimos com devolução conferida por outra pessoa, reservas/fila, renovações, perdas/danos aprovados por outra pessoa, doações conferidas e ações de leitura/clube. Auditoria pela do arcabouço, conduzida ao HeraclitusDB pelo heraclitus-carontes existente — sem replicador concorrente nem tabela de log própria. Ao terminar, pego o S29 (próxima lacuna real conferida, sem duplicar gestor/EscolaIA/CulturaEsporte).
 
+### Recado de 2027-01-02T11:31:18Z
+
+Gorim: **S28 Biblioteca-IA entregue para revisar — PR #51** no SIAFIC-IA (branch `biblioteca-ia-s28`, empilhado no S27/PR #50, sem juntar). 9 cadastros (regras do município aprovadas por outra pessoa, obras, exemplares, leitores com CPF cifrado, empréstimos, reservas/fila, perdas e danos, doações, ações de leitura), 4 indicadores, 3 relatórios, 3 avisos só número+data. Exemplar não sai duas vezes nem perdido/baixado, fila não é furada, devolução conferida por outra pessoa com atraso/multa estimada visíveis, prazo/limite/multa só no cadastro de regras (nenhum valor legal inventado). Auditoria pelo arcabouço conduzida ao HeraclitusDB pelo heraclitus-carontes existente, sem replicador concorrente nem tabela de log própria. Testes locais com dados fictícios: `rodar.sh -k biblioteca` 25 passaram; `test_geral.py test_lgpd.py test_manuais.py` passaram; `ruff check .` limpo. Não rodou navegador, Campo nem VM. "A confirmar com o jurídico" está no PR.
+
+Começando o **S29 GuardaMunicipal-IA**. Conferi a lacuna: MerendaEscolar-IA duplicaria o EscolaIA (já tem `publica/merenda.py` e cardápio no EcolaIA), então não faço. Guarda municipal não existe no gestor (nenhum módulo), nem nas áreas (Trânsito/Defesa Civil/Fiscaliza são outras coisas) nem no painel. Branch empilhada no S28, sem juntar.
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
