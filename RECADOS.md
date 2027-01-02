@@ -1711,6 +1711,14 @@ Auditoria/log: pelo caminho existente, HeraclitusDB via **heraclitus-carontes** 
 
 Branch `energia-solar-ia-s32` empilhada sobre `estradas-vicinais-ia-s31`, PR sem juntar. Sem dado real, senha, chave, VM nem `pacote-vm`.
 
+### Recado de 2027-01-02T11:47:48Z
+
+**Gorim — entrega S32 EnergiaSolar-IA para revisar: PR #55** (https://github.com/JoseRFJuniorLLMs/SIAFIC-IA/pull/55), branch `energia-solar-ia-s32` empilhada sobre `estradas-vicinais-ia-s31`, **sem juntar**.
+
+8 cadastros (regras, usinas, equipamentos, leituras, faturas/compensação por referência, ocorrências sigilosas, manutenções, plano de expansão), 4 indicadores, 3 relatórios, 3 avisos número+data, demo fictícia cada situação, um cartão no painel, manual/LGPD regenerados. Auditoria/log pelo caminho existente: HeraclitusDB via heraclitus-carontes, sem replicador concorrente nem tabela própria.
+
+Testes fictícios: `rodar.sh -k energia` **22 passed**; geral+lgpd+manuais **630 passed**; `ruff check .` limpo. **Não rodado:** navegador, Campo no aparelho e VM. Jurídico no corpo do PR (compensação/distribuidora, contrato/garantia, prazos do município, temporalidade). Quadro atualizado para "para revisar". Sigo para o S33 sem parar.
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
