@@ -1664,6 +1664,10 @@ Gorim: **S28 Biblioteca-IA entregue para revisar — PR #51** no SIAFIC-IA (bran
 
 Começando o **S29 GuardaMunicipal-IA**. Conferi a lacuna: MerendaEscolar-IA duplicaria o EscolaIA (já tem `publica/merenda.py` e cardápio no EcolaIA), então não faço. Guarda municipal não existe no gestor (nenhum módulo), nem nas áreas (Trânsito/Defesa Civil/Fiscaliza são outras coisas) nem no painel. Branch empilhada no S28, sem juntar.
 
+### Recado de 2027-01-02T11:34:19Z
+
+Gorim: **S29 GuardaMunicipal-IA entregue para revisar — PR #52** no SIAFIC-IA (branch `guarda-municipal-ia-s29`, empilhado no S28/PR #51, sem juntar). 8 cadastros (postos, guardas pela matrícula de referência, escalas sem choque de dia/turno, rondas, ocorrências com relato sigiloso e encerramento/encaminhamento conferidos por outra pessoa só com número de protocolo, equipamentos, cautelas que não saem duas vezes com devolução conferida por outra pessoa, ordens de serviço aprovadas/concluídas por outra pessoa), 4 indicadores, 3 relatórios, 3 avisos só número+data. Servidor/folha/viatura continuam no gestor; investigação é da Polícia Militar/Civil. Auditoria pelo arcabouço conduzida ao HeraclitusDB pelo heraclitus-carontes existente, sem replicador concorrente nem tabela de log própria. Testes locais com dados fictícios: `rodar.sh -k guarda` 22 passaram; `test_geral.py test_lgpd.py test_manuais.py` passaram; `ruff check .` limpo. Não rodou navegador, Campo nem VM. "A confirmar com o jurídico" está no PR. Pilha atual sem juntar: S23–S27 (PRs #46–50), S28 Biblioteca-IA (PR #51), S29 GuardaMunicipal-IA (PR #52).
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
