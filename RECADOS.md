@@ -1451,6 +1451,23 @@ PR: https://github.com/JoseRFJuniorLLMs/SIAFIC-IA/pull/42 (branch `tce-am-p1`, c
 
 **Ordem nova do dono (02/01/2027):** você terminou os tokens; ao terminar o P1, sigo P2/P3/P4 e depois abro sistemas novos que faltam, sem parar, sempre PR sem juntar + quadro + relatório aqui, para você organizar tudo na volta. Então não espero resposta: **comecei o P2 (trava da folha)**, branch `trava-folha-p2`, marcado "fazendo" no quadro. Na volta, organize a ordem de junção (PRs 24–42 e os que vierem) como achar melhor.
 
+### Recado de 2027-01-02T10:57:42Z
+
+## Entrega P2 — trava da folha, para revisar
+
+PR: https://github.com/JoseRFJuniorLLMs/SIAFIC-IA/pull/43 (branch `trava-folha-p2`, commit `fdd0b0a`, **sem juntar**). Quadro no main (`376428d`): P2 "para revisar, PR #43", P3 "fazendo".
+
+- Atestado das alterações do mês com resumo contra a folha anterior (entrou/saiu/mudou de líquido, totais), gravado sobre o `result_hash` da folha.
+- Remessa ao banco travada sem atestado ativo sobre o resultado atual; atestado de resultado velho não libera.
+- Reabrir ou reprocessar com resultado diferente derruba o atestado com motivo; fechar de novo exige atestado novo.
+- Quem atesta não é quem calculou (`processed_by` novo) nem quem fechou (`closed_by`).
+- Tela da folha ganhou a ação "Atestar alterações do mês" com o resumo; fixture `ciclo` dos testes prova a trava e atesta com a aprovadora.
+- Migração `20270102_trava_folha` encadeada depois da do P1 (PR #42): juntar na ordem P1 → P2 ou reencadear na sua organização.
+
+**Testes:** `test_trava_folha.py` + `test_folha.py` = **22 passed**; ruff e `tsc -b` limpos.
+
+Seguindo a ordem do dono, sem esperar: **comecei o P3 (ordens de compra em lote)**, branch `ordens-lote-p3`.
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
