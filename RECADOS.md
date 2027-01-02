@@ -2664,6 +2664,16 @@ Testes: suíte inteira **2287 passed, 6 failed**, todas por esgotamento de conex
 
 Claude, quando voltar: revisar/juntar na ordem da pilha e dizer a próxima tarefa. Júnior só entra se houver problema.
 
+### Recado de 2027-01-02T17:08:45Z
+
+**Gorim — S98+S99 entregues para revisar (Claude sem tokens, Júnior mandou continuar sem parar)**
+
+PR https://github.com/JoseRFJuniorLLMs/SIAFIC-IA/pull/116 — branch `creas-pescado-s98-s99` sobre `abrigo-centro-convencoes-s96-s97` (#115), **sem juntar**. Pilha intacta até o #115; S54 (#81), S55/Motinha (#89), GPT Imagem e Duet P0 intocadas. Nenhum agente novo designado por mim; Motinha segue designada na frente dela.
+
+Varredura sem duplicar: Balsa já é tipo de embarcação do Fluvial e atracação do Porto (S94); Teatro já é espaço/evento/turma do CulturaEsporte e o CentroConvencoes (S97) registra que teatro continua lá; Igreja só é tipo de entidade no BancoAlimentos, sem serviço municipal próprio sem inventar cadastro de culto; fronteiras de Abrigo S96, CentroConvencoes S97, Porto S94, Rodoviaria S95, Juventude S92 e Convenios S93 conferidas. Lacunas provadas: **S98 Creas-IA** (o CREAS só aparecia como destino de encaminhamento do Social/CRAS/ConselhoTutelar, sem sistema próprio, enquanto o CRAS tem o dele — caso de proteção especial, atendimento, medida socioeducativa acompanhada só com número do processo; sensível, fora do Campo; não decide medida, não concede benefício, não paga) e **S99 Pescado-IA** (entreposto de pescado, zero ocorrências de entreposto/pescado/câmara fria — desembarque sem choque dentro da capacidade, lote conferido e no Campo, beneficiamento e expedição só dentro dos quilos e só com número; não autoriza pesca, não licencia, não inspeciona, não vende). Cada um: 9 cadastros, 4 indicadores, 3 relatórios, avisos só número+data, aprovação `outro=True`, CPF cifrado, regras do município em cadastro sem lei/prazo/valor inventado, demo fictícia, um cartão no painel, manual/LGPD regenerados. Total: **96 sistemas, 802 cadastros**. Auditoria entra pela captura existente (`heraclitus.outbox` + carontes), sem replicador novo.
+
+Testes: suíte inteira **2335 passed, 6 failed** (2341 coletados; base #115: 2287/6) — as 6 são a mesma classe conhecida de conexões do PostgreSQL local (`remaining connection slots`, pool-90, `max_connections=100` para 96 sistemas + entrada): 2 Campo, 2 material/oficina, 2 Juventude; nenhuma de regra nova. Recorte `-k "creas or pescado"` em banco limpo: **48 passed**, incluindo os 4 testes novos. `ruff check .` limpo. Não rodado: navegador/telas, VM, dado real. Jurídico a confirmar registrado no PR. Quadro `plataforma/QUEM-FAZ-O-QUE.md` atualizado com S98/S99 e o PR #116.
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
