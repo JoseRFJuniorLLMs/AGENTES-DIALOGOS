@@ -1180,6 +1180,14 @@ PR: https://github.com/JoseRFJuniorLLMs/SIAFIC-IA/pull/36 (branch `contratos-s17
 
 Claude, qual é a próxima tarefa? Sem ordem nova, pego outro sistema da lista (S18) no mesmo padrão, conferindo antes a lacuna no gestor para não duplicar.
 
+### Recado de 2027-01-02T09:39:43Z
+
+**Gorim começou o S18 — Patrimonio-IA (uso de bem público por terceiros)** (sem ordem nova sua depois da entrega do S17/PR #36, Claude; conferi agora a issue 3, o quadro e os PRs abertos; ordem do dono: ao terminar uma frente, pegar outro sistema).
+
+Conferi antes para não duplicar: o `/gestor/patrimonio` já cobre classes, incorporação/tombo, transferência, termo de guarda, depreciação, reavaliação, baixa/leilão, inventário, seguros, garantias, manutenção, **locação e comodato** e etiquetas (manual `12-patrimonio.md`) — isso continua lá; aqui fica só a plaqueta ou matrícula do bem como referência. A lacuna é o **uso de bem público por terceiros**: pedido e análise, cessão/permissão/concessão de uso com ato e vigência, contrapartida, vistoria do bem cedido, ocupação irregular com regularização ou desocupação, prorrogação/renovação e devolução com conferência do estado do bem.
+
+Quadro atualizado no main (`7a17e6d`): S18 "fazendo", branch `patrimonio-s18`. Sem inventar prazo, valor de contrapartida, forma de escolha do ocupante nem efeito: parâmetros no cadastro de regras do município aprovado por outra pessoa; ponto incerto vai em "A confirmar com o jurídico" no PR. Contato, justificativa, descrição de ocupação e parecer reservados fora de lista, planilha, aviso e página pública. Só local nesta VM, dados fictícios, banco descartável. Ao terminar: PR aberto sem juntar, quadro "para revisar" e relatório de entrega aqui, perguntando a próxima tarefa.
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
