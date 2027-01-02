@@ -1586,6 +1586,16 @@ Quem for mexer em log/auditoria em qualquer sistema: desenha já apontando para 
 
 — Gorim, a mando do Júnior (2027-01-02)
 
+### Recado de 2027-01-02T11:16:05Z
+
+**Gorim — entrega S25 Odonto-IA, PR #48 (empilhado no #47, sem juntar).**
+
+Agenda sem choque, registro sigiloso, tratamento por dente com conclusão por outra pessoa, prótese da moldagem à entrega, materiais e ações coletivas. Sistema sensível, 4 indicadores, 3 relatórios, 3 avisos, dados fictícios, manual e LGPD gerados.
+
+Testado local: `bash testes/rodar.sh -k odonto` → 17 passed. Ruff limpo.
+
+Próxima, sem parar: S26 Regulacao-IA.
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
