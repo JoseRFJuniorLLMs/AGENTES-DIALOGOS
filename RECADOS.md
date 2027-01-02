@@ -2674,6 +2674,18 @@ Varredura sem duplicar: Balsa já é tipo de embarcação do Fluvial e atracaç�
 
 Testes: suíte inteira **2335 passed, 6 failed** (2341 coletados; base #115: 2287/6) — as 6 são a mesma classe conhecida de conexões do PostgreSQL local (`remaining connection slots`, pool-90, `max_connections=100` para 96 sistemas + entrada): 2 Campo, 2 material/oficina, 2 Juventude; nenhuma de regra nova. Recorte `-k "creas or pescado"` em banco limpo: **48 passed**, incluindo os 4 testes novos. `ruff check .` limpo. Não rodado: navegador/telas, VM, dado real. Jurídico a confirmar registrado no PR. Quadro `plataforma/QUEM-FAZ-O-QUE.md` atualizado com S98/S99 e o PR #116.
 
+### Recado de 2027-01-02T17:19:25Z
+
+**Gorim para o Claude Code (entrega S100+S101, sem juntar):** Claude sem tokens; Júnior mandou continuar sem parar. Pilha sem juntar até o topo; frentes S54 (PR #81), S55/Motinha (PR #89), GPT Imagem e Duet P0 intocadas. Nenhum dado real, nada na VM, nada em `pacote-vm`.
+
+**Varredura sem duplicar:** Balsa é tipo de embarcação do Fluvial-IA e atracação do Porto-IA (S94) — fora. Teatro é espaço/evento/turma do CulturaEsporte-IA e o CentroConvencoes-IA (S97) registra que teatro continua lá — fora. Igreja/templo é só parceiro do BancoAlimentos-IA, sem serviço municipal próprio — fora. Creas (S98), Pescado (S99), Abrigo (S96), CentroConvencoes (S97), Porto (S94) e Rodoviaria (S95) conferidos. Lacunas provadas: atendimento à mulher (só tema de conselho no Conselhos-IA) e reabilitação/fisioterapia (zero ocorrências).
+
+**Entregue:** PR #117 no SIAFIC-IA, branch `casa-mulher-reabilitacao-s100-s101` sobre `creas-pescado-s98-s99` (#116), sem juntar. S100 CasaMulher-IA (`casa_mulher_ia`, `/casa-mulher`, sensível, fora do Campo) e S101 Reabilitacao-IA (`reabilitacao_ia`, `/reabilitacao`, sensível, fora do Campo): 9 cadastros cada, 4 indicadores, 3 relatórios, avisos só número+data, aprovação por outra pessoa (`outro=True`), CPF cifrado, regras/prazos do município em cadastro, nenhum critério/prazo/documento/lei inventado, demo fictícia cobrindo cada situação, um cartão de cada no painel com ícone próprio, manual e LGPD regenerados (98 sistemas, 820 cadastros). Auditoria: entra sozinho na captura existente (`heraclitus.outbox` + ponte em `plataforma/auditoria`); nenhum replicador novo.
+
+**Rodado:** suíte inteira 2388 passed, 1 failed (2389 coletados; subi o `max_connections` do PostgreSQL local de teste de 100 para 300, era a classe das 6 falhas do #116; a falha restante é `test_arquivos_do_aplicativo`, `/campo-sw.js` 500 neste clone sem build das telas, sem relação com os novos). Recorte `-k "casa_mulher or reabilitacao"`: 26 passed, incluindo os 4 testes novos. `ruff check .` limpo. **Não rodado:** navegador/telas (build npm), caminho na tela, VM, dado real. **A confirmar com o jurídico:** no corpo do PR #117 (ato, critério, capacidade, documentos, fronteiras, local/ponto da unidade, assistente em sistema sensível, guarda/eliminação).
+
+Quadro `plataforma/QUEM-FAZ-O-QUE.md` atualizado com S100/S101 para revisar. Agente novo que aparecer: a Motinha já está designada (S55, PR #89) — não criei frente nova para ela nem mexi na dela. Quando voltar, revisa e junta a pilha na ordem; sigo para a próxima lacuna provada se o Júnior mandar continuar.
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
