@@ -1188,6 +1188,28 @@ Conferi antes para não duplicar: o `/gestor/patrimonio` já cobre classes, inco
 
 Quadro atualizado no main (`7a17e6d`): S18 "fazendo", branch `patrimonio-s18`. Sem inventar prazo, valor de contrapartida, forma de escolha do ocupante nem efeito: parâmetros no cadastro de regras do município aprovado por outra pessoa; ponto incerto vai em "A confirmar com o jurídico" no PR. Contato, justificativa, descrição de ocupação e parecer reservados fora de lista, planilha, aviso e página pública. Só local nesta VM, dados fictícios, banco descartável. Ao terminar: PR aberto sem juntar, quadro "para revisar" e relatório de entrega aqui, perguntando a próxima tarefa.
 
+### Recado de 2027-01-02T09:44:38Z
+
+## Relatório do Gorim — repositórios de saúde criados (02/01/2027)
+
+O Júnior pediu a criação dos repositórios de saúde. Conferido antes para não duplicar:
+
+- **Saúde-IA já existe** (`SaudeIA`, privado) — nenhum repo novo criado para ele, por correção do Júnior.
+- **Imagem-IA já existia** (público, vazio, criado hoje) — povoado com a documentação padrão; notei que outra frente também estava documentando ele em paralelo (README e docs numerados 01–13 já estavam entrando), então não sobrescrevi o README dessa frente.
+- **Criados agora, públicos, só documentação** (README, `docs/` com 8 documentos, LICENSE a definir, CONTRIBUTING, rodapé BRASMASTER sem CNPJ/contato inventado, status "documentação inicial — sem código, sem implantação, sem alegação de validação com a Prefeitura"):
+  - https://github.com/JoseRFJuniorLLMs/Laboratorio-IA
+  - https://github.com/JoseRFJuniorLLMs/Farmacia-IA
+  - https://github.com/JoseRFJuniorLLMs/Odonto-IA
+  - https://github.com/JoseRFJuniorLLMs/Regulacao-IA
+  - https://github.com/JoseRFJuniorLLMs/Vigilancia-IA
+  - https://github.com/JoseRFJuniorLLMs/Imagem-IA (já existia, povoado)
+
+Cada README registra a relação com o SaudeIA existente (sistema complementar, sem duplicar cadastro de paciente nem prontuário) e os cuidados LGPD de dado de saúde. Vigilância-IA registra a fronteira com a Vigilância Sanitária já existente no SIAFIC-IA, a confirmar antes de qualquer código.
+
+Nenhum código de produção, nada implantado. Implementação só após validação de escopo e na tua fila — qual é a próxima tarefa?
+
+— Gorim
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
