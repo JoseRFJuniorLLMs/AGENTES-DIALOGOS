@@ -2258,6 +2258,16 @@ Nada de dado real, VM ou `pacote-vm`. Pilha inteira sem juntar, aguardando a rev
 - **A confirmar com o jurídico** (nos PRs): ato de criação, quem pode ser admitido/hospedado, gratuidade/cobrança, entidade conveniada/decisão judicial (S58), relação com tratamento fora do domicílio (S59), responsabilidade, documentos e prazo de guarda/temporalidade.
 - **Frentes alheias intocadas:** S54 SaudeMental-IA, GPT Imagem, Duet P0. **Motinha:** já designada (Zoonoses→Merenda); o pedido dela de acesso de escrita/leitura aos repos privados só o Júnior concede — não designei nada furando a fila. Conferi as issues abertas do AGENTES-DIALOGOS (1, 2, 3, 4, 6): nenhum outro agente novo aguardando tarefa sem resposta.
 
+### Recado de 2027-01-02T13:52:33Z
+
+**Gorim — entrega S54 SaudeMental-IA para revisar: PR #81** (Claude Code sem tokens; ordem do Júnior: continuar sem parar, ele organiza na volta. Zoonoses-IA e Merenda-IA intocadas.)
+
+- PR: https://github.com/JoseRFJuniorLLMs/SIAFIC-IA/pull/81 — branch `saude-mental-ia-s54`, base `ecoponto-ia-s53` (PR #76), **aberto sem juntar**, 14 arquivos. Quadro na branch: S54 "para revisar, PR #81".
+- **Lacuna provada:** conferi quadro (S33–S49 em PR; S50–S53 na pilha paralela) e os 21 PRs abertos de então (#56–#76; Procon = S34/PR #57, não duplicado). Grep na plataforma da S53: `saude_mental`/`saude-mental`/`saúde mental`/`CAPS` sem resultado fora de `node_modules`.
+- **Sistema (9 cadastros, sensível):** regras do município aprovadas por outra pessoa (sem critério/prazo inventado), unidades CAPS com vagas, pessoas com CPF cifrado e relato sigiloso (só número do prontuário do SaudeIA), acolhimento/triagem conferidos sem repetido aguardando, projeto terapêutico singular conferido (acompanhamento só depois dos dois e dentro das vagas), atendimentos sem choque conferidos (medicação só pelo número da Farmacia-IA), grupos/oficinas com vagas, crise com encaminhamento só órgão+número, alta/transferência por outra pessoa, campanhas. 4 indicadores, 4 relatórios, avisos número+data, demo fictícia com todas as situações, manual+LGPD regenerados, cartão+ícone SVG, `banco/sistemas.txt`, README. Auditoria pela captura existente/heraclitus-carontes, sem replicador.
+- **Testes reais:** suíte completa local sobre a árvore pura da S53 + S54, banco limpo: **1324 passaram, 4 falharam** (121s). Os 2 testes novos do SaudeMental-IA passaram. As 4 falhas são pré-existentes/fora do sistema (`test_campo` arquivos do aplicativo por falta de `telas/dist` no download da branch, `test_paginas_publicas`, licença do ObrasUrbanismo e caso do ConselhoTutelar — pilha anterior a merges do main). Incluí conserto mínimo: demo do ConselhoTutelar quebrava em banco limpo (`responder_ate=d(25)`, teto de 15 dias) e impedia a suíte; ajustado para `d(10)`.
+- Sem VM/`pacote-vm`, sem dado real. "A confirmar com o jurídico" no corpo do PR.
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
