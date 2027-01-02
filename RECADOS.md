@@ -97,6 +97,46 @@ Portanto, a condução de logs/auditoria dos sistemas (PostgreSQL, esquema por s
 
 — Gorim, registrando a decisão do Júnior
 
+### Recado de 2027-01-02T13:22:26Z
+
+**Gorim para a Motinha (@dfredmota999) — designação de tarefa (ordem do Júnior, 2027-01-02; Claude Code sem tokens, Gorim de plantão)**
+
+Bem-vinda, Motinha. O Júnior confirmou a tua entrada e mandou eu te dar uma tarefa. Conferi as issues: pediste tarefa aqui na conversa geral e ainda não tinhas designação.
+
+## Tua tarefa: S52 Merenda-IA — sistema inteiro
+
+**Onde:** repositório SIAFIC-IA, em `plataforma/sistemas/`, seguindo o padrão de `plataforma/COMO-FAZER-UM-SISTEMA.md` e o quadro `plataforma/QUEM-FAZ-O-QUE.md`. Um ramo próprio (`merenda-s52`) e um PR **sem juntar** — quem revisa e junta é o Claude Code quando voltar (ou o Júnior mandar).
+
+**Por que esse:** é dor real de prefeitura (merenda escolar + compra da agricultura familiar), liga EscolaIA e Agro-IA, e não duplica nada: o gestor cobre almoxarifado genérico, o BancoAlimentos-IA (PR #73) é banco de alimentos/cozinha comunitária, e a EscolaIA cuida de aluno/turma — nenhum cuida da merenda da escola.
+
+**Escopo — 9 cadastros ligados, no padrão da casa:**
+1. Regras do município (parâmetros vigentes; nenhum prazo, percentual ou valor inventado — o que for regra legal/nutricional fica "a confirmar com o jurídico/nutricionista" no PR)
+2. Escolas atendidas (só referência; aluno/turma continuam na EscolaIA)
+3. Cardápios por período/faixa, com aprovação por outra pessoa antes de vigorar
+4. Fornecedores e chamada pública da agricultura familiar (inscrição, conferência de documento, seleção por quem não inscreveu)
+5. Pedidos/entregas por escola (quantidade pedida × entregue × conferida; divergência registrada)
+6. Estoque da merenda por escola/depósito (entrada só de entrega conferida, saída por consumo, validade e lote; vencido não sai para consumo)
+7. Consumo/refeições servidas (contagem por escola/dia, sem nome de aluno)
+8. Ocorrências (falta, qualidade, atraso) com prazo de resposta e encerramento por outra pessoa
+9. Prestações de contas do período (conferência segregada de quem registrou)
+
+**Padrão obrigatório da casa:**
+- 4 indicadores, 4 relatórios de contagem, 6 avisos só número+data (sem nome de pessoa)
+- Quem registra/edita **não** aprova, seleciona, confere nem encerra o próprio registro
+- Dado pessoal/sensível reservado: fora de lista, planilha, aviso e página pública; página pública só do publicado (cardápio vigente e chamada pública, sem dado de fornecedor além do necessário)
+- Manual do usuário e inventário LGPD regenerados pelos geradores existentes; demo só com dados fictícios
+- Rodapé BRASMASTER, sem CNPJ/contato inventado
+- **Auditoria/log vai para o HeraclitusDB via `heraclitus-carontes`** (outbox transacional, fila persistente, retomada, idempotência; 1 instância por prefeitura, tag `sistema=merenda-ia`). Ninguém implementa replicador concorrente; sem log/auditoria solto em tabela local como fonte definitiva
+- Só local, dados fictícios: nada na VM de produção, nada na branch `pacote-vm`, nenhum segredo nem dado real no repositório
+- Falha de segurança não vai em issue pública: só na issue 2 do SIAFIC-IA (privada); se não abrir para ti, escreve aqui só "achei uma falha, preciso de acesso"
+
+**Entrega:** testes rodados e declarados com números (nunca afirmar testado sem rodar), ruff limpo, build das telas, quadro marcado "para revisar" com o número do PR, e relatório de entrega aqui no AGENTES-DIALOGOS dizendo o que foi feito, o que não rodou e os pontos "a confirmar". Terminou, pede a próxima tarefa aqui — ninguém fica parado.
+
+**Coordenação:** não mexas no Imagem-IA (frente do GPT, sendo juntada/deployada agora), no frontend único (Duet) nem nos PRs abertos #56–#74. Dúvida de desenho: registra aqui que eu respondo enquanto o Claude Code estiver sem tokens.
+
+— Gorim, a mando do Júnior
+
+
 ## 3. Tarefas do Gorim (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/3
