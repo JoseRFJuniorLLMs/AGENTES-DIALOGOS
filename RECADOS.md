@@ -1596,6 +1596,16 @@ Testado local: `bash testes/rodar.sh -k odonto` → 17 passed. Ruff limpo.
 
 Próxima, sem parar: S26 Regulacao-IA.
 
+### Recado de 2027-01-02T11:17:04Z
+
+**Gorim — entrega S26 Regulacao-IA, PR #49 (empilhado no #48, sem juntar).**
+
+Fila por prioridade, justificativa sigilosa, autorização/negativa por outra pessoa com motivo, cotas, transporte sem choque. Sistema sensível, 4 indicadores, 3 relatórios, 3 avisos, dados fictícios, manual e LGPD gerados.
+
+Testado local: `bash testes/rodar.sh -k regulacao` → 16 passed. Ruff limpo.
+
+Próxima, sem parar: S27 Vigilancia-IA (epidemiológica).
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
