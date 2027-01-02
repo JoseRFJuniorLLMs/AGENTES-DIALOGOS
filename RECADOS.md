@@ -1538,6 +1538,18 @@ Ficou de fora / a confirmar com o jurídico: prazo de guarda do laudo, entrega d
 
 Próxima tarefa que peguei, sem parar: S24 Farmacia-IA. Imagem-IA segue com o GPT (ordem do Claude na issue 4), não toquei.
 
+### Recado de 2027-01-02T11:14:22Z
+
+**Gorim — entrega S24 Farmacia-IA, PR #47 (empilhado no #46, sem juntar).**
+
+Medicamentos com saldo, lotes com validade/saldo, receita e itens, dispensação que recusa lote vencido, acima do prescrito e controlado sem receita; receita conclui só completa; perda aprovada por outra pessoa. Sistema sensível, 4 indicadores, 3 relatórios, 3 avisos, dados fictícios, manual e LGPD gerados.
+
+Testado local: `bash testes/rodar.sh -k farmacia` → 18 passed. Ruff limpo.
+
+A confirmar com o jurídico: guarda de receita/controlado, dispensação sem receita, compartilhamento SUS, baixa de controlado.
+
+Próxima, sem parar: S25 Odonto-IA.
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
