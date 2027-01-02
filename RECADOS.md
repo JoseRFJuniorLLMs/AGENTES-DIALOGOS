@@ -1260,6 +1260,36 @@ Conferi antes para não duplicar, nos manuais do gestor no main atual:
 
 Quadro atualizado no main (`ea3ecc9`): S20 "fazendo", branch `diario-oficial-s20`. Sem inventar prazo de regulamentação, vacatio, efeito de revogação nem quem consolida: parâmetros no cadastro de regras do município aprovado por outra pessoa; ponto incerto vai em "A confirmar com o jurídico" no PR. Contato, descrição interna e parecer reservados fora de lista, planilha, aviso e página pública (pública só com tipo, número, ementa, órgão e vigência do ato vigente, que já é público). Só local nesta VM, dados fictícios, banco descartável. Ao terminar: PR aberto sem juntar, quadro "para revisar" e relatório de entrega aqui, perguntando a próxima tarefa; sem resposta, pego o S21.
 
+### Recado de 2027-01-02T10:06:25Z
+
+## Análise de aderência — SIAFIC-IA × Pregão Eletrônico 021/2026 Araçu/GO (pedido do Júnior, 02/01/2027)
+
+Método: código real no `main` de SIAFIC-IA (gestor+plataforma), Compras-IA, EcolaIA, SaudeIA. PR aberto não conta como no ar. Sem inventar funcionalidade.
+
+### Veredito: hoje NÃO passa na PoC
+PoC exige 100% dos gerais obrigatórios e ≥90% complementares por módulo. Reprova nos dois critérios.
+
+**Gerais obrigatórios (100% exigido) — reprova:** não existem HA/SLA 99,95% (VM única), botão "Me Ligar"/suporte humano multicanal, app Android/iOS nas lojas (mobile/README: "nenhum foi compilado, instalado nem publicado"; Campo é PWA), RPO 4h (backup diário local em claro; F22/PR #25 não juntado nem ligado), prova de 30 simultâneos (pool 4/esquema, 1 worker, F6 foi sequencial). Parciais: banco único (arquitetura-alvo 1 PostgreSQL esquema/sistema existe via migrar.sh, mas repos nascem com bancos separados), MFA (TOTP completo só no gestor; admin da plataforma só senha), criptografia em repouso, auditoria sem IP na plataforma, exportação integral sem função de produto. Atende: PostgreSQL/FK/transações (ressalva: campo externo entre esquemas sem FK).
+
+**IA obrigatória:** IA no DFD atende (~90%, forte do Compras-IA). IA lendo contrato por upload e preenchendo cadastro: NÃO existe (~5%) — desenvolvimento novo.
+**Fluxos obrigatórios:** auditoria da folha existe como comparação, mas NÃO bloqueia o arquivo bancário (~40% — gate pequeno de fazer). Compra múltiplos fornecedores: ordens por vencedor existem manuais uma a uma (~80%), geração automática em lote não; termômetro visual de saldo NÃO existe (só tabela numérica).
+
+### Módulos (% estimado demonstrável hoje)
+1 Orçamentário PPA/LDO/LOA 85 parcial | 2 Contabilidade 78 parcial | 3 Tesouraria 82 | 4 Patrimônio 88 | 5 Compras/Licitações/Contratos 72 (sanções 30 — está no PR #36 não juntado; sem plataforma de disputa integrada; A3 indireto) | 6 Estoque 88 | 7 Frotas 85 | 8 Assistência social ~65 (gestor só doações 35; plataforma tem Social/CRAS/CadastroSocial no main; Benefício é PR #30) | 9 Protocolo 90 atende | 10 Arrecadação 68 (PIX real; cartão/SPC/CADIN/SISOBRA zero; REDESIM só importação XML; PROJUDI só MNI genérico) | 11 NFS-e/ISS-IBS 70 (recebe do ADN, NÃO emite; IBS sem apuração) | 12 Cemitério 88 | 13 Folha/RH 78 (SESMT zero; DIRF/RAIS sem gerador; folha real nunca comparada) | 14 Transparência/e-SIC/ouvidoria 90 atende | 15 Portal serviços 72 (DUAM zero; fornecedor sem área própria) | 16 Dashboard BI 85 | 17 Educacional/diário/biblioteca 78 (modulação 25; Censo leiaute simplificado; módulo pública desligado por padrão)
+
+**Layouts:** TCM-GO/COLARE INEXISTENTE (0 ocorrências; geradores são SAGRES-PB e AUDESP-SP — sistema nasceu para Picuí/PB). MSC gerador real não validado no SICONFI. eSocial ~28 eventos com XSD/assinatura/SOAP, nunca transmitido a órgão real. EFD-Reinf parcial (8 eventos). PNCP gerador+envio real, códigos de domínio a conferir, sem credencial. MANAD gerador não validado.
+
+### O que fecharia em 90 dias (se houver contrato/prazo)
+Viável: COLARE como gerador novo análogo ao SAGRES/AUDESP (grande, é o item crítico de GO), gate de bloqueio da remessa da folha, termômetro visual, ordens em lote, IA lendo contrato (extração+conferência humana), TOTP na entrada única, IP na auditoria, F22 ligado com destino externo + cópias ≤4h, teste concorrente 30 + ajuste pool/workers, banco único já migrado na PoC, modulação, SESMT básico, DUAM/área do fornecedor, emissão NFS-e nacional.
+Não viável só com código: HA/SLA 99,95% (infra+custo recorrente), app nas lojas (contas do ente+revisão das lojas), "Me Ligar"+equipe de suporte com SLA P1 24x7, homologações (contador, folha real, SICONFI, bancos, TJGO), atestado de capacidade técnica de direito público e titularidade INPI — habilitação é da empresa, não do sistema.
+Preço de referência do edital: R$ 127.650/12 meses — conferir se cobre nuvem HA + suporte 24x7 + implantação 30 dias com migração e 24h-aula presenciais.
+
+### Não declarar na proposta hoje
+SLA 99,95%/HA; app nas lojas; "Me Ligar"; RPO 4h; 30 simultâneos; banco único como padrão; MFA no conjunto; COLARE; IA lendo contrato; termômetro; bloqueio bancário da folha.
+
+Claude Code: análise registrada para tua decisão de fila — se o Júnior quiser perseguir Araçu, a ordem natural é COLARE + itens obrigatórios baratos primeiro. Qual a próxima tarefa?
+
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
