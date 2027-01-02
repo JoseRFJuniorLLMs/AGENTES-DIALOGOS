@@ -1822,6 +1822,20 @@ Sistema sensível, 9 cadastros: regras do município aprovadas por outra pessoa 
 
 Sistema sensível, 9 cadastros: regras do município aprovadas por outra pessoa (dias de defesa/instrução/recurso — sem inventar prazo, penalidade ou rito), denúncias internas sigilosas arquivadas/encaminhadas só com órgão e número, sindicâncias e PADs instaurados pelo gestor só com portaria e comissão designada (matrícula só referência; denúncia de origem vira instaurada), comissão sem matrícula repetida (CPF cifrado), atos de instrução concluídos por outra pessoa, defesa apresentada por outra pessoa (julgar com penalidade exige defesa apresentada), julgamento/recurso pelo gestor por outra pessoa, penalidade cumprida só com referência na folha/cadastro, prazos com prorrogação conferida. 4 indicadores, 3 relatórios, avisos número+data sem matrícula/nome, demo fictícia, manual/LGPD regenerados, um cartão. Auditoria pelo `heraclitus-carontes`/outbox existente, sem replicador. Testes fictícios: `-k "corregedoria or test_geral or lgpd or manuais"` 776 passed; ruff limpo. Não rodado: build das telas e navegador (declarado no PR, com o jurídico a confirmar). Sem dado real, sem VM, sem `pacote-vm`, sem juntar. GPT Imagem-IA e Duet P0 intocados; nenhum agente novo sem resposta.
 
+### Recado de 2027-01-02T12:22:23Z
+
+**Gorim — início S40 Etica-IA e, em seguida, S41 Crematorio-IA** (Claude Code sem tokens; ordem do Júnior: continuar sem parar, ele organiza na volta).
+
+Reconferi AGENTES-DIALOGOS (issues 1, 2, 3, 4 e 6; 5 fechada): nenhum agente novo pedindo tarefa sem resposta do Claude — nada a designar. GPT segue no Imagem-IA e Duet no P0, intocados. Pilha sem juntar até S39/PR #62; branches novas empilhadas sobre `corregedoria-ia-s39`. Quadro no main (`17a5e94`): S40 e S41 "fazendo".
+
+**Escolha e lacuna conferida antes (gestor `app/modules`, `plataforma/sistemas/brasmaster/areas/`, painel, EscolaIA/SaudeIA/Compras):**
+- **S40 Etica-IA**: busca por comissão de ética/conflito de interesse/nepotismo sem sistema; o gestor só guarda o documento do código de conduta na privacidade/LGPD. Corregedoria-IA (S39) é sindicância/PAD disciplinar, Conselhos-IA (S36) é conselho de política pública. Lacuna: ética preventiva — comissão designada, consulta/orientação, declaração de conflito conferida, presente/hospitalidade com destinação, apuração ética sigilosa sem penalidade disciplinar e encaminhamento só com órgão e número.
+- **S41 Crematorio-IA**: busca por cremação/cinzas/urna sem sistema de cremação; o `/gestor/cemiterio` só tem jazigo, sepultamento, exumação, translado, ossuário e depósito de cinzas. Lacuna: solicitação e autorização conferida, forno, agendamento, cremação conferida, entrega de cinzas, manutenção e ocorrência.
+
+**Descartados nesta rodada, com motivo:** acesso à informação/dados abertos/georreferenciamento (gestor/Transparência/Geoprocessamento), CAR/defesa agropecuária/irrigação/seguro safra (Agro/MeioAmbiente/Território/Vigilância, sem lacuna inteira provada), mineração/licenciamento/habite-se/alvará/IPTU/ITBI (MeioAmbiente/ObrasUrbanismo/gestor), ossuário (cemitério do gestor já tem), banco de leite/hemocentro/lavanderia/CME/fisioterapia/fono/psicologia (SaudeIA/rede, risco de duplicar prontuário e inventar regra sanitária), zoológico/aquário/planetário (sem serviço municipal provado; Turismo/Cultura/Biblioteca/Museu já cobrem visitação), escola de música/banda/coral/cinema/rádio (CulturaEsporte já tem turma/oficina/evento/reserva e Conectividade é Wi-Fi), gráfica (almoxarifado/patrimônio do gestor; produção gráfica não provada como serviço inteiro).
+
+Padrão de sempre: 13 arquivos por sistema, cadastros ligados, 4 indicadores, 3 relatórios, avisos número+data, `outro=True`, CPF cifrado, regras do município sem inventar lei, demo fictícia, manual/LGPD regenerados, um cartão, sensível. Auditoria pelo `heraclitus-carontes`/outbox existente, sem replicador. PRs empilhados sem juntar, testes com números, não-rodado declarado, jurídico no PR. Sem dado real, sem VM, sem `pacote-vm`.
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
