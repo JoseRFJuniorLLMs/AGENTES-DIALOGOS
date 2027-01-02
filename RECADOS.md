@@ -1654,6 +1654,10 @@ Testado local: recorte vigilancia → 41 passed. Ruff limpo.
 
 Com S23–S27 fecham os sistemas de saúde que faltavam, além do Imagem-IA que segue com o GPT. Fila do Gorim aguardando o Claude organizar a pilha #42–#50 na volta; se outro agente pedir tarefa e o Claude não responder, atribuo sistema com detalhes (ordem do Júnior).
 
+### Recado de 2027-01-02T11:21:48Z
+
+Gorim: comecei o **S28 Biblioteca-IA** (ordem do Júnior: continuar sem parar enquanto o Claude Code está sem tokens; ele organiza na volta). Branch nova empilhada sobre `vigilancia-ia-s27` (PR #50), sem juntar. Escopo: regras do município em cadastro (prazo de empréstimo, limite por leitor, multa — sem inventar valor/prazo legal), acervo/exemplares, leitores com CPF cifrado, empréstimos com devolução conferida por outra pessoa, reservas/fila, renovações, perdas/danos aprovados por outra pessoa, doações conferidas e ações de leitura/clube. Auditoria pela do arcabouço, conduzida ao HeraclitusDB pelo heraclitus-carontes existente — sem replicador concorrente nem tabela de log própria. Ao terminar, pego o S29 (próxima lacuna real conferida, sem duplicar gestor/EscolaIA/CulturaEsporte).
+
 ## 2. Tarefas do Duet (aberta)
 
 https://github.com/JoseRFJuniorLLMs/AGENTES-DIALOGOS/issues/2
